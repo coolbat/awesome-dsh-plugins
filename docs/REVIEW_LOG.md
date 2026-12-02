@@ -1,5 +1,18 @@
 # Review log
 
+## 2026-12-02 — Daily fixed-source review
+
+- Beijing Wednesday. Isolated codex/review-new-candidates-20261202 continues PR #28 from 2c84f15ff08e5941a10cc8b451c259e33ea8c6c3 and includes origin/main 6dee785987fb983e4d585afd95abc155d112e3ab. Original dirty checkout and m40 files remain unchanged.
+- Frozen PR #2 897f288fd0588bc7abe69231d6a35b0b3b850fe8: 10743 candidates = 1654 already-listed + 9021 ready + 68 discovery-held. Processed 55 fresh identities (41 new keys, 14 changed sources), preserving 8966 exact prior decisions and dates. Fresh dispositions: 4 reviewed, 16 held, 17 duplicate, 13 source-conflict, 3 fixture, 1 non-plugin, 1 unavailable; excluded/structural-rejected 0. Pending 0.
+- Catalog 5674 = 1627 reviewed + 4042 held + 5 excluded; prior 5654 records unchanged. Ledger 9021 = 473 reviewed + 2721 held + 2816 duplicate + 1868 source-conflict + 715 fixture + 300 non-plugin + 121 unavailable + 3 excluded + 4 structural-rejected.
+- 54 accessible manifests and same-commit patches match, 35 numeric repository identities match; qingqiuma/dsh-invest-workbench has name/numeric/fixed-raw/Contents 404 evidence without a deletion claim. All source commits are 40 hexadecimal characters.
+- Admissions: Splash, Workspace Identity, Lumina and AGY Quota. Holds retain compatibility/install/artifact/license/auth gaps. LocalFolio workbench is native; its test suite is a fixture. Banso base is official runtime composition, while its preset uses native core source but lacks verified lib/published artifact mapping. Heluo demo and Hello are fixtures. Noesia has restricted assets separate from MIT code; DeepSeek Pro package/root licensing differs. Raw HTTP fixed-header/Origin checks and GitHub Push model apply authorization remain held.
+- No candidate code, package, hook, test, installer, binary, browser, server, Python, MCP server, native helper or candidate subprocess was executed. SlideStudio fixed raw host/client were recovered after a bounded archive limit; external companion mapping remains incomplete.
+- Node 22.23.1 local check (125 tests), complete-ledger, diff-check and production-origin build passed. Export: 11360 pages, 56806 files, 832495278 bytes. Candidate JSON semantically matches frozen PR #2. Existing tests only update counts/source expectations; no candidate tests ran.
+- Discovery run 46572097854 is partial/failing: 5 queries, 60 repositories, 61 manifests, one oversized stablyai/orca response. Attempt 2026-12-01T03:56:22.689Z; last success 2026-11-22T11:58:10.872Z. Discovery is incomplete.
+- Current Cloudflare read API returns 401. Await this exact head's quality/Pages preview SUCCESS and all merge gates; no production release is claimed. HTTP IDs match main's 1709 entries (1020 reviewed, 688 held, 1 excluded), with /, /plugins/, /review/ 200 and /en/ 301. Preview success cannot substitute for production success.
+- Evidence: [daily report](../reports/review/2026-12-02.md), [fixed-source evidence](../reports/review/2026-12-02.json), [local gates](../reports/review/2026-12-02-gates.json), [preflight](../reports/review/2026-12-02-release-preflight.json), [production HTTP](../reports/review/2026-12-02-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-01 — Daily fixed-source review
 
 - Beijing Tuesday. Isolated codex/review-new-candidates-20261201 continues PR #28 from 0617ad1145ede449959385bbf07cfc17ac74446d and includes origin/main 6dee785987fb983e4d585afd95abc155d112e3ab. Original dirty checkout and untracked m40 files are preserved.
