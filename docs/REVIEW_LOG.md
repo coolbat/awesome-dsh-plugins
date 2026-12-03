@@ -1,5 +1,17 @@
 # Review log
 
+## 2026-12-03 — Daily fixed-source review
+
+- Beijing Thursday. Isolated codex/review-new-candidates-20261203 continues PR #28 from ad1bba088e87c40ff7aa5ab22a9a3750182d4405 and contains main 6dee785987fb983e4d585afd95abc155d112e3ab. Original dirty checkout and m40 files remain unchanged.
+- Frozen PR #2 397278a42f87c1b00e74b58cf42f9db9c149b628: 10801 candidates = 1654 already-listed + 9079 ready + 68 discovery-held. Processed 83 fresh identities (58 new keys, 25 changed sources), preserving 8996 exact prior decisions/dates. Fresh: 3 reviewed, 15 held, 32 duplicate, 18 fixture, 15 source-conflict; non-plugin/unavailable/excluded/structural-rejected 0. Pending 0.
+- Catalog 5692 = 1630 reviewed + 4057 held + 5 excluded. Prior 5674 records retained except verified canonical rename fongap-labs/dsh-plugin to fongap-labs/plugins (numeric id 1438150455); no retained verdict re-certified. Ledger 9079 = 474 reviewed + 2730 held + 2843 duplicate + 1882 source-conflict + 722 fixture + 300 non-plugin + 121 unavailable + 3 excluded + 4 structural-rejected.
+- All 83 fixed manifests/patches and 36 numeric repository identities match; all commits have 40 hexadecimal characters. Admissions: Session Admin, Superpowers and Fluent/PyFluent Ops, with privileged session changes, delegation/configuration and optional process/Python capabilities recorded. npm text comparisons and integrity checks supplement Git evidence; no candidate execution.
+- Jiyu and Melete exact-version npm contents differ from the fixed sources: source-conflict. Holds retain licensing/install/version/artifact/auth gaps. WorkBuddy HTTP claim lacks an observed host auth gate; Composite Preset has a host-auth fallback; Agent Eyes probe evaluates arbitrary page expressions despite read-only prose. Large ITC/yf-river archives exceeded bounds; raw fixed-source recovery does not remove unresolved vendor/artifact evidence.
+- Local npm run check (125 tests), complete-ledger validation, git diff --check and production-URL build all passed. Export: 11396 static pages, 56986 files, 835219364 bytes. Current provider limit remains unverified (API 401); historical limits are not a diagnosis of this head.
+- Discovery run 46811276269 is partial/failing: 5 queries, 60 repositories, 92 manifests, three oversized responses. Attempt 2026-12-02T04:38:38.921Z; last success 2026-11-22T11:58:10.872Z. Valid results retained; discovery is incomplete.
+- Current Cloudflare API returns 401. Require exact-head quality and Pages preview SUCCESS plus every merge gate; no production release is claimed. HTTP IDs match main's 1709 entries (1020 reviewed, 688 held, 1 excluded), with /, /plugins/, /review/ 200 and /en/ 301. Branch preview is not production evidence.
+- Evidence: [daily report](../reports/review/2026-12-03.md), [fixed-source evidence](../reports/review/2026-12-03.json), [local gates](../reports/review/2026-12-03-gates.json), [preflight](../reports/review/2026-12-03-release-preflight.json), [production HTTP](../reports/review/2026-12-03-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-02 — Daily fixed-source review
 
 - Beijing Wednesday. Isolated codex/review-new-candidates-20261202 continues PR #28 from 2c84f15ff08e5941a10cc8b451c259e33ea8c6c3 and includes origin/main 6dee785987fb983e4d585afd95abc155d112e3ab. Original dirty checkout and m40 files remain unchanged.
