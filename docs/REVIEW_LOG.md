@@ -1,5 +1,16 @@
 # Review log
 
+## 2026-12-04 — Daily fixed-source review
+
+- Beijing Friday; isolated codex/review-new-candidates-20261204 continues PR #28 from dbe47ed0aeffe2ac16b82b57f23f5ac7e871e106, containing main 6dee785987fb983e4d585afd95abc155d112e3ab. Original dirty checkout preserved.
+- Frozen PR #2 fe8f03ade41b8ea5472b1a114f6a9538c3f89d8a: 10840 candidates = 1654 already-listed + 9118 ready + 68 discovery-held. Processed 51 records (39 new keys, 12 source changes); 9067 exact prior records/dates retained. Fresh: 4 reviewed, 22 held, 16 duplicate, 9 source-conflict, 0 fixture; other dispositions 0. Pending 0.
+- Catalog 5718 = 1634 reviewed + 4079 held + 5 excluded; all prior 5692 records unchanged. Ledger 9118 = 477 reviewed + 2748 held + 2857 duplicate + 1886 source-conflict + 722 fixture + 300 non-plugin + 121 unavailable + 3 excluded + 4 structural-rejected.
+- All 51 manifests/patches and 39 numeric repository identities match; every candidate commit is a 40-character SHA. Admissions: Judgment Vault, Approval Reason Dock, Gemini Native and dsh-memory. Seven npm archives pass SRI; normalized comparison permits only BOM/CRLF and retains raw hashes. Version/license/install/artifact/auth gaps remain held. No candidate execution.
+- 本地门禁全部通过：npm run check（125 tests）、node scripts/validate-review-ledger.mjs --require-complete、git diff --check，以及 NEXT_PUBLIC_SITE_URL=https://dshplugin.net npm run build。产出 11448 静态页面、57246 文件、839117607 bytes。该文件数仅与历史限制比较，当前 provider 限制和失败原因尚未核实。
+- Discovery run 47073226864 remains partial/failure: 5 queries, 60 repositories, 58 manifests, 2 oversized responses; last success 2026-11-22T11:58:10.872Z. Valid results retained, discovery incomplete.
+- Cloudflare API read is 401. Require exact-head quality and Pages preview SUCCESS plus every merge gate; no release is claimed. Live HTTP IDs match main's 1709 entries (1020 reviewed, 688 held, 1 excluded), with 200/200/200/301 for /, /plugins/, /review/, /en/.
+- Evidence: [daily report](../reports/review/2026-12-04.md), [source evidence](../reports/review/2026-12-04.json), [local gates](../reports/review/2026-12-04-gates.json), [preflight](../reports/review/2026-12-04-release-preflight.json), [production HTTP](../reports/review/2026-12-04-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-03 — Daily fixed-source review
 
 - Beijing Thursday. Isolated codex/review-new-candidates-20261203 continues PR #28 from ad1bba088e87c40ff7aa5ab22a9a3750182d4405 and contains main 6dee785987fb983e4d585afd95abc155d112e3ab. Original dirty checkout and m40 files remain unchanged.
