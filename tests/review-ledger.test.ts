@@ -426,7 +426,7 @@ test("the repository review ledger passes its CLI gate", () => {
   assert.equal(result.status, 0, result.stderr);
   assert.equal(
     result.stdout.trim(),
-    "Review ledger valid: 9118 records (0 pending).",
+    "Review ledger valid: 9177 records (0 pending).",
   );
 });
 
@@ -473,7 +473,7 @@ test("October 19 distinguishes renamed repositories, actual templates and patch 
   const current = JSON.parse(readFileSync("data/review-ledger.json", "utf8"));
   assert.equal(
     current.sourceCommit,
-    "fe8f03ade41b8ea5472b1a114f6a9538c3f89d8a",
+    "d5df73a4a2ecd43c8e55d2f007347bbf2a51959f",
   );
   for (const [key, disposition, catalogId] of [
     [
@@ -574,7 +574,7 @@ test("October 15 distinguishes skill-only bundles and development playgrounds", 
   }
   assert.equal(
     current.sourceCommit,
-    "fe8f03ade41b8ea5472b1a114f6a9538c3f89d8a",
+    "d5df73a4a2ecd43c8e55d2f007347bbf2a51959f",
   );
 });
 

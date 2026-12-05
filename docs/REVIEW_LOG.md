@@ -1,5 +1,17 @@
 # Review log
 
+## 2026-12-05 — Daily fixed-source review
+
+- Preserved the original dirty checkout; continued PR #28 in an isolated worktree on dated local branch codex/review-new-candidates-20261205, based on 4260ae1701ca8817adbafbdd507d35cbb5453ac4 containing latest main 6dee785987fb983e4d585afd95abc155d112e3ab.
+- Frozen PR #2 d5df73a4a2ecd43c8e55d2f007347bbf2a51959f: 10899 candidates = 1654 already-listed + 9177 ready + 68 discovery-held. Processed 98 records (59 new keys, 39 source changes); 9079 exact prior records/dates retained. Fresh: 6 reviewed, 25 held, 45 duplicate, 9 source-conflict, 11 fixture, 1 non-plugin, 1 unavailable. Pending 0.
+- Catalog 5749 = 1640 reviewed + 4104 held + 5 excluded; all prior 5718 records unchanged. Ledger 9177 = 483 reviewed + 2767 held + 2883 duplicate + 1893 source-conflict + 722 fixture + 300 non-plugin + 122 unavailable + 3 excluded + 4 structural-rejected.
+- All 98 source commits are fixed; 97 available manifest/patch pairs match. Of 58 repository identities, 57 match; the original dsh-bandu numeric ID and source are unavailable, and a different numeric repository now occupies the same name. It is unavailable, never substituted. OpenViking is source-conflict, not a fixture; Gongwen preset/skills wrapper is non-plugin; dsh-Go examples/template are fixtures.
+- Reviewed native source chains include documented own Git-source installs; held records preserve artifact truncation, missing build output/third-party artifact mapping, license, compatibility, installation, authorization and execution-policy evidence gaps. Six npm archive integrity checks passed; only captured files were compared, with BOM/CRLF-only normalization disclosed. No candidate code, hooks or subprocesses executed.
+- Node 22.23.1 下 npm run check（125 项测试）、完整台账检查、git diff --check 与 NEXT_PUBLIC_SITE_URL=https://dshplugin.net npm run build 全部通过。构建生成 11510 个静态页面、57556 个文件、843746342 字节；候选数据与固定 PR #2 语义一致。历史文件上限不是已核实的当前限制或失败原因。
+- Discovery run 47429272178 remains partial/failed: 5 queries, 60 repositories, 57 manifests, 2 oversized responses (stablyai/orca, cheaper-inference/OmniRoute); last successful watermark 2026-11-22T11:58:10.872Z. Valid results retained; no complete-discovery claim.
+- Read-only Cloudflare API returned 401; current configuration/limit/canonical deployment unverified. Exact-head quality and Pages preview SUCCESS remain mandatory. No merge or production deployment at report creation; current public catalog matches main's 1709 entries. Historical file limits are not a verified failure cause.
+- Evidence: [daily report](../reports/review/2026-12-05.md), [source evidence](../reports/review/2026-12-05.json), [local gates](../reports/review/2026-12-05-gates.json), [preflight](../reports/review/2026-12-05-release-preflight.json), [production HTTP](../reports/review/2026-12-05-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-04 — Daily fixed-source review
 
 - Beijing Friday; isolated codex/review-new-candidates-20261204 continues PR #28 from dbe47ed0aeffe2ac16b82b57f23f5ac7e871e106, containing main 6dee785987fb983e4d585afd95abc155d112e3ab. Original dirty checkout preserved.
