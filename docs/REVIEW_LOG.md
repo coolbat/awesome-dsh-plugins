@@ -1,5 +1,16 @@
 # Review log
 
+## 2026-12-06 — Daily fixed-source review
+
+- Preserved the dirty original checkout; isolated dated branch codex/review-new-candidates-20261206 continues PR #28 from 2bb77b2ac13488afe9b757a624fb23da50e16aa5 containing current main 6dee785987fb983e4d585afd95abc155d112e3ab.
+- PR #2 e9d784b259aab2b94f6c21095258095e5a759ccd: 10989 candidates = 1654 listed + 9266 ready + 69 discovery-held. Processed 183 (89 new keys, 94 source changes); retained 9083 exact prior decisions/dates. Fresh: 3 reviewed, 26 held, 47 duplicate, 46 source-conflict, 43 fixture, 18 non-plugin. Pending 0.
+- Catalog 5778 = 1643 reviewed + 4130 held + 5 excluded; prior 5749 snapshots/statuses retained, with one verified numeric-ID-preserving rename to Ebony-Vinyl/dsh-our-free-model. Ledger 9266 = 485 reviewed + 2788 held + 2893 duplicate + 1908 source-conflict + 747 fixture + 316 non-plugin + 122 unavailable + 3 excluded + 4 structural-rejected.
+- All 183 fixed source manifest/patch pairs and 62 numeric repository identities verified. Reviewed worktree-jump, linkage-guard and auto-model native chains. Five npm SRI checks pass; four manifest/patch pairs match. Skill-manager published fields/patch differ and are source-conflict. Craft 16 wrappers plus SenseVoice and Gemini presets are non-plugin; Mole is a native skill provider held for CLI artifact mapping. All evidence gaps remain explicit; no candidate execution.
+- Node 22.23.1 下 npm run check（含 125 项测试）、完整台账校验、git diff --check 与 NEXT_PUBLIC_SITE_URL=https://dshplugin.net npm run build 全部通过。首次检查仅两个 JSON 文件格式失败，机械格式化后重跑通过；候选 JSON 语义仍与冻结 PR #2 完全一致。构建导出 57846 个文件，合计 848038850 字节；这一数量超过历史观察的 20000 文件门槛，但当前 provider 限制未验证，不能据此认定本次远程失败原因。
+- Discovery run 47570541585 failed partially: 60 repositories, 123 manifests, 2 query/source failures (oversized orca response; streamlit-rag-app unresolved SHA), last-success watermark 2026-11-22T11:58:10.872Z. Valid results retained without a completeness claim.
+- Provider API 401; current logs/configuration/limit/canonical deployment unverified. Exact-head quality and Pages preview must succeed before squash. No merge or production deployment at report creation; current production IDs match main's 1709 entries.
+- Evidence: [daily report](../reports/review/2026-12-06.md), [static evidence](../reports/review/2026-12-06.json), [local gates](../reports/review/2026-12-06-gates.json), [preflight](../reports/review/2026-12-06-release-preflight.json), [production HTTP](../reports/review/2026-12-06-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-05 — Daily fixed-source review
 
 - Preserved the original dirty checkout; continued PR #28 in an isolated worktree on dated local branch codex/review-new-candidates-20261205, based on 4260ae1701ca8817adbafbdd507d35cbb5453ac4 containing latest main 6dee785987fb983e4d585afd95abc155d112e3ab.
