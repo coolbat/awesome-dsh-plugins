@@ -1,5 +1,16 @@
 # Review log
 
+## 2026-12-07 — Daily static review and weekly reconciliation
+
+- Isolated dated branch continues PR #28 from f82981a27d176822056313adb27264c4b5149eb6 containing current main; original dirty checkout preserved.
+- PR #2 5d7f52b4980f5dfa19e429f27b14b72619420c3e: 11068 candidates (1653 listed, 9345 ready, 70 discovery-held). Processed 138 (79 new keys, 59 changed sources); retained 9207 exact prior decisions/dates. Fresh: 12 reviewed, 43 held, 44 duplicate, 17 source-conflict, 20 fixture, 2 non-plugin. Pending 0.
+- Catalog 5833 = 1655 reviewed + 4173 held + 5 excluded; 55 additions and two verified numeric-ID-preserving renames. Ledger 9345 = 497 reviewed + 2824 held + 2910 duplicate + 1919 source-conflict + 748 fixture + 318 non-plugin + 122 unavailable + 3 excluded + 4 structural-rejected.
+- All 138 fixed manifest/patch identities and 84 repository IDs checked. Nine npm SRI/metadata/patch checks pass; normalized CRLF difference preserved as raw hashes. Wapliss/grill-me are configuration bundles; Clawock is a native integration with npm/source conflict, not a fixture. No candidate execution.
+- Node 22.23.1：npm run check（validate、docs:check、typecheck、125 项仓库测试、lint）、完整台账 require-complete、git diff --check、NEXT_PUBLIC_SITE_URL=https://dshplugin.net npm run build 全部通过。构建静态页 11678、导出文件 58396、总字节 856191741。导出数超过历史观察的 20000 文件上限，但当前 provider API 401，不能据此确认为本次远程失败根因；以新 head 的 Cloudflare 检查为准。
+- Weekly comparison covers main, PR #2, prior/current audit and PR #33. No structural/README drift; main has 8261 latest ready identities without exact decisions while current audit has zero. PR #33 requires independent compatibility evidence and is not eligible for this task's auto-merge.
+- Discovery 47703300112 is partial (60 repositories, 81 manifests, two oversized responses); last success remains 2026-11-22. Provider API 401; no current provider limit/log claim. No merge/production deployment at report creation; current production IDs match main's 1709 entries.
+- Evidence: [daily](../reports/review/2026-12-07.md), [weekly](../reports/review/2026-12-07-weekly.md), [static evidence](../reports/review/2026-12-07.json), [gates](../reports/review/2026-12-07-gates.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-06 — Daily fixed-source review
 
 - Preserved the dirty original checkout; isolated dated branch codex/review-new-candidates-20261206 continues PR #28 from 2bb77b2ac13488afe9b757a624fb23da50e16aa5 containing current main 6dee785987fb983e4d585afd95abc155d112e3ab.

@@ -1,0 +1,411 @@
+{
+  "checkedAt": "2026-12-07T01:08:09.348Z",
+  "latestSource": "5d7f52b4980f5dfa19e429f27b14b72619420c3e",
+  "refs": {
+    "main": {
+      "commit": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "queue": {
+        "already-listed": 1618,
+        "ready-for-review": 1517,
+        "held": 17
+      },
+      "snapshotSource": "f7a33ae53d8b5a05051edc95a25c0689a3977b39",
+      "snapshotCount": 1517,
+      "ledger": {
+        "source-conflict": 565,
+        "example-fixture-or-archive": 171,
+        "duplicate-or-superseded": 561,
+        "non-plugin-package": 121,
+        "catalog-held": 28,
+        "unavailable": 51,
+        "catalog-reviewed": 20
+      },
+      "catalog": {
+        "reviewed": 1020,
+        "held": 688,
+        "excluded": 1
+      },
+      "duplicateCandidateKeys": [],
+      "duplicateSnapshotKeys": [],
+      "duplicateLedgerKeys": [],
+      "duplicateCatalogIds": [],
+      "duplicateCatalogRepositories": [],
+      "non40SourceCommits": [],
+      "validationErrors": [],
+      "readmeCheck": {
+        "status": 0,
+        "output": "Generated README catalogs are up to date."
+      },
+      "latestReadyWithoutExactDecision": 8261,
+      "fileHashes": {
+        "data/candidates.json": "3bf4f7cbe64c71e89f1de0ebeb7b236ed1ea72e63d84818ee78bac73eaba796f",
+        "data/review-snapshot.json": "b5a39f30e70ff004eaf8a2b0bb2a40241d848c262a7c88925445d772d924af7a",
+        "data/review-ledger.json": "a72ec25a196d7fa14a40a8778b61c34cc3a27327705af5eaad3e12840be9bec8",
+        "data/plugins.json": "880ce98112d75cd267879356f344fdbf8c98983093f9a8280d2fc4a0b1c959f2",
+        "README.md": "236f598fdf8b62ecb6d83d74e5c0f37e2eabcc6cab044179bd9a3b38c7238762",
+        "README.zh-CN.md": "903303b8b5eda6b714abc386adfda82c3357560d9c7efe45325e3b8ee721a9d9"
+      }
+    },
+    "pr2": {
+      "commit": "5d7f52b4980f5dfa19e429f27b14b72619420c3e",
+      "queue": {
+        "already-listed": 1653,
+        "ready-for-review": 9345,
+        "held": 70
+      },
+      "snapshotSource": "f7a33ae53d8b5a05051edc95a25c0689a3977b39",
+      "snapshotCount": 1517,
+      "ledger": {
+        "source-conflict": 565,
+        "example-fixture-or-archive": 171,
+        "duplicate-or-superseded": 561,
+        "non-plugin-package": 121,
+        "catalog-held": 28,
+        "unavailable": 51,
+        "catalog-reviewed": 20
+      },
+      "catalog": {
+        "reviewed": 1020,
+        "held": 688,
+        "excluded": 1
+      },
+      "duplicateCandidateKeys": [],
+      "duplicateSnapshotKeys": [],
+      "duplicateLedgerKeys": [],
+      "duplicateCatalogIds": [],
+      "duplicateCatalogRepositories": [],
+      "non40SourceCommits": [],
+      "validationErrors": [],
+      "readmeCheck": {
+        "status": 0,
+        "output": "Generated README catalogs are up to date."
+      },
+      "latestReadyWithoutExactDecision": 8261,
+      "fileHashes": {
+        "data/candidates.json": "507dcc4dadfe0108510d9893401829fdb7628a352e7bff1b74913671a1471b38",
+        "data/review-snapshot.json": "b5a39f30e70ff004eaf8a2b0bb2a40241d848c262a7c88925445d772d924af7a",
+        "data/review-ledger.json": "a72ec25a196d7fa14a40a8778b61c34cc3a27327705af5eaad3e12840be9bec8",
+        "data/plugins.json": "880ce98112d75cd267879356f344fdbf8c98983093f9a8280d2fc4a0b1c959f2",
+        "README.md": "236f598fdf8b62ecb6d83d74e5c0f37e2eabcc6cab044179bd9a3b38c7238762",
+        "README.zh-CN.md": "903303b8b5eda6b714abc386adfda82c3357560d9c7efe45325e3b8ee721a9d9"
+      }
+    },
+    "priorAudit": {
+      "commit": "f82981a27d176822056313adb27264c4b5149eb6",
+      "queue": {
+        "already-listed": 1654,
+        "ready-for-review": 9266,
+        "held": 69
+      },
+      "snapshotSource": "e9d784b259aab2b94f6c21095258095e5a759ccd",
+      "snapshotCount": 9266,
+      "ledger": {
+        "source-conflict": 1908,
+        "duplicate-or-superseded": 2893,
+        "catalog-held": 2788,
+        "catalog-reviewed": 485,
+        "unavailable": 122,
+        "example-fixture-or-archive": 747,
+        "non-plugin-package": 316,
+        "catalog-excluded": 3,
+        "structural-rejected": 4
+      },
+      "catalog": {
+        "reviewed": 1643,
+        "held": 4130,
+        "excluded": 5
+      },
+      "duplicateCandidateKeys": [],
+      "duplicateSnapshotKeys": [],
+      "duplicateLedgerKeys": [],
+      "duplicateCatalogIds": [],
+      "duplicateCatalogRepositories": [],
+      "non40SourceCommits": [],
+      "validationErrors": [],
+      "readmeCheck": {
+        "status": 0,
+        "output": "Generated README catalogs are up to date."
+      },
+      "latestReadyWithoutExactDecision": 138,
+      "fileHashes": {
+        "data/candidates.json": "428b386dbb8271a4b06b14665066cef6fd46592398f722883317cfb90fbc173c",
+        "data/review-snapshot.json": "2f76f5c9d0e2eab8cbdc5ce810e0f28273a8ee5853feb4f6605f4de6781b72e9",
+        "data/review-ledger.json": "01cf9679fe61209212173a4403be399c23367556afc4f09a4445f508c1345822",
+        "data/plugins.json": "77eb871901ede7ce26892ce094476a36f242399cf27be8bb17d791a5b5f4088f",
+        "README.md": "5e925b44e9d9ade4848988d7928c71991f03a756b03b10ffa54e611effc8e52c",
+        "README.zh-CN.md": "fe9922e20b9df081c5fdc74b0ea2359e1aa1f2537132cfff1245990fbd57fac0"
+      }
+    },
+    "pr33": {
+      "commit": "49cde8bdf84d767a0b99f4da73b77cc6b7e60a32",
+      "queue": {
+        "already-listed": 1618,
+        "ready-for-review": 1517,
+        "held": 17
+      },
+      "snapshotSource": "f7a33ae53d8b5a05051edc95a25c0689a3977b39",
+      "snapshotCount": 1517,
+      "ledger": {
+        "source-conflict": 565,
+        "example-fixture-or-archive": 171,
+        "duplicate-or-superseded": 561,
+        "non-plugin-package": 121,
+        "catalog-held": 28,
+        "unavailable": 51,
+        "catalog-reviewed": 20
+      },
+      "catalog": {
+        "reviewed": 1021,
+        "held": 688,
+        "excluded": 1
+      },
+      "duplicateCandidateKeys": [],
+      "duplicateSnapshotKeys": [],
+      "duplicateLedgerKeys": [],
+      "duplicateCatalogIds": [],
+      "duplicateCatalogRepositories": [],
+      "non40SourceCommits": [],
+      "validationErrors": [],
+      "readmeCheck": {
+        "status": 0,
+        "output": "Generated README catalogs are up to date."
+      },
+      "latestReadyWithoutExactDecision": 8261,
+      "fileHashes": {
+        "data/candidates.json": "3bf4f7cbe64c71e89f1de0ebeb7b236ed1ea72e63d84818ee78bac73eaba796f",
+        "data/review-snapshot.json": "b5a39f30e70ff004eaf8a2b0bb2a40241d848c262a7c88925445d772d924af7a",
+        "data/review-ledger.json": "a72ec25a196d7fa14a40a8778b61c34cc3a27327705af5eaad3e12840be9bec8",
+        "data/plugins.json": "9adaa83f235a36105d75e9a575db2b171da79c3b5ffbb7a48f708ddb27cec2be",
+        "README.md": "dce55be5df27c88568015a62babad3e120bf7946911e6b6149faa515cb12d7e8",
+        "README.zh-CN.md": "5a54f1b9f9a329b737eebc554d82529e5e7ca6f00d462a06d6afdd5ed8b20075"
+      }
+    },
+    "currentAudit": {
+      "commit": null,
+      "queue": {
+        "already-listed": 1653,
+        "ready-for-review": 9345,
+        "held": 70
+      },
+      "snapshotSource": "5d7f52b4980f5dfa19e429f27b14b72619420c3e",
+      "snapshotCount": 9345,
+      "ledger": {
+        "source-conflict": 1919,
+        "duplicate-or-superseded": 2910,
+        "catalog-held": 2824,
+        "catalog-reviewed": 497,
+        "unavailable": 122,
+        "example-fixture-or-archive": 748,
+        "non-plugin-package": 318,
+        "catalog-excluded": 3,
+        "structural-rejected": 4
+      },
+      "catalog": {
+        "reviewed": 1655,
+        "held": 4173,
+        "excluded": 5
+      },
+      "duplicateCandidateKeys": [],
+      "duplicateSnapshotKeys": [],
+      "duplicateLedgerKeys": [],
+      "duplicateCatalogIds": [],
+      "duplicateCatalogRepositories": [],
+      "non40SourceCommits": [],
+      "validationErrors": [],
+      "readmeCheck": {
+        "status": 0,
+        "output": "Generated README catalogs are up to date."
+      },
+      "latestReadyWithoutExactDecision": 0,
+      "fileHashes": {
+        "data/candidates.json": "350406b8ba1db10fff3532f357bdbe9022f3ac57e89026b11336567973ab5710",
+        "data/review-snapshot.json": "08e77bb309cf94ce4b925272672ceeca7339af40dfced5c4626f520edd635959",
+        "data/review-ledger.json": "8fd97ed10dfbc931af5a04d958a6bafb28e758ad9c3a68dd2a1eb7883497c349",
+        "data/plugins.json": "aa4030f2ab18a76bb0dc7e3b14abdfd8e278b11d87d8f4d49e6e1b1a1036466c",
+        "README.md": "0bd94332e55bb9a0a895e6c50b7e5a692c997f2c7c74bcbdc972e4959feee239",
+        "README.zh-CN.md": "ca6888b56ac56d1a3d7f1cff4de1fffe7681120a1c4ae1685762c8865a840fba"
+      }
+    }
+  },
+  "openPRs": [
+    {
+      "baseRefName": "main",
+      "baseRefOid": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "headRefName": "bot/catalog-discovery",
+      "headRefOid": "5d7f52b4980f5dfa19e429f27b14b72619420c3e",
+      "mergeCommit": null,
+      "mergeStateStatus": "UNSTABLE",
+      "mergeable": "MERGEABLE",
+      "number": 2,
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-06T21:25:37Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://dash.cloudflare.com/?to=/a8076357128d3e8be7dca72dbda3e8bf/pages/view/awesome-dsh-plugins/465ffa6a-0f1f-4849-a131-80ff89a4b916",
+          "name": "Cloudflare Pages",
+          "startedAt": "2026-12-06T21:25:37Z",
+          "status": "COMPLETED",
+          "workflowName": ""
+        }
+      ],
+      "url": "https://github.com/coolbat/awesome-dsh-plugins/pull/2",
+      "workflowRuns": [
+        {
+          "conclusion": "action_required",
+          "databaseId": 47703540555,
+          "status": "completed",
+          "url": "https://github.com/coolbat/awesome-dsh-plugins/actions/runs/47703540555",
+          "workflowName": "Catalog and website checks"
+        }
+      ]
+    },
+    {
+      "baseRefName": "main",
+      "baseRefOid": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "headRefName": "codex/review-new-candidates-20260911",
+      "headRefOid": "f82981a27d176822056313adb27264c4b5149eb6",
+      "mergeCommit": null,
+      "mergeStateStatus": "UNSTABLE",
+      "mergeable": "MERGEABLE",
+      "number": 28,
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-06T01:14:54Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/coolbat/awesome-dsh-plugins/actions/runs/47591831042/job/145899758099",
+          "name": "quality",
+          "startedAt": "2026-12-06T01:12:10Z",
+          "status": "COMPLETED",
+          "workflowName": "Catalog and website checks"
+        },
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-06T01:14:09Z",
+          "conclusion": "FAILURE",
+          "detailsUrl": "https://dash.cloudflare.com/?to=/a8076357128d3e8be7dca72dbda3e8bf/pages/view/awesome-dsh-plugins/f8001787-4587-405d-8b17-2667c94d8b31",
+          "name": "Cloudflare Pages",
+          "startedAt": "2026-12-06T01:14:09Z",
+          "status": "COMPLETED",
+          "workflowName": ""
+        }
+      ],
+      "url": "https://github.com/coolbat/awesome-dsh-plugins/pull/28",
+      "workflowRuns": [
+        {
+          "conclusion": "success",
+          "databaseId": 47591831042,
+          "status": "completed",
+          "url": "https://github.com/coolbat/awesome-dsh-plugins/actions/runs/47591831042",
+          "workflowName": "Catalog and website checks"
+        }
+      ]
+    },
+    {
+      "baseRefName": "main",
+      "baseRefOid": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "headRefName": "feat/add-dsh-version-guard",
+      "headRefOid": "49cde8bdf84d767a0b99f4da73b77cc6b7e60a32",
+      "mergeCommit": null,
+      "mergeStateStatus": "CLEAN",
+      "mergeable": "MERGEABLE",
+      "number": 33,
+      "statusCheckRollup": [],
+      "url": "https://github.com/coolbat/awesome-dsh-plugins/pull/33",
+      "workflowRuns": [
+        {
+          "conclusion": "failure",
+          "databaseId": 38427703693,
+          "status": "completed",
+          "url": "https://github.com/coolbat/awesome-dsh-plugins/actions/runs/38427703693",
+          "workflowName": "Catalog and website checks"
+        }
+      ]
+    }
+  ],
+  "method": "Static reconciliation of frozen data and immutable refs. Current trusted README renderer only; no code from candidate repositories or contributor PRs was executed.",
+  "catalogChangesInOtherPRs": {
+    "pr33": [
+      {
+        "id": "skyjjgw-dsh-version-guard",
+        "repository": "skyjjgw/dsh-version-guard",
+        "commit": "88e313df37c2b37896fd0a948844d4f614ef23e3",
+        "status": "reviewed",
+        "compatibility": "unknown"
+      }
+    ]
+  },
+  "discoveryQueueMatchesPr2": false,
+  "discovery": {
+    "ref": "3130a7f4d751254ff4c6e05c6949947dec05d44e",
+    "report": {
+      "schemaVersion": 1,
+      "mode": "incremental",
+      "observedAt": "2026-12-06T21:21:00.330Z",
+      "partial": true,
+      "queries": [
+        "topic:dsh-plugin pushed:>=2026-11-20",
+        "topic:dsh-external pushed:>=2026-11-20",
+        "\"DeepSeek Harness\" plugin in:name,description,readme pushed:>=2026-11-20",
+        "\"dsh.bundle.patch\" in:readme pushed:>=2026-11-20",
+        "deepseek-harness in:name,description,readme pushed:>=2026-11-20"
+      ],
+      "summary": {
+        "repositoriesObserved": 60,
+        "bundleManifestsFound": 81,
+        "errors": 2
+      },
+      "errors": [
+        {
+          "query": null,
+          "repository": "stablyai/orca",
+          "message": "GithubRequestError: GitHub response exceeded 5000000 bytes."
+        },
+        {
+          "query": null,
+          "repository": "cheaper-inference/OmniRoute",
+          "message": "GithubRequestError: GitHub response exceeded 5000000 bytes."
+        }
+      ]
+    },
+    "state": {
+      "schemaVersion": 1,
+      "lastSuccessfulAt": "2026-11-22T11:58:10.872Z",
+      "lastAttemptedAt": "2026-12-06T21:21:00.330Z"
+    }
+  },
+  "openPRInventory": [
+    {
+      "baseRefName": "main",
+      "headRefName": "feat/add-dsh-version-guard",
+      "headRefOid": "49cde8bdf84d767a0b99f4da73b77cc6b7e60a32",
+      "number": 33,
+      "title": "feat: add pinned dsh-version-guard evidence",
+      "url": "https://github.com/coolbat/awesome-dsh-plugins/pull/33"
+    },
+    {
+      "baseRefName": "main",
+      "headRefName": "codex/review-new-candidates-20260911",
+      "headRefOid": "f82981a27d176822056313adb27264c4b5149eb6",
+      "number": 28,
+      "title": "Review 9,266 fixed-source DSH candidates through 2026-12-06",
+      "url": "https://github.com/coolbat/awesome-dsh-plugins/pull/28"
+    },
+    {
+      "baseRefName": "main",
+      "headRefName": "bot/catalog-discovery",
+      "headRefOid": "5d7f52b4980f5dfa19e429f27b14b72619420c3e",
+      "number": 2,
+      "title": "chore: review discovered DSH plugin candidates",
+      "url": "https://github.com/coolbat/awesome-dsh-plugins/pull/2"
+    }
+  ],
+  "latestReadyNon40": [],
+  "currentSnapshotMatchesSource": true,
+  "latestReadyMissingSnapshot": [],
+  "discoveryStateBranchQueueExplanation": "The discovery-state branch is rebuilt from main and only receives data/discovery-state.json and reports/discovery/latest.json. Its carried data/candidates.json is intentionally old; the workflow restores the authoritative candidate queue from bot/catalog-discovery. A raw mismatch is not evidence that PR #2 is stale.",
+  "pr2QueueGeneratedAt": "2026-12-06T21:21:00.330Z",
+  "pr2QueueMatchesLastAttempt": true,
+  "currentSnapshotSemanticallyMatchesSource": true
+}
