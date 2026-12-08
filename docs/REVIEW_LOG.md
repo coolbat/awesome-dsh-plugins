@@ -1,5 +1,14 @@
 # Review log
 
+## 2026-12-08 — Daily fixed-source review
+
+- Source PR #2 f7deee4a983fb08423f9f5a3790b508064118bf6: 11104 candidates (1653 listed, 9380 ready, 71 discovery-held). Processed 63 (35 new keys, 28 changed sources); retained 9317 exact decisions and dates.
+- Fresh dispositions: 1 reviewed, 15 held, 26 duplicate, 8 source-conflict, 12 fixture, 1 non-plugin. Pending 0. Catalog 5849 = 1656 reviewed + 4188 held + 5 excluded; 16 additions, previous catalog unchanged.
+- Fixed manifests/patches and all 34 numeric repository identities match. LTS Deploy is official-only configuration; OpenViking is a published native integration with conflicting npm gitHead. Font licensing and principal-admission gaps remain held.
+- Local gates and production build recorded in the gates JSON. Cloudflare read API remains 401; exact-head remote results, merge and production are reported independently after push. No candidate execution or local deployment.
+- Discovery partial: 5 queries, 60 repositories, 74 manifests, 3 errors; valid results retained and last success watermark unchanged.
+- Evidence: [daily](../reports/review/2026-12-08.md), [static](../reports/review/2026-12-08.json), [gates](../reports/review/2026-12-08-gates.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-07 — Daily static review and weekly reconciliation
 
 - Isolated dated branch continues PR #28 from f82981a27d176822056313adb27264c4b5149eb6 containing current main; original dirty checkout preserved.
