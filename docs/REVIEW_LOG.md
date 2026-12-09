@@ -1,5 +1,13 @@
 # Review log
 
+## 2026-12-09 — Daily fixed-source review
+
+- Source PR #2 3647ea2e2b5c0d552aa7daefb68b242e64125c06: 11165 candidates (1653 listed, 9440 ready, 72 discovery-held). Processed 101 (60 new keys, 41 changed sources); retained 9339 exact decisions and dates.
+- Fresh: 3 reviewed, 29 held, 41 duplicate, 9 source-conflict, 14 fixture, 4 unavailable, 1 non-plugin; pending 0. Catalog 5881 = 1659 reviewed + 4217 held + 5 excluded; 32 additions, previous 5849 unchanged.
+- All 101 commits are fixed; 97 available manifest/patch identities match, 4 unavailable have name/numeric/raw 404 confirmation. Two npm archive SRI checks pass. Orbit is internal application composition; SSH port normalization and differing D-01 installation repository IDs are documented.
+- Node 22.23.1 full check (125 tests), require-complete ledger, diff check and production build passed; initial JSON formatting repaired without semantic drift. Export 58876 files / 863343856 bytes, above the historical 20000-file observation, not a verified current provider limit or failure cause. Discovery is partial: 5 queries, 60 repositories, 78 manifests, 2 oversized responses; last successful watermark remains November 22. Provider API remains 401; remote preview, merge and production require independent evidence.
+- Evidence: [daily](../reports/review/2026-12-09.md), [static](../reports/review/2026-12-09.json), [gates](../reports/review/2026-12-09-gates.json), [HTTP](../reports/review/2026-12-09-production-http.json). No candidate code or hooks executed. Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-08 — Daily fixed-source review
 
 - Source PR #2 f7deee4a983fb08423f9f5a3790b508064118bf6: 11104 candidates (1653 listed, 9380 ready, 71 discovery-held). Processed 63 (35 new keys, 28 changed sources); retained 9317 exact decisions and dates.

@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-09T01:20:02.555Z",
+  "node": "v22.23.1",
+  "productionBuildEnvironment": {
+    "NEXT_PUBLIC_SITE_URL": "https://dshplugin.net"
+  },
+  "deploymentLimitEvidence": "Current provider API returns HTTP 401. The previous successful authenticated observation dated 2026-11-01 recorded the 20000-file Pages ceiling; the current export count is independently measured locally. No production deployment is triggered.",
+  "gates": [
+    {
+      "name": "check",
+      "command": "npm run check",
+      "startedAt": "2026-12-09T01:18:12.301Z",
+      "finishedAt": "2026-12-09T01:18:37.899Z",
+      "status": 0
+    },
+    {
+      "name": "complete-ledger",
+      "command": "node scripts/validate-review-ledger.mjs --require-complete",
+      "startedAt": "2026-12-09T01:18:37.902Z",
+      "finishedAt": "2026-12-09T01:18:38.120Z",
+      "status": 0
+    },
+    {
+      "name": "diff-check",
+      "command": "git diff --check",
+      "startedAt": "2026-12-09T01:18:38.121Z",
+      "finishedAt": "2026-12-09T01:18:38.495Z",
+      "status": 0
+    },
+    {
+      "name": "production-build",
+      "command": "npm run build",
+      "startedAt": "2026-12-09T01:18:38.495Z",
+      "finishedAt": "2026-12-09T01:20:01.846Z",
+      "status": 0
+    }
+  ],
+  "initialAttempt": {
+    "result": "Only candidates JSON formatting failed after validation, docs, types and all 125 tests passed; mechanical formatting applied without changing candidate semantics."
+  },
+  "export": {
+    "files": 58876,
+    "bytes": 863343856,
+    "largest": [
+      {
+        "path": "out/review/index.html",
+        "bytes": 9102888
+      },
+      {
+        "path": "out/zh/review/index.html",
+        "bytes": 9002144
+      },
+      {
+        "path": "out/_next/static/chunks/3jymn2usnwrfp.js",
+        "bytes": 8558511
+      }
+    ],
+    "historicallyObservedCloudflareFileLimit": 20000,
+    "currentProviderLimitVerified": false,
+    "withinHistoricallyObservedLimit": false
+  },
+  "candidateSemanticMatch": true
+}
