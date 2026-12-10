@@ -1,5 +1,13 @@
 # Review log
 
+## 2026-12-10 — Daily fixed-source review
+
+- Source PR #2 42baf19e69085168f41dc00d71f73f681f84735d: 11191 candidates (1653 listed, 9465 ready, 73 discovery-held). Processed 46 (25 new keys, 21 changed sources); preserved 9419 exact decisions and dates.
+- Fresh: 4 reviewed, 16 held, 8 duplicate, 5 source-conflict, 12 fixture, 1 non-plugin; pending 0. Catalog 5901 = 1663 reviewed + 4233 held + 5 excluded; 20 additions, previous 5881 unchanged.
+- All 46 fixed manifest/patch identities and 33 numeric repository identities match. Five npm archive SRI checks pass; Endless Memory has two runtime text mismatches. One verified repository rename, raw Keel scaffold evidence and independent upstream skill license files are recorded. Authorization gaps remain held.
+- Local full gates passed (125 tests), including require-complete, diff check and production build: 11814 static pages, 59076 files, 866341947 bytes. Initial missing gates-report link was repaired before the passing run. Candidate semantics match PR #2. Discovery is partial: 5 queries, 60 repositories, 57 manifests, 2 errors; last success remains November 22. Cloudflare API is 401; exact-head preview, merge and production require independent evidence.
+- Evidence: [daily](../reports/review/2026-12-10.md), [static](../reports/review/2026-12-10.json), [gates](../reports/review/2026-12-10-gates.json), [HTTP](../reports/review/2026-12-10-production-http.json). No candidate code or hooks executed. Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-09 — Daily fixed-source review
 
 - Source PR #2 3647ea2e2b5c0d552aa7daefb68b242e64125c06: 11165 candidates (1653 listed, 9440 ready, 72 discovery-held). Processed 101 (60 new keys, 41 changed sources); retained 9339 exact decisions and dates.
