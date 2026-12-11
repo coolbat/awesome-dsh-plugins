@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:54:24.048Z",
+  "generatedAt": "2026-12-11T00:19:44.919Z",
   "candidates": [
     {
       "key": "1339316901:package.json",
@@ -27611,7 +27611,7 @@
       "patchExists": true,
       "package": "@agents-anywhere/dsh-bridge",
       "version": "0.1.0",
-      "commit": "edb8d37aa4114328c9fd940edb6d64d5ab14469d",
+      "commit": "633daceaedfb17ab70daa39b56a3255cc19e6c53",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -27619,12 +27619,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-11-05T20:42:27.368Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-05T20:35:00Z",
-        "stars": 2801,
+        "pushedAt": "2026-12-10T04:11:11Z",
+        "stars": 4034,
         "topics": [
           "acp",
           "agentclientprotocol",
@@ -27653,7 +27653,7 @@
       "patchExists": true,
       "package": "@agents-anywhere/dsh-bridge-next",
       "version": "2.2.0",
-      "commit": "edb8d37aa4114328c9fd940edb6d64d5ab14469d",
+      "commit": "633daceaedfb17ab70daa39b56a3255cc19e6c53",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -27661,12 +27661,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-11-05T20:42:27.368Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-05T20:35:00Z",
-        "stars": 2801,
+        "pushedAt": "2026-12-10T04:11:11Z",
+        "stars": 4034,
         "topics": [
           "acp",
           "agentclientprotocol",
@@ -27695,7 +27695,7 @@
       "patchExists": true,
       "package": "@agents-anywhere/dsh-aa-gateway",
       "version": "0.1.0",
-      "commit": "edb8d37aa4114328c9fd940edb6d64d5ab14469d",
+      "commit": "633daceaedfb17ab70daa39b56a3255cc19e6c53",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -27703,12 +27703,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-11-05T20:42:27.368Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-05T20:35:00Z",
-        "stars": 2801,
+        "pushedAt": "2026-12-10T04:11:11Z",
+        "stars": 4034,
         "topics": [
           "acp",
           "agentclientprotocol",
@@ -29021,6 +29021,35 @@
       }
     },
     {
+      "key": "1423073673:package.json",
+      "repositoryId": 1423073673,
+      "repository": "argszero/dsh-electron-marker-strip",
+      "repositoryUrl": "https://github.com/argszero/dsh-electron-marker-strip",
+      "repositoryNodeId": "R_kgDOVNJhiQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@argszero/dsh-electron-marker-strip",
+      "version": "0.2.0",
+      "commit": "7b6888308e7eb108bd526ecac4b666bc0a67d17a",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "deepseek-harness in:name,description,readme"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:54:48Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1413723970:package.json",
       "repositoryId": 1413723970,
       "repository": "argszero/dsh-mcp-tool-filter",
@@ -29519,6 +29548,43 @@
           "plugin",
           "web-search",
           "workbuddy"
+        ]
+      }
+    },
+    {
+      "key": "1488305715:package.json",
+      "repositoryId": 1488305715,
+      "repository": "AronRolstonAlex/dsh-iamtheboss",
+      "repositoryUrl": "https://github.com/AronRolstonAlex/dsh-iamtheboss",
+      "repositoryNodeId": "R_kgDOWLW-Mw",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "iamtheboss",
+      "version": "1.0.1",
+      "commit": "d7216b9ffd366a175f0e71cf70c5ca5e51c56525",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-11T00:16:27Z",
+        "stars": 1,
+        "topics": [
+          "agy-orch",
+          "codex-dot",
+          "deepseek-harness",
+          "dsh-plugin",
+          "iamtheboss",
+          "multi-agent",
+          "orchestration"
         ]
       }
     },
@@ -39918,8 +39984,8 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-remote-plugin",
-      "version": "0.9.0",
-      "commit": "483f59c9de22e0ebef6c20a6f95a426d5ac46f6a",
+      "version": "0.9.3",
+      "commit": "026ac392fd9446cd6e39320e3d4ece96f75b625f",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -39928,11 +39994,11 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-11-23T09:12:11.301Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-23T09:08:24Z",
+        "pushedAt": "2026-12-10T04:08:29Z",
         "stars": 2,
         "topics": ["deepseek-harness", "dsh-plugin", "remote-control"]
       }
@@ -41092,16 +41158,16 @@
       "patchExists": true,
       "package": "@bluebulu998/dsh-skill-manager",
       "version": "1.5.0",
-      "commit": "f04a57f86764550fadad47e3bb3f4d3072d611c4",
+      "commit": "f4fab0be218ec641a6e8401c2112f89782991c40",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-12-03T09:09:47.194Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-03T08:58:12Z",
+        "pushedAt": "2026-12-10T22:28:19Z",
         "stars": 1,
         "topics": []
       }
@@ -42422,17 +42488,21 @@
       "patchExists": true,
       "package": "dsh-context",
       "version": "0.92.0",
-      "commit": "ce799c49ace4aefeb56e82365e4bdaab5a19f02d",
+      "commit": "ce2269b9cfba7d952004804d3bf3d6dbedae3a5b",
       "defaultBranch": "main",
       "status": "already-listed",
       "blocker": null,
-      "discoveredBy": ["topic:dsh-external"],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "topic:dsh-external",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T09:55:54Z",
-        "stars": 5728,
+        "pushedAt": "2026-12-10T23:12:24Z",
+        "stars": 5748,
         "topics": [
           "cordis-plugin",
           "deepseek-harness",
@@ -43447,16 +43517,16 @@
       "patchExists": true,
       "package": "dsh-keys-manager",
       "version": "0.5.0-alpha.1",
-      "commit": "60c39f19408d0162670cb97b1fa022342fbf4418",
+      "commit": "ef9cac882ecb3ddab0e16ae4399db18034a36334",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["topic:dsh-external"],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T11:59:10Z",
+        "pushedAt": "2026-12-10T05:55:14Z",
         "stars": 4,
         "topics": [
           "deepseek-harness",
@@ -43480,16 +43550,16 @@
       "patchExists": true,
       "package": "dsh-llm-omp-transports",
       "version": "0.5.0-alpha.1",
-      "commit": "60c39f19408d0162670cb97b1fa022342fbf4418",
+      "commit": "ef9cac882ecb3ddab0e16ae4399db18034a36334",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["topic:dsh-external"],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T11:59:10Z",
+        "pushedAt": "2026-12-10T05:55:14Z",
         "stars": 4,
         "topics": [
           "deepseek-harness",
@@ -46818,6 +46888,31 @@
       }
     },
     {
+      "key": "1447058027:package.json",
+      "repositoryId": 1447058027,
+      "repository": "Casper-Mars/dsh-agent-cto",
+      "repositoryUrl": "https://github.com/Casper-Mars/dsh-agent-cto",
+      "repositoryNodeId": "R_kgDOVkBaaw",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@casper-mars/dsh-agent-cto",
+      "version": "0.10.2",
+      "commit": "ec8f96e9601b21f3934e2178ab1bd09115e73ce4",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:32:23Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1417054158:package.json",
       "repositoryId": 1417054158,
       "repository": "Casper-Mars/dsh-investment-agent",
@@ -47862,7 +47957,7 @@
       "patchExists": true,
       "package": "dsh-go-example-album",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -47871,12 +47966,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -47903,7 +47998,7 @@
       "patchExists": true,
       "package": "dsh-go-example-files",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -47912,12 +48007,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -47944,7 +48039,7 @@
       "patchExists": true,
       "package": "dsh-go-example-overlay",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -47953,12 +48048,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -47985,7 +48080,7 @@
       "patchExists": true,
       "package": "dsh-go-example-quick",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -47994,12 +48089,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48026,7 +48121,7 @@
       "patchExists": true,
       "package": "dsh-go-example-readaloud",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48035,12 +48130,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48067,7 +48162,7 @@
       "patchExists": true,
       "package": "dsh-go-example-styles",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48076,12 +48171,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48108,7 +48203,7 @@
       "patchExists": true,
       "package": "dsh-go-example-toolbox",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48117,12 +48212,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48149,7 +48244,7 @@
       "patchExists": true,
       "package": "dsh-go-example-usage",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48158,12 +48253,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48190,7 +48285,7 @@
       "patchExists": true,
       "package": "dsh-go-example-weather",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48199,12 +48294,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48231,7 +48326,7 @@
       "patchExists": true,
       "package": "dsh-go-example-workbench",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48240,12 +48335,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48272,7 +48367,7 @@
       "patchExists": true,
       "package": "dsh-go-bridge",
       "version": "0.4.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48281,12 +48376,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48313,7 +48408,7 @@
       "patchExists": true,
       "package": "@ccch1mneyyy/dsh-media",
       "version": "0.3.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48322,12 +48417,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48354,7 +48449,7 @@
       "patchExists": true,
       "package": "local-my-plugin",
       "version": "0.1.0",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -48363,12 +48458,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -48395,7 +48490,7 @@
       "patchExists": false,
       "package": "broken-demo",
       "version": "0.0.1",
-      "commit": "b8efca8311f23df04f01df4a6deb90e67843d810",
+      "commit": "a7f5d500f4e2ca24317b3eba840c9b19dc9499b5",
       "defaultBranch": "main",
       "status": "held",
       "blocker": "referenced-patch-missing",
@@ -48404,12 +48499,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:52:02Z",
-        "stars": 41393,
+        "pushedAt": "2026-12-11T00:19:15Z",
+        "stars": 44141,
         "topics": [
           "ai-agent",
           "android",
@@ -51890,6 +51985,557 @@
       }
     },
     {
+      "key": "1342522651:c-boundary/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-boundary/package.json",
+      "patch": "c-boundary/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-boundary",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-cascade/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-cascade/package.json",
+      "patch": "c-cascade/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-cascade",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-channel/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-channel/package.json",
+      "patch": "c-channel/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-channel",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-command/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-command/package.json",
+      "patch": "c-command/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-command",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-constrain/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-constrain/package.json",
+      "patch": "c-constrain/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-constrain",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-file/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-file/package.json",
+      "patch": "c-file/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-file",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-flow-pipeline8/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-flow-pipeline8/package.json",
+      "patch": "c-flow-pipeline8/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-flow-pipeline8",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-flow-plan/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-flow-plan/package.json",
+      "patch": "c-flow-plan/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-flow-plan",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-flow/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-flow/package.json",
+      "patch": "c-flow/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-flow",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-group/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-group/package.json",
+      "patch": "c-group/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-group",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-guide/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-guide/package.json",
+      "patch": "c-guide/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-guide",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-memory/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-memory/package.json",
+      "patch": "c-memory/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-memory",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-parse/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-parse/package.json",
+      "patch": "c-parse/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-parse",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-path/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-path/package.json",
+      "patch": "c-path/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-path",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-push/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-push/package.json",
+      "patch": "c-push/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-push",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-run/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-run/package.json",
+      "patch": "c-run/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-run",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-spawn/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-spawn/package.json",
+      "patch": "c-spawn/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-spawn",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-sync/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-sync/package.json",
+      "patch": "c-sync/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-sync",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
+      "key": "1342522651:c-tool/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "c-tool/package.json",
+      "patch": "c-tool/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/c-tool",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
       "key": "1342522651:code-map/package.json",
       "repositoryId": 1342522651,
       "repository": "changguo1998/dsh-toolset",
@@ -52296,6 +52942,35 @@
       }
     },
     {
+      "key": "1342522651:preference-analysis/package.json",
+      "repositoryId": 1342522651,
+      "repository": "changguo1998/dsh-toolset",
+      "repositoryUrl": "https://github.com/changguo1998/dsh-toolset",
+      "repositoryNodeId": "R_kgDOUAVFGw",
+      "manifest": "preference-analysis/package.json",
+      "patch": "preference-analysis/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@dsh-toolset/preference-analysis",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:27Z",
+        "stars": 0,
+        "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
+      }
+    },
+    {
       "key": "1342522651:rule-engine/package.json",
       "repositoryId": 1342522651,
       "repository": "changguo1998/dsh-toolset",
@@ -52479,8 +53154,8 @@
       "patch": "TUI/cordis.patch.yml",
       "patchExists": true,
       "package": "@dsh-toolset/tui",
-      "version": "0.1.0",
-      "commit": "4e85aecc812a6b7eb8883d1e77e4b1c340cd4d98",
+      "version": "2.0.0",
+      "commit": "f4932641e94b5ffda9f18503310bba034f346b12",
       "defaultBranch": "main",
       "status": "already-listed",
       "blocker": null,
@@ -52489,11 +53164,11 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-10-09T07:28:07.467Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-10-09T07:26:53Z",
+        "pushedAt": "2026-12-10T23:55:27Z",
         "stars": 0,
         "topics": ["dsh", "dsh-plugin", "dsh-plugins"]
       }
@@ -60712,6 +61387,34 @@
           "restream",
           "subtitles"
         ]
+      }
+    },
+    {
+      "key": "1462078505:package.json",
+      "repositoryId": 1462078505,
+      "repository": "CodandoTV/codando-monitor",
+      "repositoryUrl": "https://github.com/CodandoTV/codando-monitor",
+      "repositoryNodeId": "R_kgDOVyWMKQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@codando/dsh-codando-monitor",
+      "version": "0.4.1",
+      "commit": "f017161879ddd98d3a636a360febf6d559c11642",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:15:27Z",
+        "stars": 1,
+        "topics": ["dashboard", "deepseek-harness", "dsh", "github", "plugin"]
       }
     },
     {
@@ -83279,18 +83982,18 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-sweeper",
-      "version": "1.5.29",
-      "commit": "7d216b9026624e9035d2e66e3c738d7650d93126",
+      "version": "1.7.4",
+      "commit": "808fc6e3e88a98d69e62fc40afb31471dc078116",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["\"dsh.bundle.patch\" in:readme", "topic:dsh-plugin"],
-      "observedAt": "2026-12-05T21:20:08.662Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-05T19:14:44Z",
-        "stars": 102,
+        "pushedAt": "2026-12-10T22:06:41Z",
+        "stars": 104,
         "topics": [
           "cleanup",
           "deepseek-harness",
@@ -83501,6 +84204,31 @@
         "pushedAt": "2026-09-24T12:42:38Z",
         "stars": 0,
         "topics": []
+      }
+    },
+    {
+      "key": "1490048262:package.json",
+      "repositoryId": 1490048262,
+      "repository": "dustleafwjl/dsh-personal-bot",
+      "repositoryUrl": "https://github.com/dustleafwjl/dsh-personal-bot",
+      "repositoryNodeId": "R_kgDOWNBVBg",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-personal-bot",
+      "version": "0.1.1",
+      "commit": "d4f6c966d719296574f04d4cd0943a7c61dbd65f",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme", "topic:dsh-plugin"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:34:22Z",
+        "stars": 0,
+        "topics": ["dsh-plugin"]
       }
     },
     {
@@ -87954,6 +88682,35 @@
       }
     },
     {
+      "key": "1491683439:package.json",
+      "repositoryId": 1491683439,
+      "repository": "Emilelu/dsh-goal-dsh",
+      "repositoryUrl": "https://github.com/Emilelu/dsh-goal-dsh",
+      "repositoryNodeId": "R_kgDOWOlIbw",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@local/dsh-goal-dsh",
+      "version": "2.0.0",
+      "commit": "b90a1e4d0d70de230158393807286acddac206c3",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "deepseek-harness in:name,description,readme"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-11T00:13:38Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1395855344:package.json",
       "repositoryId": 1395855344,
       "repository": "emo-bird/dsh-scrape-preset",
@@ -92345,6 +93102,42 @@
       }
     },
     {
+      "key": "1490740358:package.json",
+      "repositoryId": 1490740358,
+      "repository": "fangfang19/dsh-plugin-weisheng-scrm",
+      "repositoryUrl": "https://github.com/fangfang19/dsh-plugin-weisheng-scrm",
+      "repositoryNodeId": "R_kgDOWNrkhg",
+      "manifest": "package.json",
+      "patch": "patches/bundle.yaml",
+      "patchExists": true,
+      "package": "dsh-plugin-weisheng-scrm",
+      "version": "1.1.1",
+      "commit": "5090626143d615e5df0e8f2285aa32a87983a217",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:13:50Z",
+        "stars": 0,
+        "topics": [
+          "dsh-plugin",
+          "dsh-plugin-mcp",
+          "mcp",
+          "oauth",
+          "scrm",
+          "wecom"
+        ]
+      }
+    },
+    {
       "key": "1449991898:package.json",
       "repositoryId": 1449991898,
       "repository": "fangfengxiang/lz-work-bootstrap",
@@ -94162,8 +94955,8 @@
       "patch": "ds-bot/cordis.patch.yml",
       "patchExists": true,
       "package": "ds-bot",
-      "version": "0.4.8",
-      "commit": "910097d5dd79a6fc3e0f7b8cdc599bf54115d2b3",
+      "version": "0.4.9",
+      "commit": "6b33b98ce3e83b9f5350fdaae094da458edf1f62",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -94172,12 +94965,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-08T19:36:12.866Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-08T19:36:25Z",
-        "stars": 10082,
+        "pushedAt": "2026-12-10T04:04:37Z",
+        "stars": 10184,
         "topics": ["bot", "deepseek-harness", "dsh-plugin", "multi-agent"]
       }
     },
@@ -103310,6 +104103,46 @@
       }
     },
     {
+      "key": "1491242399:package.json",
+      "repositoryId": 1491242399,
+      "repository": "fyhbauyg/dsh-session-call",
+      "repositoryUrl": "https://github.com/fyhbauyg/dsh-session-call",
+      "repositoryNodeId": "R_kgDOWOKNnw",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-session-call",
+      "version": "0.2.0",
+      "commit": "52c8d8010cd9714cbbde4d4bbedf9745bfd349b8",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:18:21Z",
+        "stars": 0,
+        "topics": [
+          "agent-communication",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "inter-agent",
+          "multi-agent",
+          "nodejs",
+          "plugin",
+          "session",
+          "steer"
+        ]
+      }
+    },
+    {
       "key": "1340874876:package.json",
       "repositoryId": 1340874876,
       "repository": "FYHC1/dsh-web-manager",
@@ -104788,23 +105621,18 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-web-startup-auth",
-      "version": "0.1.10",
-      "commit": "b5f7f1c651e79ea0815f1e89ba41f27b053b972a",
+      "version": "0.1.16",
+      "commit": "e25a57f89e58e57827aa35e42a73ea2d027bbc3f",
       "defaultBranch": "main",
       "status": "already-listed",
       "blocker": null,
-      "discoveredBy": [
-        "\"DeepSeek Harness\" plugin in:name,description,readme",
-        "\"dsh.bundle.patch\" in:readme",
-        "deepseek-harness in:name,description,readme",
-        "topic:dsh-plugin"
-      ],
-      "observedAt": "2026-09-15T17:41:37.993Z",
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme", "topic:dsh-plugin"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-09-15T17:26:27Z",
-        "stars": 41,
+        "pushedAt": "2026-12-10T03:11:22Z",
+        "stars": 79,
         "topics": ["dsh-plugin"]
       }
     },
@@ -106614,7 +107442,7 @@
       "patchExists": true,
       "package": "dsh-dev-department",
       "version": "1.1.0",
-      "commit": "95fdec518b931fcfa7c1017cf4dedd53492d4c44",
+      "commit": "50fff39bfdbc8334f8f98561a8b7bf038511d662",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -106622,11 +107450,11 @@
         "\"DeepSeek Harness\" plugin in:name,description,readme",
         "\"dsh.bundle.patch\" in:readme"
       ],
-      "observedAt": "2026-11-27T22:05:04.092Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-27T20:28:57Z",
+        "pushedAt": "2026-12-10T22:38:36Z",
         "stars": 0,
         "topics": []
       }
@@ -110137,6 +110965,31 @@
           "dsh-plugin",
           "dsh-plugins"
         ]
+      }
+    },
+    {
+      "key": "1459821119:package.json",
+      "repositoryId": 1459821119,
+      "repository": "gpboyer2/dsh-archived-open",
+      "repositoryUrl": "https://github.com/gpboyer2/dsh-archived-open",
+      "repositoryNodeId": "R_kgDOVwMaPw",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-archived-open",
+      "version": "0.1.0",
+      "commit": "81f415aa10ce8022e6854635bea8dfb61c0bdb48",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme", "topic:dsh-plugin"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:07:29Z",
+        "stars": 1,
+        "topics": ["dsh-plugin"]
       }
     },
     {
@@ -114963,18 +115816,18 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-macro-memory",
-      "version": "0.53.5",
-      "commit": "76d30d605dfaa3c8e158418378c4b7699cbb6a6f",
+      "version": "0.59.7",
+      "commit": "6943a260ffcc71558af5b68f6d1ff823fd3aae8e",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["topic:dsh-plugin"],
-      "observedAt": "2026-12-06T21:21:00.330Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-06T21:18:34Z",
-        "stars": 3,
+        "pushedAt": "2026-12-11T00:16:47Z",
+        "stars": 4,
         "topics": [
           "deepseek-harness",
           "dsh",
@@ -114998,17 +115851,17 @@
       "patchExists": true,
       "package": "dsh-memory-nebula",
       "version": "1.11.79",
-      "commit": "76d30d605dfaa3c8e158418378c4b7699cbb6a6f",
+      "commit": "6943a260ffcc71558af5b68f6d1ff823fd3aae8e",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["topic:dsh-plugin"],
-      "observedAt": "2026-12-06T21:21:00.330Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-06T21:18:34Z",
-        "stars": 3,
+        "pushedAt": "2026-12-11T00:16:47Z",
+        "stars": 4,
         "topics": [
           "deepseek-harness",
           "dsh",
@@ -115032,17 +115885,17 @@
       "patchExists": true,
       "package": "meow-memory",
       "version": "0.33.0",
-      "commit": "76d30d605dfaa3c8e158418378c4b7699cbb6a6f",
+      "commit": "6943a260ffcc71558af5b68f6d1ff823fd3aae8e",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["topic:dsh-plugin"],
-      "observedAt": "2026-12-06T21:21:00.330Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-06T21:18:34Z",
-        "stars": 3,
+        "pushedAt": "2026-12-11T00:16:47Z",
+        "stars": 4,
         "topics": [
           "deepseek-harness",
           "dsh",
@@ -119405,6 +120258,34 @@
       }
     },
     {
+      "key": "1481194642:package.json",
+      "repositoryId": 1481194642,
+      "repository": "Hermod-Engine/dsh-hermod",
+      "repositoryUrl": "https://github.com/Hermod-Engine/dsh-hermod",
+      "repositoryNodeId": "R_kgDOWEk8kg",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-hermod",
+      "version": "0.1.0",
+      "commit": "74c649633d328700fff0a9a40ddfc3952ec60c89",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:32:17Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1341542059:package.json",
       "repositoryId": 1341542059,
       "repository": "hero-goblins/dsh-macos-skin",
@@ -122926,6 +123807,34 @@
       }
     },
     {
+      "key": "1489317877:package.json",
+      "repositoryId": 1489317877,
+      "repository": "HONY1233/dsh-outer-link",
+      "repositoryUrl": "https://github.com/HONY1233/dsh-outer-link",
+      "repositoryNodeId": "R_kgDOWMUv9Q",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-outer-link",
+      "version": "0.5.177",
+      "commit": "8a7c2b60559f5f790538f76d7cda7a84977292b1",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:12:51Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1336508458:package.json",
       "repositoryId": 1336508458,
       "repository": "hoobooyoo/deepseek-harness-tui",
@@ -125381,17 +126290,20 @@
       "patch": "packages/dsh-analytics/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-analytics",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125406,17 +126318,20 @@
       "patch": "packages/dsh-artifacts/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-artifacts",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125431,17 +126346,20 @@
       "patch": "packages/dsh-auth/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-auth",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125456,17 +126374,20 @@
       "patch": "packages/dsh-eda-host/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-eda-host",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125481,17 +126402,76 @@
       "patch": "packages/dsh-eda-selection/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-eda-selection",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
+        "stars": 10,
+        "topics": []
+      }
+    },
+    {
+      "key": "1349146465:packages/dsh-engineering-workbench/package.json",
+      "repositoryId": 1349146465,
+      "repository": "Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryUrl": "https://github.com/Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryNodeId": "R_kgDOUGpXYQ",
+      "manifest": "packages/dsh-engineering-workbench/package.json",
+      "patch": "packages/dsh-engineering-workbench/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@huaqiu/dsh-engineering-workbench",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:33:01Z",
+        "stars": 10,
+        "topics": []
+      }
+    },
+    {
+      "key": "1349146465:packages/dsh-green-workbench/package.json",
+      "repositoryId": 1349146465,
+      "repository": "Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryUrl": "https://github.com/Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryNodeId": "R_kgDOUGpXYQ",
+      "manifest": "packages/dsh-green-workbench/package.json",
+      "patch": "packages/dsh-green-workbench/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@huaqiu/dsh-green-workbench",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125506,17 +126486,20 @@
       "patch": "packages/dsh-hardware-ui/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-hardware-ui",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125531,17 +126514,20 @@
       "patch": "packages/dsh-hqsch/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-hqsch",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125556,17 +126542,20 @@
       "patch": "packages/dsh-huaqiu-about/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-huaqiu-about",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125610,17 +126599,20 @@
       "patch": "packages/dsh-kicad/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-kicad",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125635,17 +126627,48 @@
       "patch": "packages/dsh-pcb-initial-placement/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-pcb-initial-placement",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
+        "stars": 10,
+        "topics": []
+      }
+    },
+    {
+      "key": "1349146465:packages/dsh-plugin-market/package.json",
+      "repositoryId": 1349146465,
+      "repository": "Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryUrl": "https://github.com/Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryNodeId": "R_kgDOUGpXYQ",
+      "manifest": "packages/dsh-plugin-market/package.json",
+      "patch": "packages/dsh-plugin-market/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@huaqiu/dsh-plugin-market",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125689,17 +126712,20 @@
       "patch": "packages/dsh-tool-kicad-schematic-gen/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-tool-kicad-schematic-gen",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125714,17 +126740,20 @@
       "patch": "packages/dsh-tool-part-search/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-tool-part-search",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125739,17 +126768,20 @@
       "patch": "packages/dsh-tool-pcb-viewer/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-tool-pcb-viewer",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125764,17 +126796,20 @@
       "patch": "packages/dsh-tool-plugin-update/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-tool-plugin-update",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125789,17 +126824,20 @@
       "patch": "packages/dsh-tool-quote/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-tool-quote",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125842,17 +126880,20 @@
       "patch": "packages/dsh-tool-symbol-footprint/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-tool-symbol-footprint",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125867,17 +126908,48 @@
       "patch": "packages/dsh-ui-theme-huaqiu/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/dsh-ui-theme-huaqiu",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
+        "stars": 10,
+        "topics": []
+      }
+    },
+    {
+      "key": "1349146465:packages/dsh-xiaoqiu/package.json",
+      "repositoryId": 1349146465,
+      "repository": "Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryUrl": "https://github.com/Huaqiu-Electronics/dsh-pcb-eda",
+      "repositoryNodeId": "R_kgDOUGpXYQ",
+      "manifest": "packages/dsh-xiaoqiu/package.json",
+      "patch": "packages/dsh-xiaoqiu/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@huaqiu/dsh-xiaoqiu",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -125892,17 +126964,20 @@
       "patch": "packages/hardware-artifacts/cordis.patch.yml",
       "patchExists": true,
       "package": "@huaqiu/hardware-artifacts",
-      "version": "0.7.23",
-      "commit": "7267f1d8f8634bf0fc9196c6a8a8927140fc50dd",
+      "version": "0.8.4",
+      "commit": "27b6ada5a946632c25ac2a8479d3f5c8b7ff5c6d",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T18:45:30Z",
+        "pushedAt": "2026-12-10T03:33:01Z",
         "stars": 10,
         "topics": []
       }
@@ -128034,51 +129109,6 @@
           "dsh-better-sidebar",
           "dsh-plugin",
           "knowledge-graph"
-        ]
-      }
-    },
-    {
-      "key": "1485139667:packages/dsh-plugin-azimuthd/package.json",
-      "repositoryId": 1485139667,
-      "repository": "HyperCubies/azimuthd",
-      "repositoryUrl": "https://github.com/HyperCubies/azimuthd",
-      "repositoryNodeId": "R_kgDOWIVu0w",
-      "manifest": "packages/dsh-plugin-azimuthd/package.json",
-      "patch": "packages/dsh-plugin-azimuthd/cordis.patch.yml",
-      "patchExists": true,
-      "package": "dsh-plugin-azimuthd",
-      "version": "0.1.0",
-      "commit": "d33fb2de6f26cfeabb07b7ceaaa359885c3f1a57",
-      "defaultBranch": "main",
-      "status": "ready-for-review",
-      "blocker": null,
-      "discoveredBy": [
-        "\"DeepSeek Harness\" plugin in:name,description,readme",
-        "deepseek-harness in:name,description,readme",
-        "topic:dsh-plugin"
-      ],
-      "observedAt": "2026-12-06T08:57:04.123Z",
-      "metadata": {
-        "archived": false,
-        "fork": false,
-        "pushedAt": "2026-12-06T08:48:45Z",
-        "stars": 1,
-        "topics": [
-          "ai-agents",
-          "azimuthd",
-          "codex",
-          "coding-agent",
-          "control-plane",
-          "deepseek-harness",
-          "dsh-plugin",
-          "llms-txt",
-          "napcat",
-          "onebot",
-          "onebot-v11",
-          "qq-bot",
-          "self-hosted",
-          "slack-bot",
-          "sqlite"
         ]
       }
     },
@@ -130374,16 +131404,16 @@
       "patchExists": true,
       "package": "canghai",
       "version": "0.1.0",
-      "commit": "2b3c84a61964b0c23026efac44ac9d30ff4f6f81",
+      "commit": "27ff1dd947572d55d81ab5766de0cbfda1a00f4b",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["\"dsh.bundle.patch\" in:readme", "topic:dsh-plugin"],
-      "observedAt": "2026-11-26T22:24:33.358Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-26T21:03:39Z",
+        "pushedAt": "2026-12-10T23:04:53Z",
         "stars": 0,
         "topics": [
           "anime",
@@ -130521,6 +131551,54 @@
         "pushedAt": "2026-10-16T22:03:05Z",
         "stars": 0,
         "topics": []
+      }
+    },
+    {
+      "key": "1485139667:packages/dsh-plugin-azimuthd/package.json",
+      "repositoryId": 1485139667,
+      "repository": "iceglint/azimuthd",
+      "repositoryUrl": "https://github.com/iceglint/azimuthd",
+      "repositoryNodeId": "R_kgDOWIVu0w",
+      "manifest": "packages/dsh-plugin-azimuthd/package.json",
+      "patch": "packages/dsh-plugin-azimuthd/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-plugin-azimuthd",
+      "version": "0.7.0",
+      "commit": "cf719fd719ffe706587fde28fe027cb647352005",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-11T00:06:32Z",
+        "stars": 2,
+        "topics": [
+          "ai-agents",
+          "azimuthd",
+          "claude-code",
+          "codex",
+          "coding-agent",
+          "control-plane",
+          "deepseek-harness",
+          "dsh-plugin",
+          "llms-txt",
+          "napcat",
+          "onebot",
+          "onebot-v11",
+          "qq",
+          "qq-bot",
+          "self-hosted",
+          "slack",
+          "slack-bot",
+          "sqlite"
+        ]
       }
     },
     {
@@ -141867,8 +142945,8 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-model-palette",
-      "version": "0.13.0",
-      "commit": "30964a92de8696df74df6e6c689cdbb8c347c836",
+      "version": "0.24.1",
+      "commit": "78732277671337f8d3a63fbd744d445c90c8c3bb",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -141877,11 +142955,11 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-09-19T21:29:02.911Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-09-19T21:23:30Z",
+        "pushedAt": "2026-12-10T04:09:14Z",
         "stars": 1,
         "topics": [
           "command-palette",
@@ -143535,6 +144613,31 @@
           "multi-agent",
           "orchestration"
         ]
+      }
+    },
+    {
+      "key": "1469803345:package.json",
+      "repositoryId": 1469803345,
+      "repository": "jiangdaxia-AI/hindsight-dsh",
+      "repositoryUrl": "https://github.com/jiangdaxia-AI/hindsight-dsh",
+      "repositoryNodeId": "R_kgDOV5trUQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "hindsight-dsh",
+      "version": "0.4.3",
+      "commit": "c4eb876a1f3cd7ec26e6aa835ed73c0f0efad736",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme", "topic:dsh-plugin"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:13:12Z",
+        "stars": 2,
+        "topics": ["dsh-plugin"]
       }
     },
     {
@@ -154912,16 +156015,19 @@
       "patchExists": true,
       "package": "@intelligent-ui/dsh",
       "version": "0.2.2",
-      "commit": "1f44e8a97001fa51285cd86f53445e58d4ae7911",
+      "commit": "6098a1fef045d69f5517c4eef941f49d330bcc51",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-12-09T12:54:24.048Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-09T12:25:16Z",
+        "pushedAt": "2026-12-10T23:27:08Z",
         "stars": 0,
         "topics": []
       }
@@ -158165,6 +159271,42 @@
           "orchestration",
           "pi-package",
           "subagents"
+        ]
+      }
+    },
+    {
+      "key": "1487168093:package.json",
+      "repositoryId": 1487168093,
+      "repository": "Kelsonz/dsh-pulse-harness-plugin",
+      "repositoryUrl": "https://github.com/Kelsonz/dsh-pulse-harness-plugin",
+      "repositoryNodeId": "R_kgDOWKRiXQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@local/dsh-pulse",
+      "version": "0.3.5",
+      "commit": "62f30fbf0b3c0bf215f65c384d45df91e7d9665d",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:15:05Z",
+        "stars": 0,
+        "topics": [
+          "deepseek-harness",
+          "deepseek-pulse",
+          "dsh-plugin",
+          "token",
+          "token-usage",
+          "usage"
         ]
       }
     },
@@ -167172,17 +168314,22 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-skill-mcp-market",
-      "version": "0.5.297",
-      "commit": "0ef410da94562b44faf4ca2ce339b84c8d8f6627",
+      "version": "0.5.349",
+      "commit": "55b53ae208b34d0f873f063255277204a90b71c0",
       "defaultBranch": "master",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": ["\"dsh.bundle.patch\" in:readme", "topic:dsh-plugin"],
-      "observedAt": "2026-12-08T19:36:12.866Z",
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-08T18:56:47Z",
+        "pushedAt": "2026-12-11T00:06:30Z",
         "stars": 0,
         "topics": [
           "agent-skills",
@@ -167765,20 +168912,21 @@
       "patchExists": true,
       "package": "@chunkdash/dsh-crossdesk-sidebar",
       "version": "0.2.0",
-      "commit": "5c5ffc4ad22bea1cfcaa0a76a5dbcb8bc31f44c3",
+      "commit": "6e58de290fb1b1634c980ad5d6251c3bd8926257",
       "defaultBranch": "dev",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": [
         "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-08T19:36:12.866Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-08T19:34:07Z",
-        "stars": 12727,
+        "pushedAt": "2026-12-10T04:14:00Z",
+        "stars": 13145,
         "topics": [
           "cli",
           "cplusplus",
@@ -167808,20 +168956,21 @@
       "patchExists": true,
       "package": "@chunkdash/crossdesk-mcp",
       "version": "0.2.0",
-      "commit": "5c5ffc4ad22bea1cfcaa0a76a5dbcb8bc31f44c3",
+      "commit": "6e58de290fb1b1634c980ad5d6251c3bd8926257",
       "defaultBranch": "dev",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": [
         "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-08T19:36:12.866Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-08T19:34:07Z",
-        "stars": 12727,
+        "pushedAt": "2026-12-10T04:14:00Z",
+        "stars": 13145,
         "topics": [
           "cli",
           "cplusplus",
@@ -186738,6 +187887,35 @@
       }
     },
     {
+      "key": "1490778109:package.json",
+      "repositoryId": 1490778109,
+      "repository": "longb0522-gif/dshm-stock-fund-preset",
+      "repositoryUrl": "https://github.com/longb0522-gif/dshm-stock-fund-preset",
+      "repositoryNodeId": "R_kgDOWNt3_Q",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dshm-stock-fund-preset",
+      "version": "1.0.0",
+      "commit": "24b2db89efa952bbf2b3718d9a6f728a875ea342",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "deepseek-harness in:name,description,readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:14:04Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1430270912:package.json",
       "repositoryId": 1430270912,
       "repository": "longge1213812138/dsh-anon-mode",
@@ -188398,6 +189576,44 @@
           "mp3",
           "text-to-speech",
           "voice-alert"
+        ]
+      }
+    },
+    {
+      "key": "1490054976:package.json",
+      "repositoryId": 1490054976,
+      "repository": "lpc0387/dsh-peer",
+      "repositoryUrl": "https://github.com/lpc0387/dsh-peer",
+      "repositoryNodeId": "R_kgDOWNBvQA",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-peer-link",
+      "version": "0.4.1",
+      "commit": "0694eec1d64d0f1f86473c3f4554c997c9509a8d",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:44:45Z",
+        "stars": 0,
+        "topics": [
+          "agent-collaboration",
+          "deepseek-harness",
+          "dsh-plugin",
+          "floating-orb",
+          "multi-agent",
+          "multi-device",
+          "plugin",
+          "ssh",
+          "task-routing"
         ]
       }
     },
@@ -199523,7 +200739,7 @@
       "patchExists": true,
       "package": "@soduwork/dsh-managed-gateway",
       "version": "1.0.0",
-      "commit": "976e97adb5d85d18c9f9e7d8ab504041fa27c404",
+      "commit": "1ff01aa57c752a19285cfd52da8bd7c9f33b69b4",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -199531,12 +200747,12 @@
         "\"DeepSeek Harness\" plugin in:name,description,readme",
         "deepseek-harness in:name,description,readme"
       ],
-      "observedAt": "2026-11-23T09:12:11.301Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-23T09:11:22Z",
-        "stars": 6903,
+        "pushedAt": "2026-12-10T04:13:27Z",
+        "stars": 10396,
         "topics": [
           "agent-harness",
           "agent-orchestration",
@@ -206372,8 +207588,8 @@
       "patch": "packages/dsh-host/cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-berrycode",
-      "version": "0.1.3",
-      "commit": "55b95fa676a4e4dc6b103d6d5e414665b0c48c06",
+      "version": "2.1.39",
+      "commit": "12bcec25920ba4b75a454c7d2e48471bf0224db7",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -206382,12 +207598,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-11-29T21:20:59.843Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T20:51:41Z",
-        "stars": 1,
+        "pushedAt": "2026-12-11T00:16:19Z",
+        "stars": 3,
         "topics": ["deepseek-harness", "dsh", "dsh-plugin"]
       }
     },
@@ -215491,6 +216707,84 @@
       }
     },
     {
+      "key": "1490750345:package.json",
+      "repositoryId": 1490750345,
+      "repository": "Naruto-q/homo-lumo-orbital",
+      "repositoryUrl": "https://github.com/Naruto-q/homo-lumo-orbital",
+      "repositoryNodeId": "R_kgDOWNsLiQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "homo-lumo-orbital",
+      "version": "1.0.1",
+      "commit": "ffe99e0c3fc181cb560f209ab3f4b0f5762709eb",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:37:35Z",
+        "stars": 0,
+        "topics": [
+          "computational-chemistry",
+          "dsh",
+          "dsh-plugin",
+          "frontier-orbitals",
+          "homo",
+          "lumo",
+          "molecular-orbital",
+          "multiwfn",
+          "skill",
+          "vmd",
+          "wavefunction"
+        ]
+      }
+    },
+    {
+      "key": "1490688074:package.json",
+      "repositoryId": 1490688074,
+      "repository": "Naruto-q/render-structure-ase-vesta",
+      "repositoryUrl": "https://github.com/Naruto-q/render-structure-ase-vesta",
+      "repositoryNodeId": "R_kgDOWNoYSg",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "render-structure-ase-vesta",
+      "version": "1.1.1",
+      "commit": "005a709909cfbb79065ff4f08fdef393ed82c0a3",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "deepseek-harness in:name,description,readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:07:07Z",
+        "stars": 0,
+        "topics": [
+          "ase",
+          "computational-chemistry",
+          "materials-science",
+          "povray",
+          "skill",
+          "structure-visualization",
+          "vesta"
+        ]
+      }
+    },
+    {
       "key": "1421489007:package.json",
       "repositoryId": 1421489007,
       "repository": "NaruZkurai/nzk-cs-mcp-dsh-plugin",
@@ -218354,7 +219648,7 @@
       "patchExists": true,
       "package": "@open-design/dsh-runtime",
       "version": "0.1.0",
-      "commit": "de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf",
+      "commit": "7a50edc86d8bfc64dd702b3ebf33b438c4c22ac5",
       "defaultBranch": "main",
       "status": "already-listed",
       "blocker": null,
@@ -218363,12 +219657,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-08T03:01:33.604Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-08T02:56:36Z",
-        "stars": 111452,
+        "pushedAt": "2026-12-10T04:11:41Z",
+        "stars": 111729,
         "topics": [
           "agent-skills",
           "ai-design",
@@ -230417,8 +231711,8 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-design-studio",
-      "version": "1.0.0",
-      "commit": "9014bf9d1296cc224c74ba7672f96267e8ed80a3",
+      "version": "2.8.0",
+      "commit": "2cae2d5edf6847a9ba8fd303b4dc961fe6d48388",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -230426,26 +231720,33 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-11-22T20:23:31.961Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-22T20:13:35Z",
-        "stars": 135,
+        "pushedAt": "2026-12-10T04:10:05Z",
+        "stars": 295,
         "topics": [
           "ai-agent",
+          "ai-design",
           "canvas",
+          "code-generation",
+          "dashboard",
           "deepseek",
           "deepseek-harness",
           "design-canvas",
+          "design-system",
           "design-tools",
           "dsh",
           "dsh-plugin",
           "html-preview",
           "live-preview",
+          "lvgl",
           "mockup",
           "prototyping",
-          "ui-design"
+          "resume",
+          "ui-design",
+          "wechat-miniprogram"
         ]
       }
     },
@@ -237952,6 +239253,38 @@
         "pushedAt": "2026-09-20T06:23:33Z",
         "stars": 1,
         "topics": []
+      }
+    },
+    {
+      "key": "1476195617:package.json",
+      "repositoryId": 1476195617,
+      "repository": "pipefactory/dsh-plugin-btw",
+      "repositoryUrl": "https://github.com/pipefactory/dsh-plugin-btw",
+      "repositoryNodeId": "R_kgDOV_z1IQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@pipefactory/dsh-plugin-btw",
+      "version": "0.11.0",
+      "commit": "bb460215987c26c65018de2f14ac09de940d973c",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["topic:dsh-plugin"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:59:28Z",
+        "stars": 0,
+        "topics": [
+          "btw",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "side-question",
+          "web"
+        ]
       }
     },
     {
@@ -249957,18 +251290,18 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "@rhkfullstack/agent-skills",
-      "version": "1.1.0",
-      "commit": "8e26ed4a2f18d9fa208d607ce6fc6c5b6ab343c1",
+      "version": "1.3.0",
+      "commit": "1aaaef52a3b840abfdd942077958edd7d09480c9",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
-      "observedAt": "2026-10-29T23:21:43.095Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-10-29T22:07:15Z",
-        "stars": 1,
+        "pushedAt": "2026-12-10T21:36:54Z",
+        "stars": 2,
         "topics": []
       }
     },
@@ -249982,21 +251315,18 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-deepseek-skills",
-      "version": "1.1.0",
-      "commit": "61cb388748168b9a7a8b4853da4c9570ba92024d",
+      "version": "2.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": [
-        "\"DeepSeek Harness\" plugin in:name,description,readme",
-        "\"dsh.bundle.patch\" in:readme"
-      ],
-      "observedAt": "2026-10-29T23:21:43.095Z",
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-10-29T22:07:12Z",
-        "stars": 4,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
         "topics": []
       }
     },
@@ -250029,6 +251359,81 @@
       }
     },
     {
+      "key": "1279761249:plugins/dsh-policy-scale/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-policy-scale/package.json",
+      "patch": "plugins/dsh-policy-scale/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-policy-scale",
+      "version": "1.0.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-policy-senior/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-policy-senior/package.json",
+      "patch": "plugins/dsh-policy-senior/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-policy-senior",
+      "version": "1.0.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-policy-skill-catalog/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-policy-skill-catalog/package.json",
+      "patch": "plugins/dsh-policy-skill-catalog/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-policy-skill-catalog",
+      "version": "1.0.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
       "key": "1279761249:plugins/dsh-senior-engineering-skills/package.json",
       "repositoryId": 1279761249,
       "repository": "RHKfullstack/DEEPSEEK-SKILLS",
@@ -250053,6 +251458,656 @@
         "fork": false,
         "pushedAt": "2026-10-29T22:07:12Z",
         "stars": 4,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-ad-video-engineering/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-ad-video-engineering/package.json",
+      "patch": "plugins/dsh-skill-ad-video-engineering/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-ad-video-engineering",
+      "version": "1.2.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-casino-compliance/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-casino-compliance/package.json",
+      "patch": "plugins/dsh-skill-casino-compliance/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-casino-compliance",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-casino-game-math/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-casino-game-math/package.json",
+      "patch": "plugins/dsh-skill-casino-game-math/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-casino-game-math",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-casino-rng-provably-fair/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-casino-rng-provably-fair/package.json",
+      "patch": "plugins/dsh-skill-casino-rng-provably-fair/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-casino-rng-provably-fair",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-casino-wallet-ledger/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-casino-wallet-ledger/package.json",
+      "patch": "plugins/dsh-skill-casino-wallet-ledger/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-casino-wallet-ledger",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-client-code-intake/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-client-code-intake/package.json",
+      "patch": "plugins/dsh-skill-client-code-intake/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-client-code-intake",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-code-language-policy/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-code-language-policy/package.json",
+      "patch": "plugins/dsh-skill-code-language-policy/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-code-language-policy",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-context-handoff/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-context-handoff/package.json",
+      "patch": "plugins/dsh-skill-context-handoff/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-context-handoff",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-creative-designer/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-creative-designer/package.json",
+      "patch": "plugins/dsh-skill-creative-designer/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-creative-designer",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-diagram-and-wireframe/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-diagram-and-wireframe/package.json",
+      "patch": "plugins/dsh-skill-diagram-and-wireframe/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-diagram-and-wireframe",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-encoding-hygiene/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-encoding-hygiene/package.json",
+      "patch": "plugins/dsh-skill-encoding-hygiene/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-encoding-hygiene",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-art-pipeline/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-art-pipeline/package.json",
+      "patch": "plugins/dsh-skill-game-art-pipeline/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-art-pipeline",
+      "version": "1.0.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-assets/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-assets/package.json",
+      "patch": "plugins/dsh-skill-game-assets/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-assets",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-backend/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-backend/package.json",
+      "patch": "plugins/dsh-skill-game-backend/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-backend",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-client-2d/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-client-2d/package.json",
+      "patch": "plugins/dsh-skill-game-client-2d/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-client-2d",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-client-3d/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-client-3d/package.json",
+      "patch": "plugins/dsh-skill-game-client-3d/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-client-3d",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-design/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-design/package.json",
+      "patch": "plugins/dsh-skill-game-design/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-design",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-engine-web/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-engine-web/package.json",
+      "patch": "plugins/dsh-skill-game-engine-web/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-engine-web",
+      "version": "1.0.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-genre-idle-rpg/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-genre-idle-rpg/package.json",
+      "patch": "plugins/dsh-skill-game-genre-idle-rpg/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-genre-idle-rpg",
+      "version": "1.0.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-netcode/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-netcode/package.json",
+      "patch": "plugins/dsh-skill-game-netcode/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-netcode",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-game-quality-gate/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-game-quality-gate/package.json",
+      "patch": "plugins/dsh-skill-game-quality-gate/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-game-quality-gate",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-icon-design/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-icon-design/package.json",
+      "patch": "plugins/dsh-skill-icon-design/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-icon-design",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-lead-delegation/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-lead-delegation/package.json",
+      "patch": "plugins/dsh-skill-lead-delegation/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-lead-delegation",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-live-preview-gate/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-live-preview-gate/package.json",
+      "patch": "plugins/dsh-skill-live-preview-gate/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-live-preview-gate",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-motion-and-video/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-motion-and-video/package.json",
+      "patch": "plugins/dsh-skill-motion-and-video/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-motion-and-video",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
+        "topics": []
+      }
+    },
+    {
+      "key": "1279761249:plugins/dsh-skill-organizer/package.json",
+      "repositoryId": 1279761249,
+      "repository": "RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryUrl": "https://github.com/RHKfullstack/DEEPSEEK-SKILLS",
+      "repositoryNodeId": "R_kgDOTEebYQ",
+      "manifest": "plugins/dsh-skill-organizer/package.json",
+      "patch": "plugins/dsh-skill-organizer/cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-skill-organizer",
+      "version": "1.1.0",
+      "commit": "7478d85ccd6cb48e495f4f68924437ecdcee49a2",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T21:36:50Z",
+        "stars": 5,
         "topics": []
       }
     },
@@ -258602,6 +260657,42 @@
       }
     },
     {
+      "key": "1491147454:package.json",
+      "repositoryId": 1491147454,
+      "repository": "scstar0405-stack/dsh-ops-preset",
+      "repositoryUrl": "https://github.com/scstar0405-stack/dsh-ops-preset",
+      "repositoryNodeId": "R_kgDOWOEavg",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-ops-preset",
+      "version": "0.1.1-alpha.15",
+      "commit": "0eaf45fa88a32589fc93bc96601a9c1fc1e2c680",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T22:39:04Z",
+        "stars": 0,
+        "topics": [
+          "agent-preset",
+          "cordis-plugin",
+          "deepseek-harness",
+          "devops",
+          "dsh",
+          "mcp",
+          "ops",
+          "powershell",
+          "safety-guardrails",
+          "windows"
+        ]
+      }
+    },
+    {
       "key": "1340572369:dsh-multimodal-client/package.json",
       "repositoryId": 1340572369,
       "repository": "SCT192221/dsh-multimodal",
@@ -264132,8 +266223,8 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "@dsh-external/dsh-thincoder-suite",
-      "version": "0.29.7",
-      "commit": "a4cdb5c6ae73ca3fe0da6b515cf6e36d0efa76e9",
+      "version": "0.43.35",
+      "commit": "d1be64970a4643acddc275adc07dc421b453d30f",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -264142,12 +266233,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-09-26T12:16:45.694Z",
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-09-26T12:10:16Z",
-        "stars": 3,
+        "pushedAt": "2026-12-10T04:07:23Z",
+        "stars": 4,
         "topics": ["dsh-plugin"]
       }
     },
@@ -265052,6 +267143,56 @@
       }
     },
     {
+      "key": "1476486167:plugins/dev-zhoubao/package.json",
+      "repositoryId": 1476486167,
+      "repository": "shinnjyuu/eden-dsh-plugin",
+      "repositoryUrl": "https://github.com/shinnjyuu/eden-dsh-plugin",
+      "repositoryNodeId": "R_kgDOWAFkFw",
+      "manifest": "plugins/dev-zhoubao/package.json",
+      "patch": "plugins/dev-zhoubao/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@local/dev-zhoubao",
+      "version": "1.2.2",
+      "commit": "94c74470f47bd4ad3882b7a9d696993440fbf2d4",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:59:41Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
+      "key": "1476486167:plugins/jenkins-panel/package.json",
+      "repositoryId": 1476486167,
+      "repository": "shinnjyuu/eden-dsh-plugin",
+      "repositoryUrl": "https://github.com/shinnjyuu/eden-dsh-plugin",
+      "repositoryNodeId": "R_kgDOWAFkFw",
+      "manifest": "plugins/jenkins-panel/package.json",
+      "patch": "plugins/jenkins-panel/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@local/jenkins-panel",
+      "version": "1.2.1",
+      "commit": "94c74470f47bd4ad3882b7a9d696993440fbf2d4",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:59:41Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1476486167:plugins/zentao-panel/package.json",
       "repositoryId": 1476486167,
       "repository": "shinnjyuu/eden-dsh-plugin",
@@ -265061,21 +267202,67 @@
       "patch": "plugins/zentao-panel/cordis.patch.yml",
       "patchExists": true,
       "package": "@local/zentao-panel",
-      "version": "1.2.2",
-      "commit": "fdf4715e25621538b3a8cfe3bc08383e4ba550b0",
+      "version": "1.5.3",
+      "commit": "94c74470f47bd4ad3882b7a9d696993440fbf2d4",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": [
-        "\"DeepSeek Harness\" plugin in:name,description,readme",
-        "\"dsh.bundle.patch\" in:readme",
-        "deepseek-harness in:name,description,readme"
-      ],
-      "observedAt": "2026-11-29T12:33:21.473Z",
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-11-29T12:16:57Z",
+        "pushedAt": "2026-12-10T03:59:41Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
+      "key": "1476486167:third_party/dsh-doc/templates/decoration/package.json",
+      "repositoryId": 1476486167,
+      "repository": "shinnjyuu/eden-dsh-plugin",
+      "repositoryUrl": "https://github.com/shinnjyuu/eden-dsh-plugin",
+      "repositoryNodeId": "R_kgDOWAFkFw",
+      "manifest": "third_party/dsh-doc/templates/decoration/package.json",
+      "patch": "third_party/dsh-doc/templates/decoration/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@local/my-decoration",
+      "version": "1.0.0",
+      "commit": "94c74470f47bd4ad3882b7a9d696993440fbf2d4",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:59:41Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
+      "key": "1476486167:third_party/dsh-doc/templates/mcp/package.json",
+      "repositoryId": 1476486167,
+      "repository": "shinnjyuu/eden-dsh-plugin",
+      "repositoryUrl": "https://github.com/shinnjyuu/eden-dsh-plugin",
+      "repositoryNodeId": "R_kgDOWAFkFw",
+      "manifest": "third_party/dsh-doc/templates/mcp/package.json",
+      "patch": "third_party/dsh-doc/templates/mcp/cordis.patch.yml",
+      "patchExists": true,
+      "package": "@local/demo-mcp",
+      "version": "1.0.0",
+      "commit": "94c74470f47bd4ad3882b7a9d696993440fbf2d4",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:59:41Z",
         "stars": 0,
         "topics": []
       }
@@ -267092,6 +269279,31 @@
         "archived": false,
         "fork": false,
         "pushedAt": "2026-08-16T00:16:08Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
+      "key": "1490662793:package.json",
+      "repositoryId": 1490662793,
+      "repository": "SinnieWinter/zhizhen-workbench-plugin",
+      "repositoryUrl": "https://github.com/SinnieWinter/zhizhen-workbench-plugin",
+      "repositoryNodeId": "R_kgDOWNm1iQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "zhizhen-workbench-plugin",
+      "version": "1.0.0",
+      "commit": "12eb106bd92f389acbe3fab3cdf283e06dd289c5",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T03:44:10Z",
         "stars": 0,
         "topics": []
       }
@@ -269776,6 +271988,35 @@
       }
     },
     {
+      "key": "1480120696:package.json",
+      "repositoryId": 1480120696,
+      "repository": "smartKitMe/dsh-formation-mode",
+      "repositoryUrl": "https://github.com/smartKitMe/dsh-formation-mode",
+      "repositoryNodeId": "R_kgDOWDjZeA",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@liuzm-key/formation-mode",
+      "version": "3.2.0",
+      "commit": "396f5bc2cdaf1da925cd91e9bbc0fd841c8775a7",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme",
+        "deepseek-harness in:name,description,readme"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:08:23Z",
+        "stars": 0,
+        "topics": []
+      }
+    },
+    {
       "key": "1444587378:package.json",
       "repositoryId": 1444587378,
       "repository": "Smartloe/dsh-catpaw",
@@ -271026,6 +273267,31 @@
           "session",
           "trash"
         ]
+      }
+    },
+    {
+      "key": "1488121293:package.json",
+      "repositoryId": 1488121293,
+      "repository": "song860/dshgo-backup",
+      "repositoryUrl": "https://github.com/song860/dshgo-backup",
+      "repositoryNodeId": "R_kgDOWLLtzQ",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@song860/dshgo-backup",
+      "version": "0.1.37",
+      "commit": "06723af1288ffb5506280f68c8be264704d20fd4",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-11T00:06:05Z",
+        "stars": 5,
+        "topics": ["backup", "dsh", "dsh-go", "plugin", "restore"]
       }
     },
     {
@@ -281470,21 +283736,17 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "bywood-dsh-theme",
-      "version": "2.0.0",
-      "commit": "5702b862824e103345e6b543ef90e34005dff9de",
+      "version": "2.0.3",
+      "commit": "6996d4214b316985b33a7fb78fc572c8290fd03b",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
-      "discoveredBy": [
-        "\"DeepSeek Harness\" plugin in:name,description,readme",
-        "\"dsh.bundle.patch\" in:readme",
-        "deepseek-harness in:name,description,readme"
-      ],
-      "observedAt": "2026-12-07T09:54:59.697Z",
+      "discoveredBy": ["\"dsh.bundle.patch\" in:readme"],
+      "observedAt": "2026-12-10T04:16:24.806Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-07T09:49:48Z",
+        "pushedAt": "2026-12-10T03:13:52Z",
         "stars": 0,
         "topics": []
       }
@@ -288413,6 +290675,43 @@
       }
     },
     {
+      "key": "1445998344:package.json",
+      "repositoryId": 1445998344,
+      "repository": "topmindspace/dsh-super-kanban",
+      "repositoryUrl": "https://github.com/topmindspace/dsh-super-kanban",
+      "repositoryNodeId": "R_kgDOVjAvCA",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-super-kanban",
+      "version": "0.12.3",
+      "commit": "72706d630aae66ee5627d044525f3e5e12ebba8c",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:55:09Z",
+        "stars": 187,
+        "topics": [
+          "ai-agent",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "kanban",
+          "plugin",
+          "task-management"
+        ]
+      }
+    },
+    {
       "key": "1403276514:package.json",
       "repositoryId": 1403276514,
       "repository": "Totoro-qaq/dsh-jot",
@@ -290955,8 +293254,8 @@
       "patch": "plugins/mole/cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-mole",
-      "version": "0.1.9",
-      "commit": "3f5cd2bef79ba81689f94b7ef5ea37a1b6c0d153",
+      "version": "0.1.10",
+      "commit": "014740b753b7af8f81cb9d1e7b12875f17bc58cb",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
@@ -290965,12 +293264,12 @@
         "deepseek-harness in:name,description,readme",
         "topic:dsh-plugin"
       ],
-      "observedAt": "2026-12-05T09:12:24.857Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-05T09:03:52Z",
-        "stars": 77213,
+        "pushedAt": "2026-12-11T00:03:04Z",
+        "stars": 77798,
         "topics": [
           "analyzer",
           "appcleaner",
@@ -298648,6 +300947,35 @@
           "pricing-comparison",
           "promotions"
         ]
+      }
+    },
+    {
+      "key": "1490692415:package.json",
+      "repositoryId": 1490692415,
+      "repository": "vitcourse/dsh-retro-skeuomorphic",
+      "repositoryUrl": "https://github.com/vitcourse/dsh-retro-skeuomorphic",
+      "repositoryNodeId": "R_kgDOWNopPw",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-retro-skeuomorphic",
+      "version": "1.0.3",
+      "commit": "cc419a4b01756bd4b37c171bd52a60b144e418bd",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-10T04:16:24.806Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T04:11:48Z",
+        "stars": 0,
+        "topics": ["deepseek-harness", "dsh", "dsh-plugin", "dsh-theme"]
       }
     },
     {
@@ -323255,17 +325583,17 @@
       "patch": "cordis.patch.yml",
       "patchExists": true,
       "package": "dsh-lead-mode",
-      "version": "0.3.9",
-      "commit": "548e9fd9246d7808c3e1f6ce1b16665c7c01ba9b",
+      "version": "0.3.10",
+      "commit": "49928e4920f3c97d0b1c28aa883036904010f96b",
       "defaultBranch": "main",
       "status": "ready-for-review",
       "blocker": null,
       "discoveredBy": ["topic:dsh-external"],
-      "observedAt": "2026-12-08T19:36:12.866Z",
+      "observedAt": "2026-12-11T00:19:44.919Z",
       "metadata": {
         "archived": false,
         "fork": false,
-        "pushedAt": "2026-12-08T09:32:35Z",
+        "pushedAt": "2026-12-10T09:29:11Z",
         "stars": 4,
         "topics": [
           "agent-preset",
@@ -333883,6 +336211,42 @@
       }
     },
     {
+      "key": "1478045933:package.json",
+      "repositoryId": 1478045933,
+      "repository": "yekz/dsh-pocket-plugin",
+      "repositoryUrl": "https://github.com/yekz/dsh-pocket-plugin",
+      "repositoryNodeId": "R_kgDOWBkw7Q",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-pocket-plugin",
+      "version": "2.14.11",
+      "commit": "835d9e3949937bff8a38827aeac744005216a494",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": ["topic:dsh-plugin"],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T23:57:49Z",
+        "stars": 0,
+        "topics": [
+          "ai-agent",
+          "cordis",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "mobile",
+          "relay",
+          "remote-control",
+          "self-hosted"
+        ]
+      }
+    },
+    {
       "key": "1333586713:package.json",
       "repositoryId": 1333586713,
       "repository": "YELEBAI/dsh-plugin-marketplace",
@@ -336176,6 +338540,34 @@
           "typing",
           "typing-test"
         ]
+      }
+    },
+    {
+      "key": "1464845271:package.json",
+      "repositoryId": 1464845271,
+      "repository": "yishao1224-design/dsh-okf-plugin",
+      "repositoryUrl": "https://github.com/yishao1224-design/dsh-okf-plugin",
+      "repositoryNodeId": "R_kgDOV0_D1w",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "@local/dsh-okf",
+      "version": "0.1.0",
+      "commit": "883f8d86292b6d03dff7d7fefc6ff70677e97702",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "\"dsh.bundle.patch\" in:readme"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-10T22:26:38Z",
+        "stars": 0,
+        "topics": []
       }
     },
     {
@@ -341528,6 +343920,47 @@
           "i18n",
           "japanese",
           "locale"
+        ]
+      }
+    },
+    {
+      "key": "1490678075:package.json",
+      "repositoryId": 1490678075,
+      "repository": "yuuuuu778/dsh-reader-disguise",
+      "repositoryUrl": "https://github.com/yuuuuu778/dsh-reader-disguise",
+      "repositoryNodeId": "R_kgDOWNnxOw",
+      "manifest": "package.json",
+      "patch": "cordis.patch.yml",
+      "patchExists": true,
+      "package": "dsh-reader-disguise",
+      "version": "0.2.2",
+      "commit": "07ad7f756587c83a618156ce73ba2ee1b2412c8a",
+      "defaultBranch": "main",
+      "status": "ready-for-review",
+      "blocker": null,
+      "discoveredBy": [
+        "\"DeepSeek Harness\" plugin in:name,description,readme",
+        "deepseek-harness in:name,description,readme",
+        "topic:dsh-plugin"
+      ],
+      "observedAt": "2026-12-11T00:19:44.919Z",
+      "metadata": {
+        "archived": false,
+        "fork": false,
+        "pushedAt": "2026-12-11T00:17:15Z",
+        "stars": 0,
+        "topics": [
+          "cordis",
+          "deepseek",
+          "deepseek-harness",
+          "disguise",
+          "dsh",
+          "dsh-plugin",
+          "epub",
+          "novel",
+          "reader",
+          "stealth",
+          "txt"
         ]
       }
     },

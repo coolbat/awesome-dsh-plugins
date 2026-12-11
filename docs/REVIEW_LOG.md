@@ -1,5 +1,12 @@
 # Review log
 
+## 2026-12-11 — Daily fixed-source review
+
+- Processed 145 fresh records (84 new keys, 61 changed source commits); pending 0.
+- Added 6 reviewed and 18 held entries; catalog 5,925 (1,669 reviewed / 4,251 held / 5 excluded).
+- Preserved prior catalog snapshots and original dirty checkout. Full local gates passed (125 tests); production build exports 11,862 pages and 59,316 files. Cloudflare API is 401; exact-head remote gates remain mandatory. Static review is not runtime safety or compatibility proof.
+- See [daily report](../reports/review/2026-12-11.md), [fixed-source evidence](../reports/review/2026-12-11.json) and [local gates](../reports/review/2026-12-11-gates.json).
+
 ## 2026-12-10 — Daily fixed-source review
 
 - Source PR #2 42baf19e69085168f41dc00d71f73f681f84735d: 11191 candidates (1653 listed, 9465 ready, 73 discovery-held). Processed 46 (25 new keys, 21 changed sources); preserved 9419 exact decisions and dates.
