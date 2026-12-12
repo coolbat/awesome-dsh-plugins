@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-10T01:17:56.154Z",
+  "node": "v22.23.1",
+  "productionBuildEnvironment": {
+    "NEXT_PUBLIC_SITE_URL": "https://dshplugin.net"
+  },
+  "deploymentLimitEvidence": "Current provider API returns HTTP 401. The previous successful authenticated observation dated 2026-11-01 recorded the 20000-file Pages ceiling; the current export count is independently measured locally. No production deployment is triggered.",
+  "gates": [
+    {
+      "name": "check",
+      "command": "npm run check",
+      "startedAt": "2026-12-10T01:16:55.849Z",
+      "finishedAt": "2026-12-10T01:17:16.014Z",
+      "status": 0
+    },
+    {
+      "name": "complete-ledger",
+      "command": "node scripts/validate-review-ledger.mjs --require-complete",
+      "startedAt": "2026-12-10T01:17:16.016Z",
+      "finishedAt": "2026-12-10T01:17:16.192Z",
+      "status": 0
+    },
+    {
+      "name": "diff-check",
+      "command": "git diff --check",
+      "startedAt": "2026-12-10T01:17:16.192Z",
+      "finishedAt": "2026-12-10T01:17:16.452Z",
+      "status": 0
+    },
+    {
+      "name": "production-build",
+      "command": "npm run build",
+      "startedAt": "2026-12-10T01:17:16.452Z",
+      "finishedAt": "2026-12-10T01:17:55.557Z",
+      "status": 0
+    }
+  ],
+  "initialAttempt": {
+    "result": "Initial validation stopped on the review log link to the not-yet-created gates report. Added a pending report before execution; no catalog or candidate semantics changed."
+  },
+  "export": {
+    "files": 59076,
+    "bytes": 866341947,
+    "largest": [
+      {
+        "path": "out/review/index.html",
+        "bytes": 9142035
+      },
+      {
+        "path": "out/zh/review/index.html",
+        "bytes": 9041381
+      },
+      {
+        "path": "out/_next/static/chunks/0di4kstzjfj_5.js",
+        "bytes": 8595365
+      }
+    ],
+    "historicallyObservedCloudflareFileLimit": 20000,
+    "currentProviderLimitVerified": false,
+    "withinHistoricallyObservedLimit": false
+  },
+  "candidateSemanticMatch": true
+}

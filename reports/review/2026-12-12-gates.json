@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-12T01:08:58.236Z",
+  "node": "v22.23.1",
+  "productionBuildEnvironment": {
+    "NEXT_PUBLIC_SITE_URL": "https://dshplugin.net"
+  },
+  "deploymentLimitEvidence": "Current provider API returns HTTP 401. The previous successful authenticated observation dated 2026-11-01 recorded the 20000-file Pages ceiling; the current export count is independently measured locally. No production deployment is triggered.",
+  "gates": [
+    {
+      "name": "check",
+      "command": "npm run check",
+      "startedAt": "2026-12-12T01:08:02.046Z",
+      "finishedAt": "2026-12-12T01:08:20.965Z",
+      "status": 0
+    },
+    {
+      "name": "complete-ledger",
+      "command": "node scripts/validate-review-ledger.mjs --require-complete",
+      "startedAt": "2026-12-12T01:08:20.966Z",
+      "finishedAt": "2026-12-12T01:08:21.129Z",
+      "status": 0
+    },
+    {
+      "name": "diff-check",
+      "command": "git diff --check",
+      "startedAt": "2026-12-12T01:08:21.130Z",
+      "finishedAt": "2026-12-12T01:08:21.373Z",
+      "status": 0
+    },
+    {
+      "name": "production-build",
+      "command": "npm run build",
+      "startedAt": "2026-12-12T01:08:21.373Z",
+      "finishedAt": "2026-12-12T01:08:57.685Z",
+      "status": 0
+    }
+  ],
+  "export": {
+    "files": 59496,
+    "bytes": 872669558,
+    "largest": [
+      {
+        "path": "out/review/index.html",
+        "bytes": 9219810
+      },
+      {
+        "path": "out/zh/review/index.html",
+        "bytes": 9119210
+      },
+      {
+        "path": "out/_next/static/chunks/2bbffw1vs4i2_.js",
+        "bytes": 8671822
+      }
+    ],
+    "historicallyObservedCloudflareFileLimit": 20000,
+    "currentProviderLimitVerified": false,
+    "withinHistoricallyObservedLimit": false
+  },
+  "candidateSemanticMatch": true
+}
