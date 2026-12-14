@@ -1,5 +1,14 @@
 # Review log
 
+## 2026-12-14 — Daily fixed-source review and weekly reconciliation
+
+- Processed 184 fresh records (103 new keys, 81 changed sources); retained 9,536 exact decisions and dates; pending 0.
+- Added 18 reviewed and 32 held entries; catalog 6,014 (1,695 reviewed / 4,314 held / 5 excluded), prior 5,964 snapshots preserved.
+- Full local gates passed (125 tests), complete ledger and production build: 60,206 files.
+- Twelve npm archive integrity checks pass; CRLF/LF-only differences are recorded separately from content conflicts. Discovery is partial (106 manifests, two errors); successful watermark remains November 22. Cloudflare API is 401; exact-head preview and production gates remain mandatory.
+- Weekly counts reconcile across main, PR #2, prior PR #28, PR #33 and this branch, with no duplicate keys/ids/repositories, invalid commits, ledger mapping errors or README drift. PR #33 compatibility remains a manual decision.
+- Evidence: [daily](../reports/review/2026-12-14.md), [static](../reports/review/2026-12-14.json), [weekly](../reports/review/2026-12-14-weekly.md), [local gates](../reports/review/2026-12-14-gates.json) and [production HTTP](../reports/review/2026-12-14-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-13 — Daily fixed-source review
 
 - Processed 51 fresh records (26 new keys, 25 changed source commits); pending 0. Retained 9,566 exact decisions.
