@@ -1,5 +1,14 @@
 # Review log
 
+## 2026-12-15 — Daily fixed-source review
+
+- Processed 48 records (35 new keys, 13 changed sources); retained 9,707 exact decisions/dates; pending 0. Fresh: 2 reviewed, 23 held, 14 duplicate, 5 source-conflict, 3 non-plugin, 1 fixture.
+- Catalog 6,039 (1,697 reviewed / 4,337 held / 5 excluded); prior 6,014 records unchanged. All 48 manifest/patch pairs and 39 numeric repository identities verified.
+- Eight npm SRI checks passed; Agent Browser helper CRLF/LF difference recorded without calling it a source conflict. Compiled artifacts and installation/authorization gaps remain held. No candidate execution.
+- Full local gates passed: npm run check (125 repository tests, validation, README generation check, typecheck and formatting), complete ledger, git diff --check and production build with NEXT_PUBLIC_SITE_URL=https://dshplugin.net. Export 60,456 files / 886,833,260 bytes. Candidate JSON semantics equal frozen PR #2.
+- Discovery partial (57 manifests, 1 error), last successful watermark November 22. Cloudflare API 401; exact-head remote preview and independent production gates remain mandatory. Original dirty checkout preserved.
+- Evidence: [daily](../reports/review/2026-12-15.md), [static](../reports/review/2026-12-15.json), [gates](../reports/review/2026-12-15-gates.json), [production HTTP](../reports/review/2026-12-15-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-14 — Daily fixed-source review and weekly reconciliation
 
 - Processed 184 fresh records (103 new keys, 81 changed sources); retained 9,536 exact decisions and dates; pending 0.
