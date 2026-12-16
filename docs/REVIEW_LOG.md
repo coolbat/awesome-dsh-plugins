@@ -1,5 +1,14 @@
 # Review log
 
+## 2026-12-16 — Daily fixed-source review
+
+- Processed 86 records (58 new keys, 28 changed sources); retained 9,727 exact decisions/dates; pending 0. Fresh: 5 reviewed, 22 held, 32 duplicate, 23 source-conflict, 4 fixture/archive; others 0.
+- Catalog 6,066 (1,702 reviewed / 4,359 held / 5 excluded); all 6,039 prior records unchanged. All 86 manifest/patch pairs and 42 numeric repository identities verified.
+- Eight npm SRI checks passed. Draw.io patch matches after targeted member reading; FlyMemory CRLF/LF-only differences are not conflicts. Nebula Mind archive unavailable within bounds. No candidate execution.
+- Full local gates passed: npm run check (125 repository tests, validation, README check, typecheck and formatting), complete ledger, git diff --check and NEXT_PUBLIC_SITE_URL=https://dshplugin.net production build. Export 60,726 files / 890,833,830 bytes. Candidate JSON semantics match frozen PR #2.
+- Discovery partial (95 manifests, 1 error); last successful watermark November 22. Cloudflare API 401; exact-head preview and independent production gates mandatory. Original dirty checkout preserved.
+- Evidence: [daily](../reports/review/2026-12-16.md), [static](../reports/review/2026-12-16.json), [gates](../reports/review/2026-12-16-gates.json), [production HTTP](../reports/review/2026-12-16-production-http.json). Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-15 — Daily fixed-source review
 
 - Processed 48 records (35 new keys, 13 changed sources); retained 9,707 exact decisions/dates; pending 0. Fresh: 2 reviewed, 23 held, 14 duplicate, 5 source-conflict, 3 non-plugin, 1 fixture.
