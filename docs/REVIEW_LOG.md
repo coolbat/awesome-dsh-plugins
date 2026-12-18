@@ -1,5 +1,14 @@
 # Review log
 
+## 2026-12-18 — Daily fixed-source review
+
+- Reviewed 144 records across 84 repositories at PR #2 commit `6f997e10101eebb76eb196fec317d0fad6f4fba9`. The delta contains 77 new keys and 67 changed commits. All 9,809 unchanged decisions retain their original review dates. Pending 0.
+- The new decisions cover 13 reviewed, 26 held, 68 duplicate or superseded, 24 source conflicts, seven fixtures or templates and six non-plugin packages. No unavailable, structural rejection or catalog exclusion was added.
+- The review branch contains 6,140 catalog entries (1,726 reviewed, 4,409 held and five excluded). All 6,101 previous entries are unchanged.
+- [Incremental discovery](https://github.com/coolbat/awesome-dsh-plugins/actions/runs/50177307655) observed 60 repositories and 83 manifests across five queries. Responses for stablyai/orca and HUAHUAI23/hua exceeded 5,000,000 bytes. Valid results were retained with partial coverage. The last successful watermark remains 2026-11-22T11:58:10.872Z.
+- Node v22.23.1 passed `npm run check` (125 repository tests), `node scripts/validate-review-ledger.mjs --require-complete`, `git diff --check` and `NEXT_PUBLIC_SITE_URL=https://dshplugin.net npm run build`. The export contains 61,466 files totaling 901,670,584 bytes. Candidate JSON matches the frozen source after parsing.
+- Cloudflare read access returned HTTP 401. The existing main site matched its 1,709 records. [Daily evidence and release requirements](../reports/review/2026-12-18.md). No candidate code, hooks, tools, installers or helpers were executed. Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-17 — Daily fixed-source review
 
 - Frozen source PR #2 at 77bbda624d813a6b95757b54aa6f6fc2fdc844ac; processed 110 records (63 new keys, 47 changed commits), retained 9,766 exact decisions, pending 0.
