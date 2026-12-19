@@ -1,5 +1,14 @@
 # Review log
 
+## 2026-12-19 — Daily fixed-source review
+
+- Reviewed 211 fixed-source records across 88 repositories at PR #2 commit `6707c55827bf2ce7aacd22e015c83873a916e221`. The delta contains 111 new keys and 100 changed commits. All 9,853 exact matches retain their previous decisions and review dates. Pending 0.
+- New decisions include 22 reviewed, 27 held, 115 duplicate or superseded, 25 source conflicts, 18 examples or fixtures, three non-plugin packages and one unavailable source. No new structural rejection or catalog exclusion was recorded.
+- The review branch contains 6,189 entries (1,748 reviewed, 4,436 held and five excluded). The 6,140 previous entries retain their IDs, pinned commits and statuses. Only the repository names of OpenFileBot and DSH UX changed.
+- [Incremental discovery](https://github.com/coolbat/awesome-dsh-plugins/actions/runs/50405301478) covered five queries, 60 repositories and 113 manifests. The stablyai/orca response exceeded 5,000,000 bytes and Yanghaopor/COCOWORK did not resolve to a full default-branch commit. Valid results were retained. Coverage is incomplete and the last successful watermark remains 2026-11-22T11:58:10.872Z.
+- Node v22.23.1 passed `npm run check` (125 repository tests), `node scripts/validate-review-ledger.mjs --require-complete`, `git diff --check` and `NEXT_PUBLIC_SITE_URL=https://dshplugin.net npm run build`. The export contains 61,956 files totaling 908,854,629 bytes. The candidate JSON matches PR #2 after parsing.
+- Cloudflare read access returned HTTP 401. The existing main site matched its 1,709 records. [Daily evidence and release requirements](../reports/review/2026-12-19.md). No candidate code or hooks ran. Static review does not prove runtime safety or compatibility.
+
 ## 2026-12-18 — Daily fixed-source review
 
 - Reviewed 144 records across 84 repositories at PR #2 commit `6f997e10101eebb76eb196fec317d0fad6f4fba9`. The delta contains 77 new keys and 67 changed commits. All 9,809 unchanged decisions retain their original review dates. Pending 0.
