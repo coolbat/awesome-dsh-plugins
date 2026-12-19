@@ -1,13 +1,40 @@
 {
   "schemaVersion": 1,
-  "mode": null,
-  "observedAt": null,
-  "partial": false,
-  "queries": [],
+  "mode": "incremental",
+  "observedAt": "2026-12-19T13:21:43.641Z",
+  "partial": true,
+  "queries": [
+    "topic:dsh-plugin pushed:>=2026-11-20",
+    "topic:dsh-external pushed:>=2026-11-20",
+    "\"DeepSeek Harness\" plugin in:name,description,readme pushed:>=2026-11-20",
+    "\"dsh.bundle.patch\" in:readme pushed:>=2026-11-20",
+    "deepseek-harness in:name,description,readme pushed:>=2026-11-20"
+  ],
   "summary": {
-    "repositoriesObserved": 0,
-    "bundleManifestsFound": 0,
-    "errors": 0
+    "repositoriesObserved": 60,
+    "bundleManifestsFound": 64,
+    "errors": 4
   },
-  "errors": []
+  "errors": [
+    {
+      "query": null,
+      "repository": "coderkoOffice/dsh-todo",
+      "message": "Error: GitHub did not resolve the default branch to a full SHA."
+    },
+    {
+      "query": null,
+      "repository": "stablyai/orca",
+      "message": "GithubRequestError: GitHub response exceeded 5000000 bytes."
+    },
+    {
+      "query": null,
+      "repository": "cheaper-inference/OmniRoute",
+      "message": "GithubRequestError: GitHub response exceeded 5000000 bytes."
+    },
+    {
+      "query": null,
+      "repository": "mingjian-aos/mingjianaoscluster",
+      "message": "GithubRequestError: GitHub response exceeded 5000000 bytes."
+    }
+  ]
 }
