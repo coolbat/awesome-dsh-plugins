@@ -1,5 +1,15 @@
 # Review log
 
+## 2026-12-20 — Daily fixed-source review
+
+- The December 20 review covered 145 records from 83 repositories at [PR #2 commit `0463aa20f6f1904470855f44a5f255e824a6b2e5`](https://github.com/coolbat/awesome-dsh-plugins/commit/0463aa20f6f1904470855f44a5f255e824a6b2e5). Of these, 98 keys entered the ready ledger and 47 keys changed source commit. All 10,017 unchanged key and commit pairs retain their decisions and review dates.
+- The queue contains 11,888 candidates, comprising 1,650 already listed, 10,162 ready for review and 76 held at discovery. Every ready record has a disposition. Pending 0.
+- The 145 decisions include 18 reviewed, 30 held, 65 duplicates or superseded records, 25 source conflicts, six examples or templates and one non-plugin package. No new source was unavailable, structurally rejected or added as excluded.
+- The review branch now contains 6,237 catalog entries, with 1,766 reviewed, 4,466 held and five excluded. The previous 6,189 catalog entries are unchanged.
+- [Incremental discovery](https://github.com/coolbat/awesome-dsh-plugins/actions/runs/50546748317) covered five queries, 60 repositories and 52 manifests. Responses from 2BingLing/dsh-market and stablyai/orca exceeded 5,000,000 bytes. Valid results were retained. Coverage remains incomplete and the last successful watermark is 2026-11-22T11:58:10.872Z.
+- Local validation passed on Node v22.23.1 with `npm run check` (125 repository tests), `node scripts/validate-review-ledger.mjs --require-complete`, `git diff --check` and `NEXT_PUBLIC_SITE_URL=https://dshplugin.net npm run build`. The export contains 62,436 files, including 49,933 text files with the .txt extension. The prior Cloudflare preview enforced a 20,000-file limit.
+- The existing production site matched all 1,709 main records. [Daily evidence and release requirements](../reports/review/2026-12-20.md) cover the preview and production checks.
+
 ## 2026-12-19 — Daily fixed-source review
 
 - Reviewed 211 fixed-source records across 88 repositories at PR #2 commit `6707c55827bf2ce7aacd22e015c83873a916e221`. The delta contains 111 new keys and 100 changed commits. All 9,853 exact matches retain their previous decisions and review dates. Pending 0.

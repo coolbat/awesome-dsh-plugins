@@ -1,0 +1,41 @@
+{
+  "reviewedAt": "2026-12-20",
+  "checkedAt": "2026-12-20T01:01:13.086Z",
+  "mode": "read-only",
+  "providerVerified": true,
+  "project": "awesome-dsh-plugins",
+  "productionBranch": "main",
+  "source": "github",
+  "sourceConfig": {
+    "productionDeploymentsEnabled": true,
+    "previewDeploymentSetting": "all"
+  },
+  "build": {
+    "command": "npm run build",
+    "destination": "out"
+  },
+  "production": {
+    "id": "f2e32f47-7e17-4b05-ac53-ff129d91acc8",
+    "commit": "6dee785987fb983e4d585afd95abc155d112e3ab",
+    "stage": {
+      "name": "deploy",
+      "started_on": "2026-09-09T01:15:05.478842Z",
+      "ended_on": "2026-09-09T01:15:52.662601Z",
+      "status": "success"
+    }
+  },
+  "conclusion": "Read-only check of the Cloudflare Git integration. Merge requires successful checks on the pushed commit and all remaining gates. Verify production separately after merge.",
+  "productionDeploymentTriggered": false,
+  "priorPreview": {
+    "id": "1bec9e83-1ce3-4bfd-972b-1e7a1bf9f362",
+    "env": "preview",
+    "branch": "codex/review-new-candidates-20260911",
+    "sha": "c0a150b61948a601703ba66a022fa189f87bc159",
+    "stage": "build",
+    "status": "failure",
+    "url": "https://1bec9e83.awesome-dsh-plugins.pages.dev",
+    "created": "2026-12-19T01:59:54.108698Z",
+    "logTimestamp": "2026-12-19T02:02:06.779669Z",
+    "diagnostic": "Cloudflare rejected the previous preview during asset validation at the 20,000 file limit. The next preview requires an independent check."
+  }
+}

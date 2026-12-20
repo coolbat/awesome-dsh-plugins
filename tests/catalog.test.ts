@@ -13,7 +13,7 @@ import {
 test("the public directory exposes reviewed records only", () => {
   const plugins = getPublishedPlugins();
 
-  assert.equal(plugins.length, 1748);
+  assert.equal(plugins.length, 1766);
   assert.ok(plugins.every((plugin) => plugin.status === "reviewed"));
   assert.ok(
     !plugins.some((plugin) => plugin.id === "sandbaseai-sandbase-harness"),
@@ -24,13 +24,13 @@ test("the evidence index preserves held and excluded records", () => {
   const stats = getCatalogStats();
 
   assert.deepEqual(stats, {
-    total: 6189,
-    reviewed: 1748,
-    held: 4436,
+    total: 6237,
+    reviewed: 1766,
+    held: 4466,
     excluded: 5,
     categories: 11,
   });
-  assert.equal(getEvidenceRecords().length, 6189);
+  assert.equal(getEvidenceRecords().length, 6237);
 });
 
 test("October 20 admissions retain fixed source and credential disclosures", () => {
