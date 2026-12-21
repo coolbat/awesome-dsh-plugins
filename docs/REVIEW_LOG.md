@@ -1,5 +1,15 @@
 # Review log
 
+## 2026-12-21 — Daily fixed-source review and weekly reconciliation
+
+- The December 21 review compared [PR #2 at `8ae7aafcad74c5ed7216c1d2fa27304394fe3339`](https://github.com/coolbat/awesome-dsh-plugins/commit/8ae7aafcad74c5ed7216c1d2fa27304394fe3339) with the December 20 review at `08079294ca3551c444fe25cbdc3195c75c563535`. Across 106 repositories, 101 keys entered the ready ledger and 90 existing keys changed source commit. We retained 10,072 decisions and review dates for unchanged pairs.
+- The queue has 11,990 records. Of these, 1,650 were already listed, 10,263 were ready for review and 77 were held during discovery. All 10,263 ready records have a disposition. Pending 0.
+- Of 191 decisions, 20 were reviewed, 36 held, 73 duplicate or superseded, 35 source conflicts, 22 examples or templates and five non-plugins. No new records were unavailable, structurally rejected or added as excluded.
+- The proposed catalog contains 6,293 entries, with 1,786 reviewed, 4,502 held and five excluded.
+- [Discovery](https://github.com/coolbat/awesome-dsh-plugins/actions/runs/50689004293) ran five queries and observed 60 repositories and 64 bundle manifests. The responses for `2BingLing/dsh-market` and `stablyai/orca` exceeded the 5,000,000-byte limit. PR #2 reflects the latest attempt at 2026-12-20 22:32 UTC. All 17 runs in the prior seven days ended in failure. Coverage remains partial and the last successful watermark is 2026-11-22 11:58 UTC.
+- Local checks passed on Node v22.23.1, including 125 repository tests, candidate and catalog validation, the complete ledger, both generated READMEs, whitespace checks and the production build with `NEXT_PUBLIC_SITE_URL=https://dshplugin.net`. The export contains 62,996 files. The previous Cloudflare Pages preview enforced a 20,000-file limit.
+- [Daily report](../reports/review/2026-12-21.md) and [weekly comparison](../reports/review/2026-12-21-weekly.json). No candidate package, hook, plugin, test, installer, binary, browser, server, Python environment, MCP server, native helper or candidate subprocess was installed or executed. Static review does not establish runtime safety or compatibility.
+
 ## 2026-12-20 — Daily fixed-source review
 
 - The December 20 review covered 145 records from 83 repositories at [PR #2 commit `0463aa20f6f1904470855f44a5f255e824a6b2e5`](https://github.com/coolbat/awesome-dsh-plugins/commit/0463aa20f6f1904470855f44a5f255e824a6b2e5). Of these, 98 keys entered the ready ledger and 47 keys changed source commit. All 10,017 unchanged key and commit pairs retain their decisions and review dates.

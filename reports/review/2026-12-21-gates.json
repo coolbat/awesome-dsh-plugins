@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-21T01:09:52.502Z",
+  "node": "v22.23.1",
+  "productionBuildEnvironment": {
+    "NEXT_PUBLIC_SITE_URL": "https://dshplugin.net"
+  },
+  "deploymentLimitEvidence": "The December 20 Cloudflare preview enforced a 20000 file ceiling. The export count is measured locally. The new preview requires separate verification.",
+  "gates": [
+    {
+      "name": "check",
+      "command": "npm run check",
+      "startedAt": "2026-12-21T01:08:54.878Z",
+      "finishedAt": "2026-12-21T01:09:14.464Z",
+      "status": 0
+    },
+    {
+      "name": "complete-ledger",
+      "command": "node scripts/validate-review-ledger.mjs --require-complete",
+      "startedAt": "2026-12-21T01:09:14.464Z",
+      "finishedAt": "2026-12-21T01:09:14.626Z",
+      "status": 0
+    },
+    {
+      "name": "diff-check",
+      "command": "git diff --check",
+      "startedAt": "2026-12-21T01:09:14.626Z",
+      "finishedAt": "2026-12-21T01:09:14.862Z",
+      "status": 0
+    },
+    {
+      "name": "production-build",
+      "command": "npm run build",
+      "startedAt": "2026-12-21T01:09:14.862Z",
+      "finishedAt": "2026-12-21T01:09:51.949Z",
+      "status": 0
+    }
+  ],
+  "export": {
+    "files": 62996,
+    "bytes": 923947844,
+    "largest": [
+      {
+        "path": "out/review/index.html",
+        "bytes": 9741993
+      },
+      {
+        "path": "out/zh/review/index.html",
+        "bytes": 9638425
+      },
+      {
+        "path": "out/_next/static/chunks/18jx1a0ittb2v.js",
+        "bytes": 9197643
+      }
+    ],
+    "historicallyObservedCloudflareFileLimit": 20000,
+    "currentProviderLimitVerified": false,
+    "withinHistoricallyObservedLimit": false
+  },
+  "candidateSemanticMatch": true
+}

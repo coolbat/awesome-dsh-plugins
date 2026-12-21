@@ -1,0 +1,481 @@
+{
+  "openPullRequestsBeforeUpdate": [
+    {
+      "baseRefName": "main",
+      "baseRefOid": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "checks": [],
+      "headRefName": "feat/add-dsh-version-guard",
+      "headRefOid": "49cde8bdf84d767a0b99f4da73b77cc6b7e60a32",
+      "mergeStateStatus": "CLEAN",
+      "number": 33,
+      "updatedAt": "2026-10-13T16:06:02Z"
+    },
+    {
+      "baseRefName": "main",
+      "baseRefOid": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "checks": [
+        {
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/coolbat/awesome-dsh-plugins/actions/runs/50564085609/job/156021008850",
+          "name": "quality"
+        },
+        {
+          "conclusion": "FAILURE",
+          "detailsUrl": "https://dash.cloudflare.com/?to=/a8076357128d3e8be7dca72dbda3e8bf/pages/view/awesome-dsh-plugins/c0b46561-bf44-4a4b-8952-2ed848bc5569",
+          "name": "Cloudflare Pages"
+        }
+      ],
+      "headRefName": "codex/review-new-candidates-20260911",
+      "headRefOid": "08079294ca3551c444fe25cbdc3195c75c563535",
+      "mergeStateStatus": "UNSTABLE",
+      "number": 28,
+      "updatedAt": "2026-12-20T01:19:49Z"
+    },
+    {
+      "baseRefName": "main",
+      "baseRefOid": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "checks": [
+        {
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://dash.cloudflare.com/?to=/a8076357128d3e8be7dca72dbda3e8bf/pages/view/awesome-dsh-plugins/55bda649-4e08-4ecb-b95a-0349c785fa5b",
+          "name": "Cloudflare Pages"
+        }
+      ],
+      "headRefName": "bot/catalog-discovery",
+      "headRefOid": "8ae7aafcad74c5ed7216c1d2fa27304394fe3339",
+      "mergeStateStatus": "UNSTABLE",
+      "number": 2,
+      "updatedAt": "2026-12-20T22:37:19Z"
+    }
+  ],
+  "discovery": {
+    "ref": "b602e3a15c8a80c95316900a06a85bc70c51c1ec",
+    "report": {
+      "schemaVersion": 1,
+      "mode": "incremental",
+      "observedAt": "2026-12-20T22:32:15.424Z",
+      "partial": true,
+      "queries": [
+        "topic:dsh-plugin pushed:>=2026-11-20",
+        "topic:dsh-external pushed:>=2026-11-20",
+        "\"DeepSeek Harness\" plugin in:name,description,readme pushed:>=2026-11-20",
+        "\"dsh.bundle.patch\" in:readme pushed:>=2026-11-20",
+        "deepseek-harness in:name,description,readme pushed:>=2026-11-20"
+      ],
+      "summary": {
+        "repositoriesObserved": 60,
+        "bundleManifestsFound": 64,
+        "errors": 2
+      },
+      "errors": [
+        {
+          "query": null,
+          "repository": "2BingLing/dsh-market",
+          "message": "GithubRequestError: GitHub response exceeded 5000000 bytes."
+        },
+        {
+          "query": null,
+          "repository": "stablyai/orca",
+          "message": "GithubRequestError: GitHub response exceeded 5000000 bytes."
+        }
+      ]
+    },
+    "state": {
+      "schemaVersion": 1,
+      "lastSuccessfulAt": "2026-11-22T11:58:10.872Z",
+      "lastAttemptedAt": "2026-12-20T22:32:15.424Z"
+    },
+    "sevenDayRunCount": 17,
+    "sevenDayConclusions": {
+      "failure": 17
+    },
+    "latest": {
+      "conclusion": "failure",
+      "createdAt": "2026-12-20T22:31:52Z",
+      "databaseId": 50689004293,
+      "headSha": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "status": "completed",
+      "updatedAt": "2026-12-20T22:34:06Z"
+    },
+    "queueAtLastAttempt": true
+  },
+  "checkedAt": "2026-12-21T01:09:39.285Z",
+  "date": "2026-12-21",
+  "results": [
+    {
+      "ref": "origin/main",
+      "commit": "6dee785987fb983e4d585afd95abc155d112e3ab",
+      "queueTotal": 3152,
+      "queue": {
+        "already-listed": 1618,
+        "ready-for-review": 1517,
+        "held": 17
+      },
+      "snapshotTotal": 1517,
+      "ledgerTotal": 1517,
+      "ledger": {
+        "source-conflict": 565,
+        "example-fixture-or-archive": 171,
+        "duplicate-or-superseded": 561,
+        "non-plugin-package": 121,
+        "catalog-held": 28,
+        "unavailable": 51,
+        "catalog-reviewed": 20
+      },
+      "catalogTotal": 1709,
+      "catalog": {
+        "reviewed": 1020,
+        "held": 688,
+        "excluded": 1
+      },
+      "sourceCommit": "f7a33ae53d8b5a05051edc95a25c0689a3977b39",
+      "generatedAt": "2026-09-08T21:54:51.677Z",
+      "duplicates": {
+        "candidateKey": [],
+        "snapshotKey": [],
+        "ledgerKey": [],
+        "catalogId": [],
+        "catalogRepository": []
+      },
+      "missingSnapshotFromQueue": 0,
+      "missingLedgerFromSnapshot": 0,
+      "non40Commit": {
+        "queue": [],
+        "snapshot": [],
+        "ledger": [],
+        "catalog": []
+      },
+      "ledgerValidation": [],
+      "files": {
+        "data/candidates.json": "3bf4f7cbe64c71e89f1de0ebeb7b236ed1ea72e63d84818ee78bac73eaba796f",
+        "data/review-snapshot.json": "b5a39f30e70ff004eaf8a2b0bb2a40241d848c262a7c88925445d772d924af7a",
+        "data/review-ledger.json": "a72ec25a196d7fa14a40a8778b61c34cc3a27327705af5eaad3e12840be9bec8",
+        "data/plugins.json": "880ce98112d75cd267879356f344fdbf8c98983093f9a8280d2fc4a0b1c959f2",
+        "README.md": "236f598fdf8b62ecb6d83d74e5c0f37e2eabcc6cab044179bd9a3b38c7238762",
+        "README.zh-CN.md": "903303b8b5eda6b714abc386adfda82c3357560d9c7efe45325e3b8ee721a9d9"
+      },
+      "readmeCheck": {
+        "exitCode": 0,
+        "messages": [
+          "Generated README catalogs are up to date."
+        ]
+      },
+      "snapshotNotReady": 0,
+      "orphanLedger": 0,
+      "missingSourcePins": 0,
+      "missingReadyPins": 0,
+      "catalogMappingErrors": [],
+      "unresolvedDuplicateIds": 0,
+      "pending": 0,
+      "ledgerSourceMatches": true
+    },
+    {
+      "ref": "8ae7aafcad74c5ed7216c1d2fa27304394fe3339",
+      "commit": "8ae7aafcad74c5ed7216c1d2fa27304394fe3339",
+      "queueTotal": 11990,
+      "queue": {
+        "already-listed": 1650,
+        "ready-for-review": 10263,
+        "held": 77
+      },
+      "snapshotTotal": 1517,
+      "ledgerTotal": 1517,
+      "ledger": {
+        "source-conflict": 565,
+        "example-fixture-or-archive": 171,
+        "duplicate-or-superseded": 561,
+        "non-plugin-package": 121,
+        "catalog-held": 28,
+        "unavailable": 51,
+        "catalog-reviewed": 20
+      },
+      "catalogTotal": 1709,
+      "catalog": {
+        "reviewed": 1020,
+        "held": 688,
+        "excluded": 1
+      },
+      "sourceCommit": "f7a33ae53d8b5a05051edc95a25c0689a3977b39",
+      "generatedAt": "2026-12-20T22:32:15.424Z",
+      "duplicates": {
+        "candidateKey": [],
+        "snapshotKey": [],
+        "ledgerKey": [],
+        "catalogId": [],
+        "catalogRepository": []
+      },
+      "missingSnapshotFromQueue": 9179,
+      "missingLedgerFromSnapshot": 0,
+      "non40Commit": {
+        "queue": [],
+        "snapshot": [],
+        "ledger": [],
+        "catalog": []
+      },
+      "ledgerValidation": [],
+      "files": {
+        "data/candidates.json": "7e8d2e16c2ea95eb755c466ce449d6ae60c4dd7b766e455427cea223adc34285",
+        "data/review-snapshot.json": "b5a39f30e70ff004eaf8a2b0bb2a40241d848c262a7c88925445d772d924af7a",
+        "data/review-ledger.json": "a72ec25a196d7fa14a40a8778b61c34cc3a27327705af5eaad3e12840be9bec8",
+        "data/plugins.json": "880ce98112d75cd267879356f344fdbf8c98983093f9a8280d2fc4a0b1c959f2",
+        "README.md": "236f598fdf8b62ecb6d83d74e5c0f37e2eabcc6cab044179bd9a3b38c7238762",
+        "README.zh-CN.md": "903303b8b5eda6b714abc386adfda82c3357560d9c7efe45325e3b8ee721a9d9"
+      },
+      "readmeCheck": {
+        "exitCode": 0,
+        "messages": [
+          "Generated README catalogs are up to date."
+        ]
+      },
+      "snapshotNotReady": 433,
+      "orphanLedger": 0,
+      "missingSourcePins": 0,
+      "missingReadyPins": 0,
+      "catalogMappingErrors": [],
+      "unresolvedDuplicateIds": 0,
+      "pending": 0,
+      "ledgerSourceMatches": true
+    },
+    {
+      "ref": "08079294ca3551c444fe25cbdc3195c75c563535",
+      "commit": "08079294ca3551c444fe25cbdc3195c75c563535",
+      "queueTotal": 11888,
+      "queue": {
+        "already-listed": 1650,
+        "ready-for-review": 10162,
+        "held": 76
+      },
+      "snapshotTotal": 10162,
+      "ledgerTotal": 10162,
+      "ledger": {
+        "source-conflict": 2049,
+        "duplicate-or-superseded": 3221,
+        "catalog-held": 3060,
+        "catalog-reviewed": 590,
+        "unavailable": 128,
+        "example-fixture-or-archive": 772,
+        "non-plugin-package": 335,
+        "catalog-excluded": 3,
+        "structural-rejected": 4
+      },
+      "catalogTotal": 6237,
+      "catalog": {
+        "reviewed": 1766,
+        "held": 4466,
+        "excluded": 5
+      },
+      "sourceCommit": "0463aa20f6f1904470855f44a5f255e824a6b2e5",
+      "generatedAt": "2026-12-19T22:17:15.372Z",
+      "duplicates": {
+        "candidateKey": [],
+        "snapshotKey": [],
+        "ledgerKey": [],
+        "catalogId": [],
+        "catalogRepository": []
+      },
+      "missingSnapshotFromQueue": 0,
+      "missingLedgerFromSnapshot": 0,
+      "non40Commit": {
+        "queue": [],
+        "snapshot": [],
+        "ledger": [],
+        "catalog": []
+      },
+      "ledgerValidation": [],
+      "files": {
+        "data/candidates.json": "eb6396fa4bc83f9aa3665f25e05e1a7448abdbac2c36565496c89de5b12696a6",
+        "data/review-snapshot.json": "5ec31f21a6152d15aa66015f209310306da60ab93456788740edbf4e847c94be",
+        "data/review-ledger.json": "6427b94c2436e5e7af8aa02998bea357d5d21dc11d00eb4da15bb78cea43cbfc",
+        "data/plugins.json": "e20ee791c93a4792a44c3ea29793aaeef6b8a6ab2985b0b273de9102b6d68e91",
+        "README.md": "88b3d475b67f0a8c0460d58afd0ec8944285e202679ea12bc8b7f44f37aaf3c9",
+        "README.zh-CN.md": "68cbbf1fe1b96d802f5cad9d9a84f063f0a7147b58c7723f5c3b69410a8d6c99"
+      },
+      "readmeCheck": {
+        "exitCode": 0,
+        "messages": [
+          "Generated README catalogs are up to date."
+        ]
+      },
+      "snapshotNotReady": 0,
+      "orphanLedger": 0,
+      "missingSourcePins": 0,
+      "missingReadyPins": 0,
+      "catalogMappingErrors": [],
+      "unresolvedDuplicateIds": 0,
+      "pending": 0,
+      "ledgerSourceMatches": true
+    },
+    {
+      "ref": "49cde8bdf84d767a0b99f4da73b77cc6b7e60a32",
+      "commit": "49cde8bdf84d767a0b99f4da73b77cc6b7e60a32",
+      "queueTotal": 3152,
+      "queue": {
+        "already-listed": 1618,
+        "ready-for-review": 1517,
+        "held": 17
+      },
+      "snapshotTotal": 1517,
+      "ledgerTotal": 1517,
+      "ledger": {
+        "source-conflict": 565,
+        "example-fixture-or-archive": 171,
+        "duplicate-or-superseded": 561,
+        "non-plugin-package": 121,
+        "catalog-held": 28,
+        "unavailable": 51,
+        "catalog-reviewed": 20
+      },
+      "catalogTotal": 1710,
+      "catalog": {
+        "reviewed": 1021,
+        "held": 688,
+        "excluded": 1
+      },
+      "sourceCommit": "f7a33ae53d8b5a05051edc95a25c0689a3977b39",
+      "generatedAt": "2026-09-08T21:54:51.677Z",
+      "duplicates": {
+        "candidateKey": [],
+        "snapshotKey": [],
+        "ledgerKey": [],
+        "catalogId": [],
+        "catalogRepository": []
+      },
+      "missingSnapshotFromQueue": 0,
+      "missingLedgerFromSnapshot": 0,
+      "non40Commit": {
+        "queue": [],
+        "snapshot": [],
+        "ledger": [],
+        "catalog": []
+      },
+      "ledgerValidation": [],
+      "files": {
+        "data/candidates.json": "3bf4f7cbe64c71e89f1de0ebeb7b236ed1ea72e63d84818ee78bac73eaba796f",
+        "data/review-snapshot.json": "b5a39f30e70ff004eaf8a2b0bb2a40241d848c262a7c88925445d772d924af7a",
+        "data/review-ledger.json": "a72ec25a196d7fa14a40a8778b61c34cc3a27327705af5eaad3e12840be9bec8",
+        "data/plugins.json": "9adaa83f235a36105d75e9a575db2b171da79c3b5ffbb7a48f708ddb27cec2be",
+        "README.md": "dce55be5df27c88568015a62babad3e120bf7946911e6b6149faa515cb12d7e8",
+        "README.zh-CN.md": "5a54f1b9f9a329b737eebc554d82529e5e7ca6f00d462a06d6afdd5ed8b20075"
+      },
+      "readmeCheck": {
+        "exitCode": 0,
+        "messages": [
+          "Generated README catalogs are up to date."
+        ]
+      },
+      "snapshotNotReady": 0,
+      "orphanLedger": 0,
+      "missingSourcePins": 0,
+      "missingReadyPins": 0,
+      "catalogMappingErrors": [],
+      "unresolvedDuplicateIds": 0,
+      "pending": 0,
+      "ledgerSourceMatches": true
+    },
+    {
+      "ref": "working",
+      "commit": null,
+      "queueTotal": 11990,
+      "queue": {
+        "already-listed": 1650,
+        "ready-for-review": 10263,
+        "held": 77
+      },
+      "snapshotTotal": 10263,
+      "ledgerTotal": 10263,
+      "ledger": {
+        "source-conflict": 2071,
+        "duplicate-or-superseded": 3248,
+        "catalog-held": 3090,
+        "catalog-reviewed": 606,
+        "unavailable": 128,
+        "example-fixture-or-archive": 774,
+        "non-plugin-package": 339,
+        "catalog-excluded": 3,
+        "structural-rejected": 4
+      },
+      "catalogTotal": 6293,
+      "catalog": {
+        "reviewed": 1786,
+        "held": 4502,
+        "excluded": 5
+      },
+      "sourceCommit": "8ae7aafcad74c5ed7216c1d2fa27304394fe3339",
+      "generatedAt": "2026-12-20T22:32:15.424Z",
+      "duplicates": {
+        "candidateKey": [],
+        "snapshotKey": [],
+        "ledgerKey": [],
+        "catalogId": [],
+        "catalogRepository": []
+      },
+      "missingSnapshotFromQueue": 0,
+      "missingLedgerFromSnapshot": 0,
+      "non40Commit": {
+        "queue": [],
+        "snapshot": [],
+        "ledger": [],
+        "catalog": []
+      },
+      "ledgerValidation": [],
+      "files": {
+        "data/candidates.json": "d29d00bc9d53ea3354cc3120fa10df23369ac085e8a30ad3f848dbbeaecbb0c2",
+        "data/review-snapshot.json": "b4b6fcf0571d123db7d0fa6996321b90d7ff48bc79e7c9a375b454799d6a6c4c",
+        "data/review-ledger.json": "638486865790c8448bb24bf591b4210d675df69afadaf91b58bc98165f57a7b5",
+        "data/plugins.json": "2da1e53a7463d318603d5f2ef36dc3f2ebcf018adf80d4c3e3b6c40ccd4811fd",
+        "README.md": "51fd61fcf57f956a5e92078eaf8c67f616e1d357ac1169ba6b73ab3b4b1f591f",
+        "README.zh-CN.md": "855712388bb32c26498110f8007ee1073155796e42d592854e26a2f31fe43f6b"
+      },
+      "readmeCheck": {
+        "exitCode": 0,
+        "messages": [
+          "Generated README catalogs are up to date."
+        ]
+      },
+      "snapshotNotReady": 0,
+      "orphanLedger": 0,
+      "missingSourcePins": 0,
+      "missingReadyPins": 0,
+      "catalogMappingErrors": [],
+      "unresolvedDuplicateIds": 0,
+      "pending": 0,
+      "ledgerSourceMatches": true
+    }
+  ],
+  "pr33Additions": [
+    {
+      "record": {
+        "id": "skyjjgw-dsh-version-guard",
+        "name": "dsh-version-guard",
+        "repository": "skyjjgw/dsh-version-guard",
+        "package": "dsh-version-guard",
+        "category": "Discovery & Management",
+        "status": "reviewed",
+        "summaryEn": "Snapshots plugin versions and profile configuration, with an independent recovery page to restore a known-good configuration when DSH cannot start.",
+        "summaryZh": "记录插件版本与 profile 配置快照，在 DSH 无法启动时通过独立恢复页回退到已知可用配置。",
+        "branch": "main",
+        "commit": "88e313df37c2b37896fd0a948844d4f614ef23e3",
+        "manifest": "package.json",
+        "patch": "cordis.patch.yml",
+        "repoLicense": "MIT",
+        "packageLicense": "MIT",
+        "compatibility": "unknown",
+        "lifecycle": "none",
+        "signals": [
+          "filesystem",
+          "local-http",
+          "subprocess",
+          "package-management"
+        ],
+        "noteEn": "Native manifest-to-patch structure confirmed at the pinned commit. Local profile configuration and snapshots are written; explicit dependency synchronization runs pnpm install --ignore-scripts. Runtime compatibility with a host version was not tested.",
+        "noteZh": "固定 commit 上已确认 manifest 与 patch 对应结构；会写入本地 profile 配置和快照，显式依赖同步运行 pnpm install --ignore-scripts，尚未实测具体宿主版本兼容性。"
+      },
+      "retainedCatalog": []
+    }
+  ],
+  "notes": [
+    "The isolated worktree preserves the original checkout. Working denotes the proposed update to PR #28. Remote checks in this file precede the push.",
+    "The discovery queue changes independently. The snapshot and ledger cover the frozen ready records. Catalog retains historical repository snapshots and therefore has distinct counts.",
+    "PR #33 has no reported checks. Its proposed version guard has unknown compatibility and no matching catalog entry in the review branch. It needs separate review."
+  ]
+}

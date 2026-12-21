@@ -70,7 +70,7 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
 ## 插件目录
 
 <!-- CATALOG:START -->
-快照：**2026-12-20** · **6237 个候选** · **1766 个已核验** · **4466 个暂缓** · **5 个排除**
+快照：**2026-12-21** · **6293 个候选** · **1786 个已核验** · **4502 个暂缓** · **5 个排除**
 
 ### 已核验的原生 bundles
 
@@ -110,6 +110,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/2008924/dsh-progress-viz/blob/0be31d89bff49807991ded4e0be0d6db83f76810/plugin/package.json) → [patch](https://github.com/2008924/dsh-progress-viz/blob/0be31d89bff49807991ded4e0be0d6db83f76810/plugin/cordis.patch.yml) · **身份:** `dsh-progress-viz-plugin`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 声明 rc.6 peer
   - **能力信号:** `session-events` `filesystem-write` `progress-data` `headless` `local-install` · **核验备注:** 嵌套插件记录了本地 Profile 安装方式及 rc.6 Session Peer；未读取事件流或写入进度文件。
+
+- **Effort Slider** · [2768651338/dsh-effort-slider@a3fed53](https://github.com/2768651338/dsh-effort-slider/commit/a3fed53976f3396b556a764c35e3c08d318aafc5) — 通过滑块调节推理强度，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/2768651338/dsh-effort-slider/blob/a3fed53976f3396b556a764c35e3c08d318aafc5/package.json) → [patch](https://github.com/2768651338/dsh-effort-slider/blob/a3fed53976f3396b556a764c35e3c08d318aafc5/cordis.patch.yml) · **身份:** `@txc2768651338/dsh-effort-slider`
+  - **许可证:** repo `BSD-3-Clause` / package `BSD-3-Clause` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `client-injection` `model-settings` `prepack` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.3.0-rc.1 ＜0.4.0-0。npm 源码提交和客户端一致。宿主读取模型设置，打包前会构建并检查配置。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **Subagent Limit Slider** · [3470437923-cloud/dsh-subagent-limit-slider@bf8f2cc](https://github.com/3470437923-cloud/dsh-subagent-limit-slider/commit/bf8f2cc6570029b22a70a0020b8e3328e3278c6d) — 子代理并行数量滑块，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/3470437923-cloud/dsh-subagent-limit-slider/blob/bf8f2cc6570029b22a70a0020b8e3328e3278c6d/package.json) → [patch](https://github.com/3470437923-cloud/dsh-subagent-limit-slider/blob/bf8f2cc6570029b22a70a0020b8e3328e3278c6d/cordis.patch.yml) · **身份:** `dsh-subagent-limit-slider`
@@ -396,6 +401,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepare` · peer range 混合
   - **能力信号:** `documented-git-source-install` `source-build-required` `prepare-hook` `client-injection` `theme` `settings-write` · **核验备注:** 固定源码证据链已完成静态审核。MIT; documented Git-source installation, exact manifest/patch and explicit DSH 0.1.5-rc.2/rc.3, 0.1.6-alpha.1/alpha.2 and 0.1.7-alpha.1/alpha.2/rc.1/rc.2 targets were inspected. tsconfig and standalone tsdown map host/client source to the exported lib entries. prepare runs the build. Settings persistence and client theme overlays were inspected. npm metadata alone does not establish artifact equivalence; no npm artifact equivalence is asserted. 未运行候选代码或生命周期脚本；不构成运行时安全或兼容证明。
 
+- **Miopiik IUI** · [Chillizu/miopiik-iui@3ed9fc8](https://github.com/Chillizu/miopiik-iui/commit/3ed9fc85ce8cc2937668012eeba0d48460ca3b55) — 在会话内展示交互式图表和表格，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Chillizu/miopiik-iui/blob/3ed9fc85ce8cc2937668012eeba0d48460ca3b55/package.json) → [patch](https://github.com/Chillizu/miopiik-iui/blob/3ed9fc85ce8cc2937668012eeba0d48460ca3b55/cordis.patch.yml) · **身份:** `miopiik-iui`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `client-injection` `system-prompt` `session-data` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.2。npm 归档和带标签发行包与宿主、客户端及补丁一致。插件注入展示指令并注册技能。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **Pinned Prompt** · [chlinxxoo/dsh-pinned-prompt@9b32886](https://github.com/chlinxxoo/dsh-pinned-prompt/commit/9b3288611750e1f23aa262d20d9663a37c8fcd39) — 在对话上方固定显示当前用户问题，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/chlinxxoo/dsh-pinned-prompt/blob/9b3288611750e1f23aa262d20d9663a37c8fcd39/package.json) → [patch](https://github.com/chlinxxoo/dsh-pinned-prompt/blob/9b3288611750e1f23aa262d20d9663a37c8fcd39/cordis.patch.yml) · **身份:** `dsh-pinned-prompt`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
@@ -585,6 +595,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/fengb3/dsh-theme-aurum/blob/7921baa8fd5658a077d6ad21ff7de4107ed15965/package.json) → [patch](https://github.com/fengb3/dsh-theme-aurum/blob/7921baa8fd5658a077d6ad21ff7de4107ed15965/cordis.patch.yml) · **身份:** `dsh-theme-aurum`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
   - **能力信号:** `external-network` `client-injection` `browser` `session-data` `package-install` `theme` · **核验备注:** 已静态核对固定源码、同提交 patch、许可证与安装身份；未执行生命周期 hook、插件代码或相关能力。
+
+- **Writing Workbench** · [flyer103/dsh-writing-workbench@abde01e](https://github.com/flyer103/dsh-writing-workbench/commit/abde01ed7d5424380e73df94818d5f6d5bda92db) — 在独立写作面板中编辑草稿，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/flyer103/dsh-writing-workbench/blob/abde01ed7d5424380e73df94818d5f6d5bda92db/package.json) → [patch](https://github.com/flyer103/dsh-writing-workbench/blob/abde01ed7d5424380e73df94818d5f6d5bda92db/cordis.patch.yml) · **身份:** `@flyer103/dsh-writing-workbench`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `client-injection` `session-data` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.4。带标签的 Git 源码包含声明的宿主和客户端。桌面面板通过同源请求读取状态、执行操作。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **Apply Patch** · [fonlan/dsh-apply-patch@1b039c8](https://github.com/fonlan/dsh-apply-patch/commit/1b039c8a9b80e8052cbafb73680503a69337ce59) — Apply Patch 是一个面向 DeepSeek Harness 的插件。
   - **证据:** [manifest](https://github.com/fonlan/dsh-apply-patch/blob/1b039c8a9b80e8052cbafb73680503a69337ce59/package.json) → [patch](https://github.com/fonlan/dsh-apply-patch/blob/1b039c8a9b80e8052cbafb73680503a69337ce59/cordis.patch.yml) · **身份:** `@fonlan/dsh-apply-patch`
@@ -1586,6 +1601,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `session-data` `client-injection` · **核验备注:** 固定源码证据链已完成静态审核。npm 0.2.5 完整性校验通过，无 gitHead。DSH 引擎范围为 ≥0.2.2-rc.1 ＜0.3.0 || ≥0.2.3-rc.0 ＜0.3.0 || ≥0.2.4-rc.0 ＜0.3.0 || ≥0.2.5-rc.0 ＜0.3.0 || ≥0.2.6-rc.0 ＜0.3.0。发布包的仓库信息及抽查的七个文件与 Git 一致。原生 Typert 侧栏读取会话数据。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
+- **Dispatch Plugin** · [ty13057607737/dsh-dispatch-plugin@d9895dd](https://github.com/ty13057607737/dsh-dispatch-plugin/commit/d9895dd55fde4cd9182f80a791aa1f6a4d0ec0eb) — 跟踪智能体并管理工作区会话，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/ty13057607737/dsh-dispatch-plugin/blob/d9895dd55fde4cd9182f80a791aa1f6a4d0ec0eb/package.json) → [patch](https://github.com/ty13057607737/dsh-dispatch-plugin/blob/d9895dd55fde4cd9182f80a791aa1f6a4d0ec0eb/cordis.patch.yml) · **身份:** `dsh-dispatch-plugin`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `client-injection` `session-data` `data-deletion` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.3。文档列出的 Git 仓库包含宿主和网页客户端。调度面板提供原生会话操作，包括归档与删除工作区。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **Russian Locale** · [ubik-dsh/deepseek-mods@6e82360](https://github.com/ubik-dsh/deepseek-mods/commit/6e82360ecda2a914bd9bbd90ff2b131c58cf4a04) — 通过原生客户端语言注册表提供俄语界面，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/ubik-dsh/deepseek-mods/blob/6e82360ecda2a914bd9bbd90ff2b131c58cf4a04/packages/locale-ru/package.json) → [patch](https://github.com/ubik-dsh/deepseek-mods/blob/6e82360ecda2a914bd9bbd90ff2b131c58cf4a04/packages/locale-ru/cordis.patch.yml) · **身份:** `@local/dsh-locale-ru`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
@@ -2158,6 +2178,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `git-source-install` `session-projection` `read-only-observability` `client-injection` · **核验备注:** 固定源码证据链已完成静态审核。MIT, explicit GitHub install and DSH session-projection peer ^0.2.0-rc.2 are present. Host registers a projection from existing events; browser shows counters via host services. Exact archive manifest/patch and both entry modules match, with no lifecycle hooks; projection semantics were not runtime-tested. 未运行候选代码或生命周期脚本；不构成运行时安全或兼容证明。
 
+- **Shiguang Result** · [feiyuwsg/dsh-shiguang-result@d3f5c6d](https://github.com/feiyuwsg/dsh-shiguang-result/commit/d3f5c6de85d22213b95401e621bdcb0eeb004199) — 记录工具结果大小和状态，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/feiyuwsg/dsh-shiguang-result/blob/d3f5c6de85d22213b95401e621bdcb0eeb004199/package.json) → [patch](https://github.com/feiyuwsg/dsh-shiguang-result/blob/d3f5c6de85d22213b95401e621bdcb0eeb004199/cordis.patch.yml) · **身份:** `dsh-shiguang-result`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `model-tools` `filesystem-write` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.0-rc.1 ＜0.4.0-0。发行包与宿主及补丁一致。工具名称、响应长度和失败信息会写入本地日志。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **Coreutils Bash** · [fqscfqj/dsh-coreutils-bash@20e82c7](https://github.com/fqscfqj/dsh-coreutils-bash/commit/20e82c7820289915c0540b62b3834bfc038c39ee) — Windows Bash 与 Microsoft Coreutils，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/fqscfqj/dsh-coreutils-bash/blob/20e82c7820289915c0540b62b3834bfc038c39ee/package.json) → [patch](https://github.com/fqscfqj/dsh-coreutils-bash/blob/20e82c7820289915c0540b62b3834bfc038c39ee/cordis.patch.yml) · **身份:** `dsh-coreutils-bash`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
@@ -2212,6 +2237,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/InkshadeWoods/dsh-tool-visual-primitives/blob/d7957c4168824559a905772fbe2770bfa34deead/package.json) → [patch](https://github.com/InkshadeWoods/dsh-tool-visual-primitives/blob/d7957c4168824559a905772fbe2770bfa34deead/cordis.patch.yml) · **身份:** `dsh-tool-visual-primitives`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepublishOnly` · 兼容性未知
   - **能力信号:** `external-network` `credentials` `client-injection` `prepublish-only` · **核验备注:** 已静态核对固定源码、同提交 patch、许可证与安装身份；未执行生命周期 hook、插件代码或相关能力。
+
+- **YCR Optimize Pipsource** · [inspireyu/dsh-ycr-optimize-pipsource@c369f84](https://github.com/inspireyu/dsh-ycr-optimize-pipsource/commit/c369f84bafbb3b5953f72799baeb57562bc50b5d) — 建议优先使用指定的 Python 包索引，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/inspireyu/dsh-ycr-optimize-pipsource/blob/c369f84bafbb3b5953f72799baeb57562bc50b5d/package.json) → [patch](https://github.com/inspireyu/dsh-ycr-optimize-pipsource/blob/c369f84bafbb3b5953f72799baeb57562bc50b5d/cordis.patch.yml) · **身份:** `dsh-ycr-optimize-pipsource`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `system-prompt` `package-sources` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.4。带标签的 Git 源码提供宿主入口。插件修改包源相关的系统提示词，并保留用户明确指定的索引选择。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **DSH Console** · [Isanti2016/dsh-console@8d31014](https://github.com/Isanti2016/dsh-console/commit/8d310148c7b8e1b0d9bbb3bd7fb40913527792f4) — 用于 Web 服务、SSH 隧道、单次问答和 TUI 启动的控制台命令。
   - **证据:** [manifest](https://github.com/Isanti2016/dsh-console/blob/8d310148c7b8e1b0d9bbb3bd7fb40913527792f4/package.json) → [patch](https://github.com/Isanti2016/dsh-console/blob/8d310148c7b8e1b0d9bbb3bd7fb40913527792f4/cordis.patch.yml) · **身份:** `dsh-console`
@@ -2960,6 +2990,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepare` · 兼容性未知
   - **能力信号:** `multi-agent` `git-worktree` `filesystem-write` `local-web-server` `prepare-build` · **核验备注:** 公开包映射到该仓库，但通配 DSH peer 无法证明兼容性；未运行构建、Agent、Git、合并或仪表盘操作。
 
+- **Shiguang Tools Lite** · [feiyuwsg/dsh-shiguang-tools-lite@8062582](https://github.com/feiyuwsg/dsh-shiguang-tools-lite/commit/80625826acb54386a9b5584ff34422fb1120cfe4) — 按需切换可用工具，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/feiyuwsg/dsh-shiguang-tools-lite/blob/80625826acb54386a9b5584ff34422fb1120cfe4/package.json) → [patch](https://github.com/feiyuwsg/dsh-shiguang-tools-lite/blob/80625826acb54386a9b5584ff34422fb1120cfe4/dsh.bundle.patch.yml) · **身份:** `dsh-shiguang-tools-lite`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `model-tools` `session-data` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.0-rc.1 ＜0.4.0-0。发行包与宿主及补丁一致。插件在会话中调整智能体可见的工具集合。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **Prompt Predict** · [ferrisching/dsh-prompt-predict@c0f44d3](https://github.com/ferrisching/dsh-prompt-predict/commit/c0f44d388616376b9f1139f632a46fe89702e2a3) — 输入框下一句预测，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/ferrisching/dsh-prompt-predict/blob/c0f44d388616376b9f1139f632a46fe89702e2a3/package.json) → [patch](https://github.com/ferrisching/dsh-prompt-predict/blob/c0f44d388616376b9f1139f632a46fe89702e2a3/cordis.patch.yml) · **身份:** `dsh-prompt-predict`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
@@ -3154,6 +3189,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/KCNyu/clawock/blob/428320b7476fa9852a4070c4e99bcf423b0f3bfe/examples/dsh/plugin/package.json) → [patch](https://github.com/KCNyu/clawock/blob/428320b7476fa9852a4070c4e99bcf423b0f3bfe/examples/dsh/plugin/cordis.patch.yml) · **身份:** `clawock-dsh`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 声明 rc.6 peer
   - **能力信号:** `investment-workflow` `skills` `external-network` `filesystem-read` `filesystem-write` `web-ui` `source-behind-registry` · **核验备注:** 该嵌套集成是实际发布包而非测试样例；固定源码为 0.1.6、npm 为 0.1.8，未执行行情获取、决策或结算。
+
+- **Tinychat** · [kincorn/dsh-tinychat@aac0b9b](https://github.com/kincorn/dsh-tinychat/commit/aac0b9bccc7d2d71d6f3fb8e4180e0f7f0f478ff) — 配置轻量聊天模式和可用工具，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/kincorn/dsh-tinychat/blob/aac0b9bccc7d2d71d6f3fb8e4180e0f7f0f478ff/package.json) → [patch](https://github.com/kincorn/dsh-tinychat/blob/aac0b9bccc7d2d71d6f3fb8e4180e0f7f0f478ff/cordis.patch.yml) · **身份:** `dsh-tinychat`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepublishOnly` · peer range 混合
+  - **能力信号:** `model-tools` `session-data` `prepublish-only` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.4。npm 源码提交与抽查模块一致。宿主路由管理会话设置和工具可见性，发布前脚本会运行测试。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **Slim Agent** · [langtune1111/dsh-slim-agent@1e2b9c3](https://github.com/langtune1111/dsh-slim-agent/commit/1e2b9c33ef4bfb625f581b5c218bdaa431ea667c) — 面向小模型的搜索与委派任务预设，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/langtune1111/dsh-slim-agent/blob/1e2b9c33ef4bfb625f581b5c218bdaa431ea667c/package.json) → [patch](https://github.com/langtune1111/dsh-slim-agent/blob/1e2b9c33ef4bfb625f581b5c218bdaa431ea667c/cordis.patch.yml) · **身份:** `dsh-slim-agent`
@@ -3816,6 +3856,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/ErrorLst/dsh-session-manager/blob/459992a615443cfd94f198d3e36eccfad6951d0a/package.json) → [patch](https://github.com/ErrorLst/dsh-session-manager/blob/459992a615443cfd94f198d3e36eccfad6951d0a/cordis.patch.yml) · **身份:** `@dsh-external/dsh-session-manager`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
   - **能力信号:** `client-injection` `database` `session-data` `multi-agent` · **核验备注:** 已静态核对固定源码、同提交 patch、许可证与安装身份；未执行生命周期 hook、插件代码或相关能力。
+
+- **Shiguang Worklog** · [feiyuwsg/dsh-shiguang-worklog@2505abe](https://github.com/feiyuwsg/dsh-shiguang-worklog/commit/2505abe2e894f99b7ac60b329aa8225866feafa3) — 维护本地智能体工作日志，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/feiyuwsg/dsh-shiguang-worklog/blob/2505abe2e894f99b7ac60b329aa8225866feafa3/package.json) → [patch](https://github.com/feiyuwsg/dsh-shiguang-worklog/blob/2505abe2e894f99b7ac60b329aa8225866feafa3/dsh.bundle.patch.yml) · **身份:** `dsh-shiguang-worklog`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `model-tools` `filesystem-write` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.0-rc.1 ＜0.4.0-0。发行包与宿主及补丁一致。注册的工具会将工作记录写入磁盘。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **Session Leftover Purge** · [FenrirCait/dsh-session-leftover-purge@b3ae785](https://github.com/FenrirCait/dsh-session-leftover-purge/commit/b3ae785402553cc097dc8cd87c3b2050c19d8f65) — 带备份的已删除会话残留清理，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/FenrirCait/dsh-session-leftover-purge/blob/b3ae785402553cc097dc8cd87c3b2050c19d8f65/package.json) → [patch](https://github.com/FenrirCait/dsh-session-leftover-purge/blob/b3ae785402553cc097dc8cd87c3b2050c19d8f65/cordis.patch.yml) · **身份:** `dsh-session-leftover-purge`
@@ -5956,6 +6001,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `external-network` `credentials` `filesystem-read` `web-search` · **核验备注:** 固定源码证据链已完成静态审核。MIT, documented Git-source installation, DSH compatibility/0.2.2-rc.1 service peers and no lifecycle hooks are recorded. Fixed host entry and all three relative provider/shared modules were read. Native ctx.web providers resolve credentials through host/local configuration, use explicit authenticated endpoints, reject redirects and propagate cancellation. Configurable endpoints and outbound query/URL disclosure remain operator responsibilities. 未运行候选代码或生命周期脚本；不构成运行时安全或兼容证明。
 
+- **Observatory** · [jiebro0721/Observatory@6894a2c](https://github.com/jiebro0721/Observatory/commit/6894a2cd96e20d7fdd1e462bb118f463f5f8be04) — 跨会话跟踪资料收集与研究项目，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/jiebro0721/Observatory/blob/6894a2cd96e20d7fdd1e462bb118f463f5f8be04/package.json) → [patch](https://github.com/jiebro0721/Observatory/blob/6894a2cd96e20d7fdd1e462bb118f463f5f8be04/cordis.patch.yml) · **身份:** `@local/observatory`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `background-tasks` `external-network` `session-data` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.2。文档指定的 Git 标签指向已核对的私有包。插件提供需认证的项目路由、后台任务和客户端本地状态。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **DSH Semantic Search** · [JohnXu22786/semantic-search@601c3f5](https://github.com/JohnXu22786/semantic-search/commit/601c3f581506ee202591b2202e18ccd8abad380a) — DSH Semantic Search 是一个面向 DeepSeek Harness 的插件。
   - **证据:** [manifest](https://github.com/JohnXu22786/semantic-search/blob/601c3f581506ee202591b2202e18ccd8abad380a/package.json) → [patch](https://github.com/JohnXu22786/semantic-search/blob/601c3f581506ee202591b2202e18ccd8abad380a/cordis.patch.yml) · **身份:** `dsh-semantic-search`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · 声明 rc.6 peer
@@ -6268,6 +6318,16 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · 声明 rc.6 peer
   - **能力信号:** `external-network` `filesystem-read` `process-control` `session-data` `system-prompt` `model-tools` `package-install` `prepack` · **核验备注:** 已静态核对固定源码、同提交 patch、许可证与安装身份；未执行生命周期 hook、插件代码或相关能力。
 
+- **Shiguang Fold** · [feiyuwsg/dsh-shiguang-fold@f79ef60](https://github.com/feiyuwsg/dsh-shiguang-fold/commit/f79ef60ae70bf7922a799bef9fbb297439337cb7) — 将已完成的对话轮次折叠为可续期摘要，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/feiyuwsg/dsh-shiguang-fold/blob/f79ef60ae70bf7922a799bef9fbb297439337cb7/package.json) → [patch](https://github.com/feiyuwsg/dsh-shiguang-fold/blob/f79ef60ae70bf7922a799bef9fbb297439337cb7/dsh.bundle.patch.yml) · **身份:** `dsh-shiguang-fold`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `session-data` `filesystem-write` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.0-rc.1 ＜0.4.0-0。发行包与宿主及补丁一致。主动替换依赖 DSH 0.3 会话接口并写入本地摘要。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Shiguang Handover** · [feiyuwsg/dsh-shiguang-handover@9948b8a](https://github.com/feiyuwsg/dsh-shiguang-handover/commit/9948b8a855ccfbefbe33f1b1df4a36afe58df119) — 在会话之间交接上下文，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/feiyuwsg/dsh-shiguang-handover/blob/9948b8a855ccfbefbe33f1b1df4a36afe58df119/package.json) → [patch](https://github.com/feiyuwsg/dsh-shiguang-handover/blob/9948b8a855ccfbefbe33f1b1df4a36afe58df119/cordis.patch.yml) · **身份:** `dsh-shiguang-handover`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `session-data` `system-prompt` `filesystem-write` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.0-rc.1 ＜0.4.0-0。发行包与宿主一致。插件保存交接数据，并将上下文加入后续会话提示词。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **Shoucang Memory** · [Fishsb/dsh-shoucang-memory@7af0182](https://github.com/Fishsb/dsh-shoucang-memory/commit/7af0182fbe97231646d38b9384e719a2e6e1038f) — 维护记忆库，提供会话蒸馏、定时调度与设置面板。
   - **证据:** [manifest](https://github.com/Fishsb/dsh-shoucang-memory/blob/7af0182fbe97231646d38b9384e719a2e6e1038f/package.json) → [patch](https://github.com/Fishsb/dsh-shoucang-memory/blob/7af0182fbe97231646d38b9384e719a2e6e1038f/cordis.patch.yml) · **身份:** `dsh-shoucang-memory`
   - **许可证:** repo `Apache-2.0` / package `Apache-2.0` · 生命周期 `none` · peer range 混合
@@ -6317,6 +6377,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/Ikalus1988/MisakaNet/blob/76dba325b5e6cf0fc86048798c3567e24d4ca45e/package.json) → [patch](https://github.com/Ikalus1988/MisakaNet/blob/76dba325b5e6cf0fc86048798c3567e24d4ca45e/cordis.patch.yml) · **身份:** `misakanet`
   - **许可证:** repo `Apache-2.0` / package `Apache-2.0` · 生命周期 `none` · 兼容性未知
   - **能力信号:** `external-network` `credentials` `filesystem-write` `subprocess` `mcp` `database` `session-data` `model-tools` `package-install` `email` `multi-agent` `theme` · **核验备注:** 已静态核对固定源码、同提交 patch、许可证与安装身份；未执行生命周期 hook、插件代码或相关能力。
+
+- **Archive Keeper** · [Isle-ux/dsh-archive-keeper-plugin@d69e45e](https://github.com/Isle-ux/dsh-archive-keeper-plugin/commit/d69e45e7c1406a238aecbfaf8f4e08d5d111d32b) — 汇总归档会话并建立笔记索引，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Isle-ux/dsh-archive-keeper-plugin/blob/d69e45e7c1406a238aecbfaf8f4e08d5d111d32b/package.json) → [patch](https://github.com/Isle-ux/dsh-archive-keeper-plugin/blob/d69e45e7c1406a238aecbfaf8f4e08d5d111d32b/cordis.patch.yml) · **身份:** `dsh-archive-keeper`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `subprocess` `session-data` `filesystem-write` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.3-0 ＜0.4.0-0。npm 提交、客户端和归档脚本一致。宿主启动 Node 子进程处理归档会话并写入索引。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **DSH Layered Memory** · [JunNanLYS/dsh-layered-memory@6e06980](https://github.com/JunNanLYS/dsh-layered-memory/commit/6e06980534e3c09034ddb47ab185b134642b186d) — DSH Layered Memory 是一个面向 DeepSeek Harness 的插件。
   - **证据:** [manifest](https://github.com/JunNanLYS/dsh-layered-memory/blob/6e06980534e3c09034ddb47ab185b134642b186d/package.json) → [patch](https://github.com/JunNanLYS/dsh-layered-memory/blob/6e06980534e3c09034ddb47ab185b134642b186d/cordis.patch.yml) · **身份:** `dsh-layered-memory`
@@ -6482,6 +6547,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/Relistencode/dsh-recall/blob/23f9103a2d588936bb3847c1cb443ad24efa7477/package.json) → [patch](https://github.com/Relistencode/dsh-recall/blob/23f9103a2d588936bb3847c1cb443ad24efa7477/cordis.patch.yml) · **身份:** `dsh-recall`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
   - **能力信号:** `session-data` `local-search` `semantic-search` `filesystem-read` · **核验备注:** 已静态核对固定源码、manifest、patch、可用许可证证据与文档安装身份；未执行插件代码或声明能力。
+
+- **Memory** · [RocoFish/deepseek-memory@6d65120](https://github.com/RocoFish/deepseek-memory/commit/6d6512012723c1a920c5aa85f2b055954d10e699) — 整理持久记忆供后续会话使用，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/RocoFish/deepseek-memory/blob/6d6512012723c1a920c5aa85f2b055954d10e699/package.json) → [patch](https://github.com/RocoFish/deepseek-memory/blob/6d6512012723c1a920c5aa85f2b055954d10e699/cordis.patch.yml) · **身份:** `deepseek-memory`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepublishOnly` · peer range 混合
+  - **能力信号:** `system-prompt` `filesystem-write` `session-data` `prepublish-only` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.1。Git 标签与已提交的入口一致。插件将笔记写入本地并加入提示词，发布前脚本执行类型检查和构建。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **Context Continuity** · [rrrrrredy/context-continuity@e706517](https://github.com/rrrrrredy/context-continuity/commit/e7065178e74ffa1217b61c77ec83c7e6393e79c0) — Context Continuity 是一个面向 DeepSeek Harness 的插件。
   - **证据:** [manifest](https://github.com/rrrrrredy/context-continuity/blob/e7065178e74ffa1217b61c77ec83c7e6393e79c0/package.json) → [patch](https://github.com/rrrrrredy/context-continuity/blob/e7065178e74ffa1217b61c77ec83c7e6393e79c0/adapters/deepseek-harness/cordis.patch.yml) · **身份:** `context-continuity`
@@ -7272,6 +7342,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `native-bundle` `credentials` `session-data` `filesystem-write` `plugin-management` `client-injection` · **核验备注:** 已静态核对固定 manifest、同提交 patch、许可证元数据与安装身份。README 声明 DSH 0.1.5-rc.2 与 dsh-im 4.17.1；已读取源码入口。npm 无 gitHead，未证明发布包与源码逐字节一致。作者兼容声明未经独立运行验证。未执行候选代码；静态审核不等于运行时安全或兼容性证明。
 
+- **Shiguang QQ** · [feiyuwsg/dsh-shiguang-qq@ebb16cd](https://github.com/feiyuwsg/dsh-shiguang-qq/commit/ebb16cd4d623c7543206525345bb1887f2a99d16) — 适配 QQ 群聊工具，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/feiyuwsg/dsh-shiguang-qq/blob/ebb16cd4d623c7543206525345bb1887f2a99d16/package.json) → [patch](https://github.com/feiyuwsg/dsh-shiguang-qq/blob/ebb16cd4d623c7543206525345bb1887f2a99d16/dsh.bundle.patch.yml) · **身份:** `dsh-shiguang-qq`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `messaging` `filesystem-write` `temporary-files` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.0-rc.1 ＜0.4.0-0。发行包与宿主及补丁一致。群聊工具处理群消息并创建、清理临时媒体文件。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **LLM Balance** · [FengHuoLinShan/dsh-plugin-llm-balance@95ac8d3](https://github.com/FengHuoLinShan/dsh-plugin-llm-balance/commit/95ac8d3dffc82ff8592e2c41ef2a1b0789db3d4e) — DSH（DeepSeek Harness）插件：自动跟随最近 provider 的可拖动 API 余额与 Coding Plan 配额卡片，凭据仅在服务端使用
   - **证据:** [manifest](https://github.com/FengHuoLinShan/dsh-plugin-llm-balance/blob/95ac8d3dffc82ff8592e2c41ef2a1b0789db3d4e/package.json) → [patch](https://github.com/FengHuoLinShan/dsh-plugin-llm-balance/blob/95ac8d3dffc82ff8592e2c41ef2a1b0789db3d4e/cordis.patch.yml) · **身份:** `dsh-plugin-llm-balance`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 声明 rc.6 peer
@@ -7402,6 +7477,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `external-network` `filesystem-write` `vision` `model-tools` `nested-bundle` · **核验备注:** 固定源码证据链已完成静态审核。MIT repository/package, documented source-directory installation and engines.dsh at least 0.2.0. Native Host/client and nine literal relative source files are captured at the same commit. Registers generation, workflow, queue and gallery operations against an externally configured ComfyUI endpoint; model and server runtime behavior are untested. No lifecycle hook. 未运行候选代码或生命周期脚本；不构成运行时安全或兼容证明。
 
+- **YCR Optimize Request Feishureminder** · [inspireyu/dsh-ycr-optimize-request-feishureminder@2e3d306](https://github.com/inspireyu/dsh-ycr-optimize-request-feishureminder/commit/2e3d30616335d380e2aab663cb79a56b34ab5518) — 向飞书发送审批提醒，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/inspireyu/dsh-ycr-optimize-request-feishureminder/blob/2e3d30616335d380e2aab663cb79a56b34ab5518/package.json) → [patch](https://github.com/inspireyu/dsh-ycr-optimize-request-feishureminder/blob/2e3d30616335d380e2aab663cb79a56b34ab5518/cordis.patch.yml) · **身份:** `dsh-ycr-optimize-request-feishureminder`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `external-network` `subprocess` `credentials` `approval-events` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.4。Git 源码包含宿主监听器。插件在审计事件后调用飞书命令行工具发送会话与操作摘要，不代替用户审批。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **DSH Connect** · [IvanWu2015/dsh-connect@838492d](https://github.com/IvanWu2015/dsh-connect/commit/838492defdab22473788cbb6d03a914656f59c68) — DSH Connect 是一个面向 DeepSeek Harness 的插件。
   - **证据:** [manifest](https://github.com/IvanWu2015/dsh-connect/blob/838492defdab22473788cbb6d03a914656f59c68/packages/connect/package.json) → [patch](https://github.com/IvanWu2015/dsh-connect/blob/838492defdab22473788cbb6d03a914656f59c68/packages/connect/cordis.patch.yml) · **身份:** `dsh-connect`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 声明 rc.6 peer
@@ -7416,6 +7496,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/Jensen-Yao/dsh-model-palette/blob/30964a92de8696df74df6e6c689cdbb8c347c836/package.json) → [patch](https://github.com/Jensen-Yao/dsh-model-palette/blob/30964a92de8696df74df6e6c689cdbb8c347c836/cordis.patch.yml) · **身份:** `dsh-model-palette`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `external-network` `credentials` `client-injection` `subprocess` `process-control` `session-data` `model-tools` `package-install` `vision` · **核验备注:** 固定源码证据链已完成静态审核。MIT, documented Git installation and 0.1.6-alpha.2 peer ranges align. Host source includes same-origin checks, loopback-only credential reveal and loopback relays. Model probes may incur charges; keys, provider synchronization, media requests/downloads and filesystem writes require user trust. No live model request or relay ran. 未运行候选代码或生命周期脚本；不构成运行时安全或兼容证明。
+
+- **Doubao Dock** · [Jensen0925/dsh-doubao-dock@4cd0b29](https://github.com/Jensen0925/dsh-doubao-dock/commit/4cd0b29b8bf1e8e749ac73de48f4b2a314f44a5a) — 将豆包工作账号接入模型提供方，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Jensen0925/dsh-doubao-dock/blob/4cd0b29b8bf1e8e749ac73de48f4b2a314f44a5a/package.json) → [patch](https://github.com/Jensen0925/dsh-doubao-dock/blob/4cd0b29b8bf1e8e749ac73de48f4b2a314f44a5a/cordis.patch.yml) · **身份:** `dsh-doubao-dock`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `browser` `credentials` `external-network` `prepare` `prepack` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.2-rc.5 ＜0.3.0-0 || ≥0.3.0-rc.1 ＜0.4.0-0。标签发行包与 npm 归档逐字节一致。Git 源码的 prepare 和 prepack 负责构建与检查，发行包省略这两个脚本。涉及浏览器会话、Cookie 和账号额度。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **DSH ChatNode WeChat** · [Jesse-njx/dsh-chatnode-wechat@a724da3](https://github.com/Jesse-njx/dsh-chatnode-wechat/commit/a724da34b5c78a9b9ab4a5de79f5d2a05fac1745) — 把微信聊天节点连接到 DeepSeek Harness 的集成。
   - **证据:** [manifest](https://github.com/Jesse-njx/dsh-chatnode-wechat/blob/a724da34b5c78a9b9ab4a5de79f5d2a05fac1745/package.json) → [patch](https://github.com/Jesse-njx/dsh-chatnode-wechat/blob/a724da34b5c78a9b9ab4a5de79f5d2a05fac1745/cordis.patch.yml) · **身份:** `dsh-chatnode-wechat`
@@ -7477,6 +7562,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepare` · 声明 rc.6 peer
   - **能力信号:** `external-agent` `subprocess` `browser-control` `session-data` `filesystem-write` `client-injection` `prepare-build` `github-only` · **核验备注:** 根包标记为 Private 且 npm 无身份，但存在固定 Git Bundle；未执行 Codex 或 Claude 进程、浏览器控制、Session 存储、构建或测试。
 
+- **Douyin Tide** · [Lh1314-China/douyin-tide@5a1befd](https://github.com/Lh1314-China/douyin-tide/commit/5a1befd9801cf302dcefd9f456cfb59b629152c8) — 在工作区检索和查看抖音内容，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Lh1314-China/douyin-tide/blob/5a1befd9801cf302dcefd9f456cfb59b629152c8/package.json) → [patch](https://github.com/Lh1314-China/douyin-tide/blob/5a1befd9801cf302dcefd9f456cfb59b629152c8/cordis.patch.yml) · **身份:** `douyin-tide`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `browser` `credentials` `external-network` `filesystem-write` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.1-rc.2 ＜0.5.0。Git 标签、发行补丁和抽查的 npm 模块一致。浏览器自动化会使用登录会话并保存本地状态，需注意账号操作权限。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
 - **Usage Query** · [liang040602/dsh-usage-query@fe94bbb](https://github.com/liang040602/dsh-usage-query/commit/fe94bbba5a7cb38fb68dcc5bcde1b44d2ede00ac) — 显示模型供应商余额与套餐配额，面向 DeepSeek Harness。
   - **证据:** [manifest](https://github.com/liang040602/dsh-usage-query/blob/fe94bbba5a7cb38fb68dcc5bcde1b44d2ede00ac/package.json) → [patch](https://github.com/liang040602/dsh-usage-query/blob/fe94bbba5a7cb38fb68dcc5bcde1b44d2ede00ac/cordis.patch.yml) · **身份:** `dsh-usage-query`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
@@ -7511,6 +7601,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/lunarmoon26/harness-alchemist/blob/59834366e113ac0cc5b38dde93a2f68303936fbd/package.json) → [patch](https://github.com/lunarmoon26/harness-alchemist/blob/59834366e113ac0cc5b38dde93a2f68303936fbd/cordis.patch.yml) · **身份:** `harness-alchemist`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · 兼容性未知
   - **能力信号:** `external-network` `filesystem-read` `package-install` `prepack` · **核验备注:** 已静态核对固定源码、同提交 patch、许可证与安装身份；未执行生命周期 hook、插件代码或相关能力。
+
+- **Onebot QQ** · [LXhT-nxdxer/dsh-qq-channel@9162b6f](https://github.com/LXhT-nxdxer/dsh-qq-channel/commit/9162b6f1a3beb3d7cb368f957c6816d1f80a0dbc) — 通过 OneBot 连接 QQ 群聊，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/LXhT-nxdxer/dsh-qq-channel/blob/9162b6f1a3beb3d7cb368f957c6816d1f80a0dbc/package.json) → [patch](https://github.com/LXhT-nxdxer/dsh-qq-channel/blob/9162b6f1a3beb3d7cb368f957c6816d1f80a0dbc/cordis.patch.yml) · **身份:** `dsh-onebot-qq`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `messaging` `external-network` `filesystem-write` `model-tools` `prepublish-only` `prepack` · **核验备注:** 固定源码证据链已完成静态审核。DSH ≥0.2.1-rc.2 ＜0.3.0。Git 标签、插件包和补丁一致。疑似跨目录导入仅出现在注释中。打包和发布前均有检查。群消息与媒体可进入本地工具。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **NET Proxy** · [mafeis/dsh-net-proxy@76d307c](https://github.com/mafeis/dsh-net-proxy/commit/76d307c31188c3e381b6661b311bf1d9ba1619c2) — Harness 网络代理集成
   - **证据:** [manifest](https://github.com/mafeis/dsh-net-proxy/blob/76d307c31188c3e381b6661b311bf1d9ba1619c2/package.json) → [patch](https://github.com/mafeis/dsh-net-proxy/blob/76d307c31188c3e381b6661b311bf1d9ba1619c2/cordis.patch.yml) · **身份:** `dsh-net-proxy`
@@ -8349,8 +8444,8 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `external-network` `client-injection` `process-control` `session-data` `package-install` · **核验备注:** 已静态核对固定源码、同提交 patch、许可证与安装身份；未执行生命周期 hook、插件代码或相关能力。
 
-- **PDD Software Development** · [Uniterra-Solutions/pdd-software-development@f64ece8](https://github.com/Uniterra-Solutions/pdd-software-development/commit/f64ece8b6be0a2f86967d88f18cc6bf4ef25956e) — 命题驱动开发技能提供器，面向 DeepSeek Harness。
-  - **证据:** [manifest](https://github.com/Uniterra-Solutions/pdd-software-development/blob/f64ece8b6be0a2f86967d88f18cc6bf4ef25956e/package.json) → [patch](https://github.com/Uniterra-Solutions/pdd-software-development/blob/f64ece8b6be0a2f86967d88f18cc6bf4ef25956e/dsh/cordis.patch.yml) · **身份:** `pdd-software-development`
+- **PDD Software Development** · [Uniterra-Solutions/engineering-judgement-toolkit@f64ece8](https://github.com/Uniterra-Solutions/engineering-judgement-toolkit/commit/f64ece8b6be0a2f86967d88f18cc6bf4ef25956e) — 命题驱动开发技能提供器，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Uniterra-Solutions/engineering-judgement-toolkit/blob/f64ece8b6be0a2f86967d88f18cc6bf4ef25956e/package.json) → [patch](https://github.com/Uniterra-Solutions/engineering-judgement-toolkit/blob/f64ece8b6be0a2f86967d88f18cc6bf4ef25956e/dsh/cordis.patch.yml) · **身份:** `pdd-software-development`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `skills` `system-prompt` `filesystem-read` · **核验备注:** 固定源码证据链已完成静态审核。MIT, dsh.engines declaration and README 0.2.2-rc.5 target with own Git install are present. Native dsh/index and core provider load committed dsh-skills text, prefix names and register a filesystem-backed skill provider. Generated skill mirror is present; the Python generator was not run. Guidance and test-proof claims in skills are not verified outcomes. No hooks. 未运行候选代码或生命周期脚本；不构成运行时安全或兼容证明。
 
@@ -8710,6 +8805,11 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/lzsusc2019/skills-watch/blob/780fd3715d99ddcf0699090e9eab4eef1f66b800/package.json) → [patch](https://github.com/lzsusc2019/skills-watch/blob/780fd3715d99ddcf0699090e9eab4eef1f66b800/cordis.patch.yml) · **身份:** `@lzsusc2019/skills-watch`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `native-bundle` `filesystem-read` `subprocess` `external-network` `skill-management` `client-injection` · **核验备注:** 已静态核对固定 manifest、同提交 patch、许可证元数据与安装身份。声明版本化 DSH typert-protocol peer 与 Git 安装方式；skill 检查使用文件系统和 shell 服务。作者兼容声明未经独立运行验证。未执行候选代码；静态审核不等于运行时安全或兼容性证明。
+
+- **Updater** · [mathangler/dsh-plugin-updater@207cca2](https://github.com/mathangler/dsh-plugin-updater/commit/207cca20643001eb4e4db004da095bfcb5ce9705) — 检查并更新通过 Git 安装的插件，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/mathangler/dsh-plugin-updater/blob/207cca20643001eb4e4db004da095bfcb5ce9705/package.json) → [patch](https://github.com/mathangler/dsh-plugin-updater/blob/207cca20643001eb4e4db004da095bfcb5ce9705/cordis.patch.yml) · **身份:** `dsh-plugin-updater`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `plugin-management` `external-network` `approval-events` · **核验备注:** 固定源码证据链已完成静态审核。DSH ^0.3.0-rc.4。文档指向的 Git 源码与版本标签一致。私有包提供本地更新接口并处理构建脚本授权，更新可改变已安装代码。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 - **Catalog Capabilities ZH** · [MeowTnT3r/catalog-capabilities-zh@1843ac3](https://github.com/MeowTnT3r/catalog-capabilities-zh/commit/1843ac3db8f4b437ed62866cdba3c9fe08158cd5) — 用于检查与安装 DSH 插件和 Skills 的中文能力目录及编排适配器。
   - **证据:** [manifest](https://github.com/MeowTnT3r/catalog-capabilities-zh/blob/1843ac3db8f4b437ed62866cdba3c9fe08158cd5/package.json) → [patch](https://github.com/MeowTnT3r/catalog-capabilities-zh/blob/1843ac3db8f4b437ed62866cdba3c9fe08158cd5/cordis.patch.yml) · **身份:** `catalog-capabilities-zh`
@@ -31259,6 +31359,186 @@ patch 路径，不 clone、不安装、也不执行第三方代码。只有候�
   - **证据:** [manifest](https://github.com/ytd-void-newbie/dsh-shunshouji/blob/c860fadfef6a7ee889d015a26d35480b6f73dbd9/package.json) → [patch](https://github.com/ytd-void-newbie/dsh-shunshouji/blob/c860fadfef6a7ee889d015a26d35480b6f73dbd9/cordis.patch.yml) · **身份:** `dsh-shunshouji`
   - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
   - **能力信号:** `unresolved-install-identity` `session-data` `filesystem-write` `agent-events` · **核验备注:** 因公开安装身份映射证据不足而暂缓。npm 0.1.0 完整性和补丁校验通过，无 gitHead。DSH 引擎范围为 ≥0.3.0-rc.4。抽查的两个文件一致。注册表未给出仓库映射或源码提交。主机观察智能体事件并在本地保存便条。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Codex Replica** · [240xu/dsh-codex-replica@d542d3c](https://github.com/240xu/dsh-codex-replica/commit/d542d3cdcd2a9cf129d2af106f8feeaa32ab9537) — 通过本地提供方模拟 Codex 会话行为，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/240xu/dsh-codex-replica/blob/d542d3cdcd2a9cf129d2af106f8feeaa32ab9537/package.json) → [patch](https://github.com/240xu/dsh-codex-replica/blob/d542d3cdcd2a9cf129d2af106f8feeaa32ab9537/cordis.patch.yml) · **身份:** `@local/dsh-codex-replica`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `credentials` `sandbox` `session-data` · **核验备注:** 因公开安装身份映射证据不足而暂缓。DSH ^0.3.0-rc.3。本地私有包连接模型桥接服务、订阅凭据和沙箱策略，缺少公开安装映射。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **MAP PNG** · [2945061698lm/dsh-map-png@194d69a](https://github.com/2945061698lm/dsh-map-png/commit/194d69a78c68c9bb4e6e7fa2427cde125462678a) — 通过本地 Python 进程绘制 PNG 地图，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/2945061698lm/dsh-map-png/blob/194d69a78c68c9bb4e6e7fa2427cde125462678a/package.json) → [patch](https://github.com/2945061698lm/dsh-map-png/blob/194d69a78c68c9bb4e6e7fa2427cde125462678a/cordis.patch.yml) · **身份:** `dsh-map-png`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `unresolved-install-identity` `python` `subprocess` `filesystem-write` · **核验备注:** 因DSH 版本兼容声明、公开安装身份映射证据不足而暂缓。标签一致，注册表无对应版本且无 DSH 版本范围。宿主启动 Python 并管理临时文件。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Spatial Memory** · [aA111111aa28/nightvoyage@3573839](https://github.com/aA111111aa28/nightvoyage/commit/357383968d5e6dc1a0860468b12bec494080b688) — 为世界设定保存空间事件，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/aA111111aa28/nightvoyage/blob/357383968d5e6dc1a0860468b12bec494080b688/dsh-plugin/package.json) → [patch](https://github.com/aA111111aa28/nightvoyage/blob/357383968d5e6dc1a0860468b12bec494080b688/dsh-plugin/cordis.patch.yml) · **身份:** `@nightvoyage/dsh-spatial-memory`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `unresolved-install-identity` `subprocess` `database` `filesystem-write` `nested-bundle` · **核验备注:** 因DSH 版本兼容声明、公开安装身份映射证据不足而暂缓。嵌套宿主启动本地进程并持久化数据。已直接核对源码入口，应用下载无法证明插件单独发行。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Naiwapet** · [blizardexe/dsh-plugin-naidanpet@d566a6d](https://github.com/blizardexe/dsh-plugin-naidanpet/commit/d566a6dece668c53900508c1098ab5c6f35889ab) — 展示可同步状态的桌面宠物，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/blizardexe/dsh-plugin-naidanpet/blob/d566a6dece668c53900508c1098ab5c6f35889ab/package.json) → [patch](https://github.com/blizardexe/dsh-plugin-naidanpet/blob/d566a6dece668c53900508c1098ab5c6f35889ab/cordis.patch.yml) · **身份:** `dsh-plugin-naiwapet`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `license-scope-unresolved` `client-injection` `local-state` `artwork` · **核验备注:** 因许可证范围或仓库与包许可证证据不足而暂缓。DSH ^0.3.0-rc.2。Git 源码含客户端与宿主路由。MIT 覆盖代码和文档，插画声明保留第三方权利，未明确授予同等复用许可。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **GIT Branch Spec** · [Casval-Law/dsh-git-branch-spec@ce58c9c](https://github.com/Casval-Law/dsh-git-branch-spec/commit/ce58c9c14391df40de87f97a513394120d1fb8b0) — 通过 Git 工作流面板管理任务分支，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Casval-Law/dsh-git-branch-spec/blob/ce58c9c14391df40de87f97a513394120d1fb8b0/plugin/package.json) → [patch](https://github.com/Casval-Law/dsh-git-branch-spec/blob/ce58c9c14391df40de87f97a513394120d1fb8b0/plugin/cordis.patch.yml) · **身份:** `dsh-git-branch-spec`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `artifact-mapping-unresolved` `native-helper` `git-write` `prepack` `nested-bundle` · **核验备注:** 因插件包或配套产物映射证据不足而暂缓。DSH ≥0.3.0-rc.2 ＜0.4.0。npm 提交和第三方声明一致。预编译的 Windows Rust 核心可操作 Git 仓库，二进制与源码的映射待核。打包前会同步元数据。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Wound Clinic** · [catiachenqs-code/-@c0518e7](https://github.com/catiachenqs-code/-/commit/c0518e706986c4d98ccb91a07a2c3746a4211277) — 连接创面影像工作台与本地服务，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/catiachenqs-code/-/blob/c0518e706986c4d98ccb91a07a2c3746a4211277/dsh-plugin/package.json) → [patch](https://github.com/catiachenqs-code/-/blob/c0518e706986c4d98ccb91a07a2c3746a4211277/dsh-plugin/cordis.patch.yml) · **身份:** `dsh-wound-clinic`
+  - **许可证:** repo `Unresolved` / package `Unresolved` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `license-scope-unresolved` `health-data` `subprocess` `local-network` `nested-bundle` · **核验备注:** 因公开安装身份映射、许可证范围或仓库与包许可证证据不足而暂缓。DSH ≥0.0.1-rc ＜2。冻结仓库名已重定向至 catiachenqs-code/wound-thermal-screening，数字 ID、清单和补丁一致。私有适配器可访问 HTTP 和子进程，未找到许可授权。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Deepseek Skin** · [Chenyangw-Que/dsh@7c25478](https://github.com/Chenyangw-Que/dsh/commit/7c25478924a7388dc7950a24423124e7a733d10b) — 使用本地图片和视频自定义界面，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Chenyangw-Que/dsh/blob/7c25478924a7388dc7950a24423124e7a733d10b/plugins/dsh-deepseek-skin/package.json) → [patch](https://github.com/Chenyangw-Que/dsh/blob/7c25478924a7388dc7950a24423124e7a733d10b/plugins/dsh-deepseek-skin/cordis.patch.yml) · **身份:** `dsh-deepseek-skin`
+  - **许可证:** repo `Unresolved` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `license-scope-unresolved` `unresolved-install-identity` `client-injection` `local-media` `nested-bundle` · **核验备注:** 因许可证范围或仓库与包许可证、公开安装身份映射证据不足而暂缓。DSH ≥0.2.0 ＜0.3.0。嵌套客户端仅说明本地路径安装。包声明 MIT，仓库许可及独立发行身份待核。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Miopiik** · [Chillizu/miopiik@1f15490](https://github.com/Chillizu/miopiik/commit/1f154906e4129ba879a4aa926c08a308586e4d2d) — 管理后台智能体任务与会话，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Chillizu/miopiik/blob/1f154906e4129ba879a4aa926c08a308586e4d2d/package.json) → [patch](https://github.com/Chillizu/miopiik/blob/1f154906e4129ba879a4aa926c08a308586e4d2d/cordis.patch.yml) · **身份:** `miopiik-dsh`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `session-data` `background-tasks` · **核验备注:** 因DSH 版本兼容声明证据不足而暂缓。npm 归档与抽查的宿主和客户端代码一致。文档提及在 DSH 0.3.0-rc.2 测试，未声明版本要求。后台任务使用会话状态。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Cross Agent** · [cucarol/cross-agent@815f6c6](https://github.com/cucarol/cross-agent/commit/815f6c62657a6c54fe6c1ce7d102fc4bac6d2d8a) — 与其他本地智能体交换消息，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/cucarol/cross-agent/blob/815f6c62657a6c54fe6c1ce7d102fc4bac6d2d8a/dsh/package.json) → [patch](https://github.com/cucarol/cross-agent/blob/815f6c62657a6c54fe6c1ce7d102fc4bac6d2d8a/dsh/cordis.patch.yml) · **身份:** `cross-agent-dsh`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `subprocess` `local-server` `filesystem-write` `nested-bundle` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH ≥0.2.1-rc.2 ＜0.3.0。私有嵌套适配器调用独立命令行工具并监听消息，包本身无法证明配套可执行文件的安装映射。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Semantic Layer** · [data-ai-platform/dsh-semantic-layer@5469d8f](https://github.com/data-ai-platform/dsh-semantic-layer/commit/5469d8ff2b77abcfdb46fe07faea83ecf92c26de) — 浏览本地语义库和数据源，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/data-ai-platform/dsh-semantic-layer/blob/5469d8ff2b77abcfdb46fe07faea83ecf92c26de/package.json) → [patch](https://github.com/data-ai-platform/dsh-semantic-layer/blob/5469d8ff2b77abcfdb46fe07faea83ecf92c26de/cordis.patch.yml) · **身份:** `@local/semantic-layer`
+  - **许可证:** repo `Unresolved` / package `Unresolved` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `license-scope-unresolved` `database` `credentials` `system-prompt` · **核验备注:** 因公开安装身份映射、许可证范围或仓库与包许可证证据不足而暂缓。DSH ^0.3.0-rc.3。私有本地包读取数据库配置并提供查询上下文，未找到仓库或包许可。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Relic Docent Plugin** · [ddggda/relic-docent-plugin@8c95f9b](https://github.com/ddggda/relic-docent-plugin/commit/8c95f9bb34aa35c38f54a4de813c96c411d6bda3) — 注册文物讲解技能，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/ddggda/relic-docent-plugin/blob/8c95f9bb34aa35c38f54a4de813c96c411d6bda3/package.json) → [patch](https://github.com/ddggda/relic-docent-plugin/blob/8c95f9bb34aa35c38f54a4de813c96c411d6bda3/cordis.patch.yml) · **身份:** `@local/relic-docent-plugin`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `license-scope-unresolved` `filesystem-read` `third-party-media` `skill-provider` · **核验备注:** 因DSH 版本兼容声明、许可证范围或仓库与包许可证证据不足而暂缓。Git 入口注册技能提供方。仓库许可明确排除馆藏图片，清单未声明 DSH 版本范围。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Private Persona** · [Dstrue/dsh-private-persona@db05c9a](https://github.com/Dstrue/dsh-private-persona/commit/db05c9a8031d5575f11a7f0be98a5b7745fc8dfd) — 添加个人天文助手预设，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Dstrue/dsh-private-persona/blob/db05c9a8031d5575f11a7f0be98a5b7745fc8dfd/package.json) → [patch](https://github.com/Dstrue/dsh-private-persona/blob/db05c9a8031d5575f11a7f0be98a5b7745fc8dfd/cordis.patch.yml) · **身份:** `dsh-private-persona`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `model-tools` `filesystem-write` `system-prompt` · **核验备注:** 因DSH 版本兼容声明证据不足而暂缓。Git 预设使用标准工具、终端和持久记忆模块，未声明 DSH 版本。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Whale Loli Standard** · [Dstrue/dsh-whale-loli-standard@6655f06](https://github.com/Dstrue/dsh-whale-loli-standard/commit/6655f0673a28de99493bece0b6bd290259876a57) — 让多个人设预设共享工作区记忆，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Dstrue/dsh-whale-loli-standard/blob/6655f0673a28de99493bece0b6bd290259876a57/package.json) → [patch](https://github.com/Dstrue/dsh-whale-loli-standard/blob/6655f0673a28de99493bece0b6bd290259876a57/cordis.patch.yml) · **身份:** `dsh-whale-loli-standard`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `model-tools` `filesystem-write` `system-prompt` · **核验备注:** 因DSH 版本兼容声明证据不足而暂缓。Git 包注册三个预设，共享文件记忆和标准工具，未限制 DSH 版本。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Shiguang Memory** · [feiyuwsg/dsh-shiguang-memory@0b3a8cf](https://github.com/feiyuwsg/dsh-shiguang-memory/commit/0b3a8cf73b391a1bdc17a3c6c8f9362f7df8a406) — 通过关键词和向量检索人设记忆，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/feiyuwsg/dsh-shiguang-memory/blob/0b3a8cf73b391a1bdc17a3c6c8f9362f7df8a406/package.json) → [patch](https://github.com/feiyuwsg/dsh-shiguang-memory/blob/0b3a8cf73b391a1bdc17a3c6c8f9362f7df8a406/dsh.bundle.patch.yml) · **身份:** `dsh-shiguang-memory`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `artifact-mapping-unresolved` `subprocess` `python` `session-data` · **核验备注:** 因插件包或配套产物映射证据不足而暂缓。DSH ≥0.2.0-rc.1 ＜0.4.0-0。带标签的 JavaScript 入口一致。它会启动外部 Python 检索脚本，归档未能确认这些脚本的发行来源。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Anycase** · [jackyzhang69/plugins@218cc2c](https://github.com/jackyzhang69/plugins/commit/218cc2c2ea1e5fd074d3d719ee3a1f06b74ef7d7) — 整理加拿大移民案件文件，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/jackyzhang69/plugins/blob/218cc2c2ea1e5fd074d3d719ee3a1f06b74ef7d7/plugins/anycase/package.json) → [patch](https://github.com/jackyzhang69/plugins/blob/218cc2c2ea1e5fd074d3d719ee3a1f06b74ef7d7/plugins/anycase/cordis.patch.yml) · **身份:** `dsh-anycase`
+  - **许可证:** repo `MIT` / package `Proprietary` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `license-scope-unresolved` `compatibility-unresolved` `personal-data` `filesystem-read` `license-conflict` `nested-bundle` · **核验备注:** 因许可证范围或仓库与包许可证、DSH 版本兼容声明证据不足而暂缓。仓库为 MIT，嵌套包声明专有许可，未找到 DSH 版本要求。插件处理个人案件文件。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Index Library Context Mechanism** · [jiangzhouzimariner-bot/Index-Library-Context-Mechanism@86c8eba](https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism/commit/86c8eba377f3d0fe15b2eb99e42cddc8b64cef43) — 为长对话建立索引并按需检索上下文，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism/blob/86c8eba377f3d0fe15b2eb99e42cddc8b64cef43/package.json) → [patch](https://github.com/jiangzhouzimariner-bot/Index-Library-Context-Mechanism/blob/86c8eba377f3d0fe15b2eb99e42cddc8b64cef43/cordis.patch.yml) · **身份:** `dsh-plugin-index-library-context-mechanism`
+  - **许可证:** repo `Apache-2.0` / package `Apache-2.0` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `artifact-mapping-unresolved` `session-data` `filesystem-write` `prepare` `prepack` · **核验备注:** 因插件包或配套产物映射证据不足而暂缓。DSH ≥0.3.0-rc.2 ＜0.3.1-0。Git 源码包含 TypeScript，需由 prepare 生成宿主和客户端产物，prepack 也会构建。固定归档无法确认生成结果。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Token Float** · [lczgls/dsh-token-float@8d01d96](https://github.com/lczgls/dsh-token-float/commit/8d01d96992556eadab4b4ade7af972fe4112d8f7) — 在侧栏固定显示用量和费用，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/lczgls/dsh-token-float/blob/8d01d96992556eadab4b4ade7af972fe4112d8f7/package.json) → [patch](https://github.com/lczgls/dsh-token-float/blob/8d01d96992556eadab4b4ade7af972fe4112d8f7/cordis.patch.yml) · **身份:** `dsh-token-float`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `unresolved-install-identity` `session-data` `client-injection` · **核验备注:** 因DSH 版本兼容声明、公开安装身份映射证据不足而暂缓。私有本地包提供宿主与客户端入口。仅有 Cordis 依赖，未声明 DSH 版本，也未确认公开安装目标。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Compass** · [LIghtJUNction/dsh-compass@9640f41](https://github.com/LIghtJUNction/dsh-compass/commit/9640f41cff481c22923dbc61139f032f4c6b32e0) — 生成仓库地图辅助源码导航，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/LIghtJUNction/dsh-compass/blob/9640f41cff481c22923dbc61139f032f4c6b32e0/package.json) → [patch](https://github.com/LIghtJUNction/dsh-compass/blob/9640f41cff481c22923dbc61139f032f4c6b32e0/cordis.patch.yml) · **身份:** `@lightjunction/dsh-compass`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `filesystem-read` `prepack` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH 0.2.1-rc.2。文档列出的发行包返回 404。Git 归档有 TypeScript 源码，缺少声明的构建入口。prepack 会构建，插件读取仓库文件。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **File Context** · [LIghtJUNction/dsh-file-context@c9aeed1](https://github.com/LIghtJUNction/dsh-file-context/commit/c9aeed1392793e2e29478e61bae8523a610d92f3) — 保存文件和差异快照作为上下文，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/LIghtJUNction/dsh-file-context/blob/c9aeed1392793e2e29478e61bae8523a610d92f3/package.json) → [patch](https://github.com/LIghtJUNction/dsh-file-context/blob/c9aeed1392793e2e29478e61bae8523a610d92f3/cordis.patch.yml) · **身份:** `@lightjunction/dsh-file-context`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `filesystem-read` `prepack` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH 0.2.1-rc.2。文档列出的发行包返回 404。缺少需由 prepack 构建的发行入口，源码会采集本地文件和差异。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Recall** · [LIghtJUNction/dsh-recall@4ea9329](https://github.com/LIghtJUNction/dsh-recall/commit/4ea93296c4682f5268051dda880c431339d11297) — 检索已保存的项目会话片段，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/LIghtJUNction/dsh-recall/blob/4ea93296c4682f5268051dda880c431339d11297/package.json) → [patch](https://github.com/LIghtJUNction/dsh-recall/blob/4ea93296c4682f5268051dda880c431339d11297/cordis.patch.yml) · **身份:** `@lightjunction/dsh-recall`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `session-data` `filesystem-write` `prepack` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH 0.2.1-rc.2。文档列出的发行包返回 404。入口需由 prepack 构建，会话片段在本地保存和删除。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **RED Green** · [LIghtJUNction/dsh-red-green@086575b](https://github.com/LIghtJUNction/dsh-red-green/commit/086575bddaaa317997ab4824c4ee51b2f21425f0) — 跟踪测试驱动开发步骤，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/LIghtJUNction/dsh-red-green/blob/086575bddaaa317997ab4824c4ee51b2f21425f0/package.json) → [patch](https://github.com/LIghtJUNction/dsh-red-green/blob/086575bddaaa317997ab4824c4ee51b2f21425f0/cordis.patch.yml) · **身份:** `@lightjunction/dsh-red-green`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `subprocess` `prepack` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH 0.2.1-rc.2。文档列出的发行包返回 404。归档含 prepack 所需源码，缺少发行入口。插件声明了测试执行能力。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Memory PG** · [lq287/ai-memory-pg@aecc5cf](https://github.com/lq287/ai-memory-pg/commit/aecc5cfc395ea99ca481e2de1a7a7e6015209d62) — 使用 PostgreSQL 保存和检索会话记忆，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/lq287/ai-memory-pg/blob/aecc5cfc395ea99ca481e2de1a7a7e6015209d62/plugin/package.json) → [patch](https://github.com/lq287/ai-memory-pg/blob/aecc5cfc395ea99ca481e2de1a7a7e6015209d62/plugin/cordis.patch.yml) · **身份:** `dsh-memory-pg`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `unresolved-install-identity` `database` `credentials` `data-deletion` `nested-bundle` · **核验备注:** 因DSH 版本兼容声明、公开安装身份映射证据不足而暂缓。嵌套源码指向的 npm 版本不可用，未声明 DSH 版本约束。数据库操作包括删除用户数据。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Session Purge** · [lyw6263/dsh-session-purge@cdedb67](https://github.com/lyw6263/dsh-session-purge/commit/cdedb67f8aaf2e9e1beb1750183f6c534650aae9) — 预览并清理旧会话，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/lyw6263/dsh-session-purge/blob/cdedb67f8aaf2e9e1beb1750183f6c534650aae9/package.json) → [patch](https://github.com/lyw6263/dsh-session-purge/blob/cdedb67f8aaf2e9e1beb1750183f6c534650aae9/cordis.patch.yml) · **身份:** `@local/dsh-session-purge`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `unresolved-install-identity` `session-data` `data-deletion` · **核验备注:** 因DSH 版本兼容声明、公开安装身份映射证据不足而暂缓。本地清理包可在确认后删除会话数据，缺少 DSH 版本声明与明确的公开安装映射。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Jingjingbot** · [MniShark-cin/dsh-jingjingbot@ae498b8](https://github.com/MniShark-cin/dsh-jingjingbot/commit/ae498b839c2e0408175ae8410dbf334027f5f532) — 将 OneBot 聊天桥接到智能体会话，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/MniShark-cin/dsh-jingjingbot/blob/ae498b839c2e0408175ae8410dbf334027f5f532/package.json) → [patch](https://github.com/MniShark-cin/dsh-jingjingbot/blob/ae498b839c2e0408175ae8410dbf334027f5f532/cordis.patch.yml) · **身份:** `dsh-jingjingbot`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `messaging` `credentials` `model-tools` `external-network` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH ≥0.2.2-0。清单标记本地仓库，链接构建与外部聊天服务映射待核。静态追踪达到 180 文件上限，消息可触发工具。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Github Desk** · [mymofo/dsh-github-desk@2e0ebb5](https://github.com/mymofo/dsh-github-desk/commit/2e0ebb56c8419cbebdfb6390f67a7636c981e9a4) — 在输入框工具栏管理 GitHub 仓库，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/mymofo/dsh-github-desk/blob/2e0ebb56c8419cbebdfb6390f67a7636c981e9a4/package.json) → [patch](https://github.com/mymofo/dsh-github-desk/blob/2e0ebb56c8419cbebdfb6390f67a7636c981e9a4/cordis.patch.yml) · **身份:** `dsh-github-desk`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `authorization-boundary-unresolved` `credentials` `filesystem-read` `external-network` `git-write` · **核验备注:** 因授权或信任边界证据证据不足而暂缓。DSH ^0.3.0-rc.4。npm 模块一致，路由要求认证。插件在本地保存凭据，可在不再次确认的情况下上传所选目录，需复核文件选择和上传授权边界。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Opencode TUI** · [NintendoFanboy-854/dsh-opencode-tui@ebe3dc8](https://github.com/NintendoFanboy-854/dsh-opencode-tui/commit/ebe3dc81d053280f3656c01441b16fe412855105) — 为智能体会话提供终端界面，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/NintendoFanboy-854/dsh-opencode-tui/blob/ebe3dc81d053280f3656c01441b16fe412855105/package.json) → [patch](https://github.com/NintendoFanboy-854/dsh-opencode-tui/blob/ebe3dc81d053280f3656c01441b16fe412855105/cordis.patch.yml) · **身份:** `@local/dsh-opencode-tui`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `subprocess` `terminal` `credentials` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH ≥0.3.0-rc.0 ＜0.4.0。本地终端源码组合宿主、终端和 Shell 服务。标签一致，发行入口与独立安装路径待核。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Doubao Connect** · [owdnys/dsh-doubao-connect@1cef79a](https://github.com/owdnys/dsh-doubao-connect/commit/1cef79af27e0f8f88d291c89d0793ea5ffe4b8df) — 通过本机豆包桥接服务转发模型调用，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/owdnys/dsh-doubao-connect/blob/1cef79af27e0f8f88d291c89d0793ea5ffe4b8df/package.json) → [patch](https://github.com/owdnys/dsh-doubao-connect/blob/1cef79af27e0f8f88d291c89d0793ea5ffe4b8df/cordis.patch.yml) · **身份:** `dsh-doubao-connect`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `local-server` `credentials` `external-network` · **核验备注:** 因DSH 版本兼容声明证据不足而暂缓。Git 源码会启动回环监听并使用本地登录状态，未声明带版本的 DSH 依赖或引擎范围。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Opensoursesave** · [Prorejm/dsh-opensoursesave@1bde0e7](https://github.com/Prorejm/dsh-opensoursesave/commit/1bde0e7694f8acb13246b412ce2e4c0c34e90752) — 检索并归档开放获取的研究资料，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Prorejm/dsh-opensoursesave/blob/1bde0e7694f8acb13246b412ce2e4c0c34e90752/package.json) → [patch](https://github.com/Prorejm/dsh-opensoursesave/blob/1bde0e7694f8acb13246b412ce2e4c0c34e90752/cordis.patch.yml) · **身份:** `dsh-opensoursesave`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `artifact-mapping-unresolved` `authorization-boundary-unresolved` `external-network` `filesystem-write` `subprocess` `device-write` · **核验备注:** 因插件包或配套产物映射、授权或信任边界证据证据不足而暂缓。DSH ≥0.2.2-rc.5。Git 源码注册检索和下载工具。可选下载客户端、镜像制作与光盘写入依赖另行配置的工具和权限，产物来源与授权边界待核。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Agent Island** · [qianqianfkg-netizen/agent-island@e5cde89](https://github.com/qianqianfkg-netizen/agent-island/commit/e5cde896a0fae86d2297513b38f912407449903f) — 在桌面显示本地智能体活动，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/qianqianfkg-netizen/agent-island/blob/e5cde896a0fae86d2297513b38f912407449903f/integrations/dsh-agent-island/package.json) → [patch](https://github.com/qianqianfkg-netizen/agent-island/blob/e5cde896a0fae86d2297513b38f912407449903f/integrations/dsh-agent-island/cordis.patch.yml) · **身份:** `dsh-agent-island`
+  - **许可证:** repo `MIT` / package `Unresolved` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `license-scope-unresolved` `session-data` `local-state` `nested-bundle` · **核验备注:** 因公开安装身份映射、许可证范围或仓库与包许可证证据不足而暂缓。DSH ^0.3.0-rc.1。私有嵌套集成采用本地目录安装。仓库声明 MIT，包未声明许可证且缺少包内许可文件。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **CN Frontier Desktop** · [rogers-kain/cn-frontier@d2d7475](https://github.com/rogers-kain/cn-frontier/commit/d2d747556313a64d59b516daffaa11ce9f8f9db9) — 通过 cn-frontier 适配器路由桌面会话，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/rogers-kain/cn-frontier/blob/d2d747556313a64d59b516daffaa11ce9f8f9db9/packages/adapters/dsh-desktop/package.json) → [patch](https://github.com/rogers-kain/cn-frontier/blob/d2d747556313a64d59b516daffaa11ce9f8f9db9/packages/adapters/dsh-desktop/cordis.patch.yml) · **身份:** `dsh-cn-frontier-desktop`
+  - **许可证:** repo `Apache-2.0` / package `Apache-2.0` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `unresolved-install-identity` `artifact-mapping-unresolved` `session-data` `external-network` `nested-bundle` · **核验备注:** 因DSH 版本兼容声明、公开安装身份映射、插件包或配套产物映射证据不足而暂缓。私有适配器引用了固定源码中缺失的生成模块。文档说明本地安装和会话路由，缺少版本化 DSH 要求。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Sensitive Replace** · [Short-Arm-Ape/dsh-sensitive-replace@b8d0834](https://github.com/Short-Arm-Ape/dsh-sensitive-replace/commit/b8d083491175464d7d48cfb416761e4cbc2accb9) — 按模型提供方应用文本替换规则，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Short-Arm-Ape/dsh-sensitive-replace/blob/b8d083491175464d7d48cfb416761e4cbc2accb9/package.json) → [patch](https://github.com/Short-Arm-Ape/dsh-sensitive-replace/blob/b8d083491175464d7d48cfb416761e4cbc2accb9/cordis.patch.yml) · **身份:** `dsh-sensitive-replace`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `authorization-boundary-unresolved` `content-rewriting` `system-prompt` `filesystem-write` · **核验备注:** 因授权或信任边界证据证据不足而暂缓。DSH ^0.1.0-rc.6 || ^0.2.0-rc.1 || ^0.3.0-rc.2。npm 提交和模块一致。插件依据本地规则改写发往模型的文本，涉及规避提供方过滤，需复核对用户原意和服务控制的影响。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Kaogong** · [xuanyuanchumo/dsh-kaogong@7255821](https://github.com/xuanyuanchumo/dsh-kaogong/commit/72558211b9e8fc4416df779e767b550cd8276b9a) — 管理备考资料和练习数据，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/xuanyuanchumo/dsh-kaogong/blob/72558211b9e8fc4416df779e767b550cd8276b9a/package.json) → [patch](https://github.com/xuanyuanchumo/dsh-kaogong/blob/72558211b9e8fc4416df779e767b550cd8276b9a/cordis.patch.yml) · **身份:** `dsh-kaogong`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `prepack` · peer range 混合
+  - **能力信号:** `artifact-mapping-unresolved` `prepare` `prepack` `git-hooks` `external-network` `filesystem-write` · **核验备注:** 因插件包或配套产物映射证据不足而暂缓。DSH ≥0.2.3-alpha.1 || ≥0.3.0-0 || ≥0.3.1-0 || ≥0.4.0-0。Git 标签一致。prepare 可安装 Git 钩子，prepack 构建缺失的发行文件。题库另行获取，不在代码许可范围内。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **MC Decompiler** · [XYQK-xyqk/dsh-mc-decompiler@c9c9be6](https://github.com/XYQK-xyqk/dsh-mc-decompiler/commit/c9c9be61bbf76f45e493648e011af302ea65ee2c) — 通过本地工具分析 Java 模组归档，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/XYQK-xyqk/dsh-mc-decompiler/blob/c9c9be61bbf76f45e493648e011af302ea65ee2c/package.json) → [patch](https://github.com/XYQK-xyqk/dsh-mc-decompiler/blob/c9c9be61bbf76f45e493648e011af302ea65ee2c/cordis.patch.yml) · **身份:** `dsh-mc-decompiler`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `artifact-mapping-unresolved` `subprocess` `java` `filesystem-write` · **核验备注:** 因公开安装身份映射、插件包或配套产物映射证据不足而暂缓。DSH ≥0.1.0-rc.7 ＜2。清单包含 DSH 工具依赖。未见声明的库入口，外部 Java 工具也未映射至已核实的安装产物。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Side Chat** · [YuanX1a0/dsh-side-chat@e788a24](https://github.com/YuanX1a0/dsh-side-chat/commit/e788a2445b7b7aef286b2a4d5ac8ea05b3c69095) — 在主会话旁保存独立侧聊，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/YuanX1a0/dsh-side-chat/blob/e788a2445b7b7aef286b2a4d5ac8ea05b3c69095/package.json) → [patch](https://github.com/YuanX1a0/dsh-side-chat/blob/e788a2445b7b7aef286b2a4d5ac8ea05b3c69095/cordis.patch.yml) · **身份:** `dsh-side-chat`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `unresolved-install-identity` `session-data` `model-tools` `client-injection` · **核验备注:** 因公开安装身份映射证据不足而暂缓。DSH ^0.3.0-rc.4。私有包说明本地目录安装，公开安装身份待核。侧聊共享工作区并影响模型调用准备。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Auto Review ASK User Context** · [Yuyuano/dsh-auto-review-ask-user-context@123f527](https://github.com/Yuyuano/dsh-auto-review-ask-user-context/commit/123f527a06e7f600295398e7caab6881eef4ad09) — 将既有答复和授权加入自动审查上下文，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/Yuyuano/dsh-auto-review-ask-user-context/blob/123f527a06e7f600295398e7caab6881eef4ad09/package.json) → [patch](https://github.com/Yuyuano/dsh-auto-review-ask-user-context/blob/123f527a06e7f600295398e7caab6881eef4ad09/cordis.patch.yml) · **身份:** `dsh-auto-review-ask-user-context`
+  - **许可证:** repo `MIT` / package `MIT` · 生命周期 `none` · peer range 混合
+  - **能力信号:** `authorization-boundary-unresolved` `approval-events` `session-data` `system-prompt` · **核验备注:** 因授权或信任边界证据证据不足而暂缓。DSH ^0.3.0-rc.1。npm 提交及发行标签一致。迟到答复和一次性授权会进入模型审查上下文，需复核授权复用的范围与有效期。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
+
+- **Whale Background** · [zhiyuchen1101/dsh-whale-background@3b33855](https://github.com/zhiyuchen1101/dsh-whale-background/commit/3b338551e8911b1e07813ae96f2bb2751f6d0b94) — 展示海洋主题工作区背景，面向 DeepSeek Harness。
+  - **证据:** [manifest](https://github.com/zhiyuchen1101/dsh-whale-background/blob/3b338551e8911b1e07813ae96f2bb2751f6d0b94/package.json) → [patch](https://github.com/zhiyuchen1101/dsh-whale-background/blob/3b338551e8911b1e07813ae96f2bb2751f6d0b94/cordis.patch.yml) · **身份:** `dsh-whale-background`
+  - **许可证:** repo `Unresolved` / package `Unresolved` · 生命周期 `none` · 兼容性未知
+  - **能力信号:** `compatibility-unresolved` `license-scope-unresolved` `unresolved-install-identity` `client-injection` `theme` · **核验备注:** 因DSH 版本兼容声明、许可证范围或仓库与包许可证、公开安装身份映射证据不足而暂缓。私有本地主题包含客户端素材，未确认仓库与包许可、安装映射及 DSH 版本范围。 未运行候选代码或生命周期脚本。静态审核不构成运行时安全或兼容性证明。
 
 ### 核验后排除
 
