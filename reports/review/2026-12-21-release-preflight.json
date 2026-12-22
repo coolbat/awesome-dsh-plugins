@@ -1,0 +1,29 @@
+{
+  "reviewedAt": "2026-12-21",
+  "checkedAt": "2026-12-21T00:58:18.515Z",
+  "mode": "read-only",
+  "providerVerified": true,
+  "project": "awesome-dsh-plugins",
+  "productionBranch": "main",
+  "source": "github",
+  "sourceConfig": {
+    "productionDeploymentsEnabled": true,
+    "previewDeploymentSetting": "all"
+  },
+  "build": {
+    "command": "npm run build",
+    "destination": "out"
+  },
+  "production": {
+    "id": "f2e32f47-7e17-4b05-ac53-ff129d91acc8",
+    "commit": "6dee785987fb983e4d585afd95abc155d112e3ab",
+    "stage": {
+      "name": "deploy",
+      "started_on": "2026-09-09T01:15:05.478842Z",
+      "ended_on": "2026-09-09T01:15:52.662601Z",
+      "status": "success"
+    }
+  },
+  "conclusion": "Read-only check of the Cloudflare Git integration. Merge requires successful checks on the pushed commit and all remaining gates. Verify production separately after merge.",
+  "productionDeploymentTriggered": false
+}
